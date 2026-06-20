@@ -29,7 +29,7 @@ SRCS := $(COMMON_SRCS) $(TARGET_SRCS)
 OBJS := $(sort $(patsubst %.S,$(BUILD)/%.o,$(patsubst %.c,$(BUILD)/%.o,$(SRCS))))
 
 CMSIS_CORE ?= cmsis/core
-INC := -Iinclude -I$(CMSIS_CORE) $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
+INC := -Isrc/include -I$(CMSIS_CORE) $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
 
 CFLAGS := $(MCPU) $(CPU_DEF) $(INC) -std=gnu11 -Wall -Wextra \
           -ffunction-sections -fdata-sections -fno-common
@@ -50,7 +50,7 @@ all: $(HEX) $(BIN) size
 
 # Host unit tests (arch-agnostic core + protocol, mock HAL). No cross toolchain.
 HOST_CC ?= gcc
-HOST_INC := -Iinclude -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex
+HOST_INC := -Isrc/include -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex
 test:
 	@mkdir -p build/host
 	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
@@ -67,7 +67,7 @@ test:
 .PHONY: host-c host-java
 host-c:
 	@mkdir -p build/host
-	$(HOST_CC) -std=gnu11 -Wall -Iinclude -Isrc/library/crc \
+	$(HOST_CC) -std=gnu11 -Wall -Isrc/include -Isrc/library/crc \
 	  host/c/blhex_upload.c src/library/crc/crc.c -o build/host/blhex_upload_c
 host-java:
 	@mkdir -p build/host/java
@@ -129,7 +129,7 @@ APP_SRCS := \
 testapp:
 	@mkdir -p $(BUILD)
 	$(CC) $(MCPU) $(CPU_DEF) $(INC) -std=gnu11 -Os -ffunction-sections -fdata-sections \
-	  $(APP_SRCS) -Tlinker/samd20j18_app.ld -nostartfiles -Wl,--gc-sections \
+	  $(APP_SRCS) -Tsrc/linker/samd20j18_app.ld -nostartfiles -Wl,--gc-sections \
 	  --specs=nano.specs --specs=nosys.specs -o $(BUILD)/app_uart.elf
 	$(OBJCOPY) -O ihex $(BUILD)/app_uart.elf $(BUILD)/app_uart.hex
 	$(OBJCOPY) -O binary $(BUILD)/app_uart.elf $(BUILD)/app_uart.bin

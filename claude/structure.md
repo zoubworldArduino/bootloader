@@ -24,9 +24,13 @@ Release-time files (created on `release` request): `readme.md`, `revision.md`.
 
 ## Source tree convention (directives #15/#16/#17 — 3 layers)
 
+> Note (2026-06-20): `include/` and `linker/` were moved under `src/` →
+> `src/include/` and `src/linker/`. Build flags use `-Isrc/include` and
+> `LINKER := src/linker/<name>.ld`.
+
 ```
 bootloader/
-├── include/                              ← (cross-layer) common interfaces
+├── src/include/                          ← (cross-layer) common interfaces
 │   ├── bl_types.h    bl_status.h
 │   ├── hal.h                             ← driver-layer common API (per-MCU)
 │   ├── transport.h                       ← transport driver interface (TAL)

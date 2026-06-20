@@ -7,7 +7,7 @@
 CROSS      := arm-none-eabi-
 MCPU       := -mcpu=cortex-m3 -mthumb
 CPU_DEF    := -D__SAM3X8E__
-LINKER     := linker/sam3x8e_bootzone.ld
+LINKER     := src/linker/sam3x8e_bootzone.ld
 
 TARGET_INC := \
   -Isrc/sam3x/cmsis \

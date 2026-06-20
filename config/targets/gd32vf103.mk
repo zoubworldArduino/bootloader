@@ -6,7 +6,7 @@
 CROSS      := riscv64-unknown-elf-
 MCPU       := -march=rv32imac -mabi=ilp32
 CPU_DEF    :=
-LINKER     := linker/gd32vf103.ld
+LINKER     := src/linker/gd32vf103.ld
 SPECS      :=
 LDEXTRA    := -T$(LINKER) -nostartfiles -nostdlib
 TARGET_INC := -Isrc/gd32vf103 -Iconfig/targets/gd32vf103 \

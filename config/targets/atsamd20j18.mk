@@ -6,7 +6,7 @@
 CROSS      := arm-none-eabi-
 MCPU       := -mcpu=cortex-m0plus -mthumb
 CPU_DEF    := -D__SAMD20J18__
-LINKER     := linker/samd20j18_bootzone.ld
+LINKER     := src/linker/samd20j18_bootzone.ld
 
 # Include dirs for this target (device CMSIS, port drivers, config).
 TARGET_INC := \

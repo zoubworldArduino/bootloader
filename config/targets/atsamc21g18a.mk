@@ -8,7 +8,7 @@
 CROSS      := arm-none-eabi-
 MCPU       := -mcpu=cortex-m0plus -mthumb
 CPU_DEF    := -D__SAMC21G18A__
-LINKER     := linker/samc21g18a_bootzone.ld
+LINKER     := src/linker/samc21g18a_bootzone.ld
 
 TARGET_INC := \
   -Isrc/samc21/cmsis \

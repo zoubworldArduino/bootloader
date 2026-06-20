@@ -7,7 +7,7 @@
 CROSS      := arm-none-eabi-
 MCPU       := -mcpu=cortex-m4 -mthumb
 CPU_DEF    := -DSTM32F405xx
-LINKER     := linker/stm32f405_bootzone.ld
+LINKER     := src/linker/stm32f405_bootzone.ld
 CMSIS_CORE := cmsis/core5
 TARGET_INC := -Isrc/stm32f4/cmsis -Iconfig/targets/stm32f405rg \
   -Isrc/stm32f4/driver/usart -Isrc/stm32f4/driver/flash
