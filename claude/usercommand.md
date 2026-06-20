@@ -542,3 +542,23 @@ scripts/setup_toolchains.sh`.
 ### #49 — "what's left to develop?" (question)
 > « qu'est ce qui reste a developer ? »
 **Action:** answered in chat with a done/remaining breakdown (see todo.md).
+
+### #50 — Per-MCU hardware docs + PCB drop-in compatibility analysis
+> « tu fera aussi un md part MCU, avec les info package, pinout et alternate function
+> pour les comparer, et identifier si il est possible de faire des PCB ou on pourrait
+> mettre au choix different MCU avec le meme routable (package drawing/pinout supply/alt) »
+
+**Interpretation:** produce one Markdown per MCU documenting **package, pinout, alternate
+functions, supply**; then a **comparison/compatibility matrix** identifying MCUs that are
+**footprint + pinout + supply + alt-function compatible** → could share the **same PCB
+routing** (place different MCUs by choice on one board). Note: Microchip SAM "J" 64-pin
+(D20/D21/DA1/C21/L21/L22) are largely pin-compatible by design — a natural basis.
+**Action:** created `docs/mcu/{README,compatibility,SAMD20J18}.md` (template + matrix +
+first worked example); added a TODO phase to populate all MCUs.
+
+### #51 — blhex host uploader also in Python
+> « pour l'apps bl hex en plus de la version c et java tu fera une version python »
+
+**Interpretation:** the host uploader gets a **third** implementation in **Python**
+(pyserial), alongside C and Java.
+**Action:** updated `spec.md` §11 (three impls) and `todo.md` host tooling (`host/python/`).

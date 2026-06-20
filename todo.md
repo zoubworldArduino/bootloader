@@ -76,12 +76,18 @@
 > Driver layer must abstract: VTOR vs no-VTOR, AVR SPM, NVMCTRL/EEFC/FPEC/FTFE,
 > AVR32/MIPS/PIC16 flash + jump models.
 
-### Host / PC tooling — directive #30/#31
+### Host / PC tooling — directive #30/#31/#51
 - [ ] `host/c/` uploader (POSIX + Win32 serial), static builds
 - [ ] `host/java/` uploader (jSerialComm)
+- [ ] `host/python/` uploader (pyserial) — directive #51
 - [ ] OS: Windows/Linux/macOS/BSD · Arch: x86-64/x86/arm64/arm32/riscv64
 - [ ] SBC host platforms: RPi Zero/2/3/4/5 + competitors (BeagleBone/Orange/Radxa/Jetson)
 - [ ] Speaks `blhex` + standard personalities (bossac-like, avrdude-like); proto spec in `docs/`
+
+### Per-MCU hardware docs & PCB compatibility — directive #50
+- [x] `docs/mcu/` README (template) + compatibility matrix + SAMD20J18 example
+- [ ] One `docs/mcu/<PART>.md` per target (package, pinout, alt-func, supply)
+- [ ] Fill the compatibility matrix; pick reference board(s) per compatible group (G1 first)
 
 ### Per-device portages
 - [ ] `src/<device>/Arduino/{core,variants,libraries,system}` from arduino packages (#43)

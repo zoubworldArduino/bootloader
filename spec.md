@@ -230,9 +230,10 @@ CRC, easy to drive from any terminal/host and trivial to parse small.
 
 The uploader that talks to the bootloader from a computer.
 
-- **Two implementations**, same protocol & CLI semantics:
+- **Three implementations**, same protocol & CLI semantics:
   - **C** — small, portable (POSIX + Win32 serial), static binaries.
   - **Java** — JVM, portable, jSerialComm for serial.
+  - **Python** — `pyserial`, scriptable, easiest to extend (directive #51).
 - **OS targets (top 5):** Windows, Linux, macOS, *BSD, (Android/Termux best-effort).
 - **Arch targets (top 5):** x86-64, x86, arm64 (aarch64), arm32, riscv64 (best-effort).
 - **SBC host platforms (directive #31):** Raspberry Pi **Zero / 2 / 3 / 4 / 5** and main
