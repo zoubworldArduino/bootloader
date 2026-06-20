@@ -38,4 +38,11 @@ else
   $(error Unknown APP '$(APP)' — use arduino or blhex)
 endif
 
+# Transport selection (TRANSPORT=usart|i2c). USART is built in; I2C adds its driver.
+TRANSPORT ?= usart
+ifeq ($(TRANSPORT),i2c)
+  CPU_DEF += -DBL_TRANSPORT_I2C
+  PORT_SRCS += src/samd20/driver/sercom/driver_sercom_i2c_U2201.c
+endif
+
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

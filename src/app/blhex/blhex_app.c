@@ -11,10 +11,8 @@
 #include "hal.h"
 #include "transport.h"
 #include "bl_protocol.h"
-#include "config.h"
+#include "app_transport.h"
 #include "blhex.h"
-#include "driver_sercom_U2201.h"
-#include "driver_port_U2210.h"
 
 static uint8_t    s_page[64];
 static bl_image_t s_img;
@@ -24,15 +22,7 @@ static bl_status_t emit(uint8_t c) { return transport_putc(c); }
 
 static void blhex_begin(void)
 {
-    port_u2210_set_mux(BL_UART_TX_PIN, BL_UART_PINMUX);
-    port_u2210_set_mux(BL_UART_RX_PIN, BL_UART_PINMUX);
-
-    transport_cfg_t cfg = { 0 };
-    cfg.instance  = BL_UART_SERCOM;
-    cfg.bitrate   = BL_UART_BAUD;
-    cfg.pin_rx_tx = (uint16_t)((BL_UART_RXPO & 0x3u) | ((BL_UART_TXPO & 0x1u) << 4));
-    transport_select(&sercom_u2201_usart, &cfg);
-
+    bl_setup_transport();          /* USART or I2C, per config */
     bl_image_begin(&s_img, s_page);
     blhex_init(&s_eng, emit, &s_img);
     hal_led(true);

@@ -22,6 +22,7 @@ BIN     := $(BUILD)/bootloader_$(APP).bin
 COMMON_SRCS := \
   src/core/bl_main.c \
   src/core/transport.c \
+  src/core/app_transport.c \
   src/core/bl_protocol.c \
   src/library/crc/crc.c
 

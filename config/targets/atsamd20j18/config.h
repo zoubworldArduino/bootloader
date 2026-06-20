@@ -27,4 +27,11 @@
 #define BL_UART_RXPO     1u            /* RX on PAD1 */
 #define BL_UART_TXPO     0u            /* TX on PAD0 */
 
+/* --- Alternate transport: I2C target (build with TRANSPORT=i2c) ------------ */
+#define BL_I2C_SERCOM    3u            /* SERCOM3 as I2C target */
+#define BL_I2C_ADDR      0x42u         /* 7-bit target address */
+#define BL_I2C_SDA_PIN   22u           /* PA22 = SERCOM3/PAD0 (mux C) */
+#define BL_I2C_SCL_PIN   23u           /* PA23 = SERCOM3/PAD1 (mux C) */
+#define BL_I2C_PINMUX    2u            /* peripheral function C */
+
 #endif /* BL_CONFIG_H */
