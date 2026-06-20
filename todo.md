@@ -107,7 +107,13 @@
 **RISC-V (RV32, riscv64-unknown-elf-gcc):**
 - [x] **GD32VF103** (RV32IMAC, Bumblebee/Nuclei) — 5th ISA, toolchain-verified build
       (_start asm, USART0/FMC/GPIO, -nostdlib). Builds 2400 B. Core/lib unchanged.
-- [ ] ESP32-C3 / other RISC-V (per-part regs); verify on HW
+- [x] **ESP32-C3** (RV32IMC, Espressif, 2nd RISC-V vendor) — toolchain-verified build
+      (_start asm in SRAM/IRAM, UART0/GPIO/SPI-flash/HAL, -nostdlib, -march=rv32imc).
+      blhex 2108 B / arduino 1680 B. Core/lib unchanged. EXTERNAL XIP SPI flash:
+      read via cache window is real; erase/write are a DOCUMENTED stub (ROM SPIFlash
+      glue is HW-specific). Minimal hand-written regs (src/esp32c3/soc/esp32c3_regs.h).
+- [ ] ESP32-C3: real flash erase/write via ROM SPIFlash (cache-off, IRAM); verify on HW
+- [ ] other RISC-V (per-part regs); verify on HW
 **MIPS32 (PIC32M — needs XC32):**
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT
 **PIC16 8-bit (needs XC8, separate build path):**

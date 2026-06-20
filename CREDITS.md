@@ -11,6 +11,17 @@ we **respect every third-party license**, keep original **author names** and the
 | `src/samd20/cmsis/` | ATSAMD20J18 Device Family Pack headers | Microchip Technology Inc. | Microchip header license (use with Microchip products) | Microchip `ATSAMD20_DFP`; mirrored under `extern/mchp-bootloader-uart/.../packs/ATSAMD20J18_DFP` |
 | `cmsis/core/` | ARM CMSIS Core (Cortex-M0+) | ARM Limited | Apache-2.0 | ARM CMSIS 4.5.0 (`.../tools/CMSIS/4.5.0/CMSIS/Include`) |
 
+## Hand-written device headers (NOT vendored — clean-room from public manuals)
+
+These minimal register headers were typed by hand from the published vendor
+Technical Reference Manuals (register names/addresses are facts, not copyrightable
+code). They are our own files under Apache-2.0; no vendor SDK header was copied:
+
+| Path | Reference manual |
+|---|---|
+| `src/gd32vf103/gd32vf103.h` | GigaDevice GD32VF103 User Manual |
+| `src/esp32c3/soc/esp32c3_regs.h` | Espressif ESP32-C3 Technical Reference Manual |
+
 ## Reference implementations studied (NOT copied)
 
 We studied the mechanics of these to design our own clean-room code (see `extern/`):
