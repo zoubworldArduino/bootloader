@@ -78,7 +78,12 @@
       clock (OSC48M/MCLK/PCHCTRL) + SERCOM. Builds 3572 B.
 - [x] **STM32F405RG (STMicroelectronics, M4)** — vendor independence; FPEC flash, USART2,
       reuses M3/M4 startup. Builds 2800 B. (STM32F407 = same family, needs its part header.)
-- [ ] SAME51 (M4F); SAML11 (M23, TrustZone); STM32G431; NXP MK64F
+- [x] **SAME51J20A (M4F)** — 6th ARM family / 4th ARM core (M0+→M3→M4→M4F). SERCOM
+      family like SAMC21 (GCLK PCHCTRL/MCLK, 48 MHz DFLL reset clock) but a DIFFERENT
+      flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte
+      ADDR). Reuses SAMD PORT + shared SERCOM transport + M3/M4 startup. SERCOM APB
+      clocks split across APBA/APBB/APBD. 1 MB flash / 256 KB RAM. Builds 3780 B.
+- [ ] SAML11 (M23, TrustZone); STM32G431; NXP MK64F; SAME53/54 (= U2409, J20A clone)
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [ ] RP2040 / RP2350 (Pico)
 **AVR 8-bit (avr-gcc):**

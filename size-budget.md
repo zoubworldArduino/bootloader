@@ -63,6 +63,26 @@ Record the delta below.
 | SAMD21 SAM-BA USB | base + USB-CDC + samba | ~8–9 KB |
 | CAN ECU | base + CAN + uds | ~7.5 KB |
 
+## Per-target measured `.text` (blhex personality, USART, `-Os`)
+
+Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
+
+| Target | Core / ISA | text (B) | Notes |
+|---|---|---|---|
+| atsamd20j18 | Cortex-M0+ (ARMv6-M) | 3604 | reference SAMD2x |
+| atsamd21g18a | Cortex-M0+ | 3604 | reuses SAMD20 drivers |
+| atsamc21g18a | Cortex-M0+ | 3572 | SAMC21 clock/SERCOM |
+| atsame51j20a | Cortex-M4F (ARMv7-M) | 3780 | NVMCTRL U2409 (8 KB block / 512 B page) |
+| atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
+| stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
+| atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
+| atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
+| gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
+
+> Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
+> all rows; only the per-MCU driver layer (A) differs. SAME51 added the U2409 flash IP
+> (block erase + page write, command in CTRLB) without touching the shared layers.
+
 ## Design rules for low footprint
 
 - No dynamic allocation; static buffers sized to `page_size`.

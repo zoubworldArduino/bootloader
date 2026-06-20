@@ -1,44 +1,31 @@
-# RESUME checkpoint (paused per directive #39)
+# RESUME checkpoint (paused per directive: "pause 2h then continue")
 
-- **Paused at:** 2026-06-20 03:14 CEST. **Resume target:** ~2026-06-20 07:14 CEST (+4h).
-  Resume-after epoch: **1781932442**.
-- **Active slice (directive #29):** ATSAMD20J18 / USART / arduino-like bootloader.
-- **Method reminder:** tree → APIs(.h) → impl(.c); one MCU/one protocol slice; commit on
-  compile-OK; author = zoubata <zoubata@yahoo.fr> only (never Claude / never the real
-  pro/personal emails — those live ONLY in ~/.claude memory).
+- **Paused at:** 2026-06-20 15:44 CEST. **Resume target:** ~2026-06-20 17:44 CEST (+2h).
+  Resume-after epoch: **1781970265**.
+- **Then:** continue autonomously ("continue ; continue") — keep adding CPU support.
 
-## Done so far (this slice)
-- Common APIs: `include/{bl_types,hal,transport(+autoprobe),bl_protocol,bl_app}.h`.
-- Library APIs: `crc,hexparse,stk500,samba,xmodem` (.h). blhex dir created (no .h yet).
-- SAMD20 driver IMPL done: `gclk_U2102.{c,h}`, `port_U2210.{c,h}`, `nvmctrl_U2207.{c,h}`.
-- SAMD20 `startup/startup_samd20.c` (vectors, Reset, VTOR, calls `bl_main()`).
-- Linkers: `samd20j18_{bootzone,boot2nd,app}.ld` (#32). Vendored `src/samd20/cmsis/` +
-  `cmsis/core/`. CREDITS.md, LICENSE (Apache-2.0 © zoubata). git init (zoubata identity).
-- Build include flags discovered: `-mcpu=cortex-m0plus -mthumb -Isrc/samd20/cmsis
-  -Icmsis/core -Iinclude -D__ATSAMD20J18__`.
+## State (22 commits, branch master, author zoubata)
+- **8 buildable CPUs / 3 ISAs:** ARM (SAMD20J18, SAMD21G18A, SAMC21G18A, SAM3X8E/Due,
+  STM32F405RG), AVR (ATmega328P, ATmega2560), RISC-V (GD32VF103). + AT32UC3 (AVR32)
+  written but not buildable (no avr32-gcc).
+- Build matrix: `make TARGET=<t> APP=<arduino|blhex|gateway> [TRANSPORT=usart|i2c|spi]`.
+- 3 transports (USART/I2C/SPI), 3 personalities, 3 host uploaders (py/c/java), blhex
+  protocol; host tests 21/21 + `make test-interop`.
+- `include/`→`src/include/`, `linker/`→`src/linker/`. CMSIS per target; `cmsis/core`
+  (4.5) + `cmsis/core5` (CMSIS_5 for M4). Makefile handles `.S`, `CMSIS_CORE`, `SPECS`.
 
-## NEXT STEPS (resume here, in order) → reach compile-OK → commit
-1. **SERCOM USART driver** `src/samd20/driver/sercom/driver_sercom_U2201.{h,c}`.
-   ⚠️ This 2022 DFP uses the **flat register style**. SERCOM union members:
-   `USART_INT` (internal clock — use for async UART) and `USART_EXT`. Registers are named
-   `SERCOM_CTRLA/CTRLB/BAUD/INTFLAG/STATUS/SYNCBUSY/DATA`; field macros use the
-   `SERCOM_USART_INT_*` prefix (e.g. `SERCOM_USART_INT_CTRLA_MODE(1)` = USART w/ internal
-   clock, `..._CTRLA_DORD`, `..._CTRLB_RXEN/TXEN`, `..._INTFLAG_RXC/DRE`). **Verify exact
-   USART_INT member names in `src/samd20/cmsis/component/sercom.h` before coding.**
-   Expose `extern const transport_drv_t sercom_u2201_usart;` (init/getc/putc/data_ready).
-   SERCOM3 + pin mux as the arduino default (confirm pins later via config).
-2. Core glue: `src/core/transport.c` (select/active/wrappers/autoprobe),
-   `src/core/bl_protocol.c` (image mgr on hal_flash), `src/library/crc/crc.c`.
-3. `src/samd20/hal_samd20.c` — implement hal.h (clock_init→gclk, flash_*→nvmctrl,
-   led/trigger→port, jump_to_app: set MSP+VTOR+branch, memmap{flash 256K, app_base 0x2000,
-   page 64, erase 256, bl 0x2000}).
-4. `src/library/samba/samba.c` — arduino-like SAM-BA monitor subset (V/N/W/w/R/G).
-5. `src/app/arduino/arduino_app.c` — `bl_main()`: hal init, trigger check, select USART
-   transport, run samba; jump to app.
-6. `config/targets/atsamd20j18.{h,mk}` + top-level **`Makefile`** (TARGET=atsamd20j18,
-   bootzone profile; debug+verbose and release profiles).
-7. **Compile** (`make TARGET=atsamd20j18`), fix errors, `arm-none-eabi-size`, record in
-   size-budget.md. → **git commit** "samd20 usart arduino-like: first compile-OK".
-8. Then test artifacts (#36): build BL in app area (boot2nd) + `test/app_uart/` basic app.
+## Toolchains present: arm-none-eabi-gcc, avr-gcc, riscv64-unknown-elf-gcc, gcc, clang.
+## Missing (blocked): avr32-gcc (UC3), xc32 (PIC32-MIPS), xc8 (PIC16), xtensa (ESP32-S3).
 
-## Open questions (ask.md): all Q1–Q9 answered. None blocking.
+## NEXT on resume (pick a buildable CPU, follow the established pattern)
+1. **SAME51** (Cortex-M4F) — SERCOM family like SAMC21 (newer-gen GCLK/MCLK/OSCCTRL),
+   dual-bank NVMCTRL; reuse SAMC21 clock/sercom pattern, new NVMCTRL variant. CMSIS in
+   the zoubata CMSIS-Atmel pack (same source as samd/samc).
+2. **STM32G431** (Cortex-M4) — ST, FPEC-like flash (G4 differs from F4); needs ST G4
+   CMSIS (fetch when network up, or check extern/openblt).
+3. **RP2040** (Pico, M0+) — different (boot2 + XIP flash); or **ESP32-C3** (RISC-V).
+4. Or WRITE the blocked ports (PIC32-MIPS, PIC16, ESP32-S3) ready-to-compile.
+
+Process reminder: tree→.h→.c; commit on compile-OK/tests-OK; author zoubata only (never
+Claude, never the real emails); update todo.md; run the full sweep + `make test` after.
+Watch disk (~8 GB free; build/ is regenerable, clean if tight).
