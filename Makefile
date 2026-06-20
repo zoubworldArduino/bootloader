@@ -59,19 +59,35 @@ test:
 	  test/host/mock_hal.c test/host/test_blhex.c -o build/host/test_blhex
 	./build/host/test_blhex
 
-# Interop: Python uploader output -> C blhex engine (host↔firmware cross-check).
+# Host uploaders (3 langs) build helpers.
+.PHONY: host-c host-java
+host-c:
+	@mkdir -p build/host
+	$(HOST_CC) -std=gnu11 -Wall -Iinclude -Isrc/library/crc \
+	  host/c/blhex_upload.c src/library/crc/crc.c -o build/host/blhex_upload_c
+host-java:
+	@mkdir -p build/host/java
+	javac -d build/host/java host/java/BlhexUpload.java
+
+# Interop: each uploader (python/c/java) -> C blhex engine (host↔firmware cross-check).
 .PHONY: test-interop
-test-interop:
+test-interop: host-c host-java
 	@mkdir -p build/host
 	$(HOST_CC) -std=gnu11 -Wall $(HOST_INC) src/library/crc/crc.c src/core/bl_protocol.c \
 	  src/library/hexparse/hexparse.c src/library/blhex/blhex.c \
 	  test/host/mock_hal.c test/host/blhex_pipe.c -o build/host/blhex_pipe
 	@python3 host/python/blhex_upload.py --selftest
+	@build/host/blhex_upload_c --selftest
+	@java -cp build/host/java BlhexUpload --selftest
 	@python3 -c "open('build/host/tiny.bin','wb').write(bytes(range(1,9)))"
-	@out=$$(python3 host/python/blhex_upload.py --dry-run build/host/tiny.bin --addr 0x2000 --go 2>/dev/null | ./build/host/blhex_pipe); \
-	  echo "$$out"; \
-	  echo "$$out" | grep -q "jump=0x00002000 flash@2000=0102030405060708" \
-	    && echo "INTEROP OK" || { echo "INTEROP FAIL"; exit 1; }
+	@exp="jump=0x00002000 flash@2000=0102030405060708"; \
+	 for u in \
+	   "python3 host/python/blhex_upload.py --dry-run build/host/tiny.bin --addr 0x2000 --go" \
+	   "build/host/blhex_upload_c build/host/tiny.bin --addr 0x2000 --go --dry-run" \
+	   "java -cp build/host/java BlhexUpload build/host/tiny.bin --addr 0x2000 --go --dry-run"; do \
+	   out=$$($$u 2>/dev/null | ./build/host/blhex_pipe); \
+	   echo "$$out" | grep -q "$$exp" && echo "  OK: $$u" || { echo "  FAIL: $$u -> $$out"; exit 1; }; \
+	 done; echo "INTEROP OK (python, c, java)"
 
 $(BUILD)/%.o: %.c
 	@mkdir -p $(dir $@)

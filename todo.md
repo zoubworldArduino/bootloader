@@ -86,7 +86,9 @@
 - [ ] `host/java/` uploader (jSerialComm)
 - [x] `host/python/` uploader (pyserial) — directive #51; speaks blhex, selftest +
       `make test-interop` cross-checks output against the C engine (host↔firmware ✅)
-- [ ] `host/c/`, `host/java/` uploaders (mirror the Python one)
+- [x] `host/c/` + `host/java/` uploaders (mirror Python); all 3 cross-checked vs the C
+      engine by `make test-interop` (selftest + dry-run→engine) ✅
+- [ ] add real serial paths: C Win32, Java jSerialComm (POSIX C + pyserial done)
 - [ ] OS: Windows/Linux/macOS/BSD · Arch: x86-64/x86/arm64/arm32/riscv64
 - [ ] SBC host platforms: RPi Zero/2/3/4/5 + competitors (BeagleBone/Orange/Radxa/Jetson)
 - [ ] Speaks `blhex` + standard personalities (bossac-like, avrdude-like); proto spec in `docs/`
