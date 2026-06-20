@@ -17,3 +17,10 @@ We studied the mechanics of these to design our own clean-room code (see `extern
 Optiboot (GPL), Arduino cores (LGPL), Adafruit uf2-samdx1, MCUboot (Apache-2.0),
 Microchip MPLAB Harmony bootloaders, ST Open Bootloader, NXP Kinetis MCUBOOT, OpenBLT.
 Algorithms/conventions reused are reimplemented; this file records the lineage.
+
+The RP2040 port (`src/rp2040/`) uses a **hand-written** minimal register header
+(`src/rp2040/regs/rp2040_regs.h`, our copyright) because the Raspberry Pi Pico SDK was
+not present on the build machine; addresses come from the public RP2040 datasheet. The
+bootrom flash-function interface and the boot2 + CRC32 image layout are RP2040 hardware
+contracts (datasheet 2.8.3 / 2.8.1.3.1); the BSD-3-Clause Pico SDK was studied for the
+ROM-lookup mechanics but no SDK code was copied.

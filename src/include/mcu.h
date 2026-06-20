@@ -25,6 +25,8 @@
 #  include "saml21j18b.h"        /* Cortex-M0+ low-power, OSC16M, reuses NVMCTRL U2207 */
 #elif defined(STM32F405xx) || defined(STM32F407xx) || defined(STM32F4)
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
+#elif defined(__RP2040__)
+#  include "rp2040_regs.h"       /* Raspberry Pi RP2040 Cortex-M0+, XIP QSPI flash, PL011 UART, ROM-function self-program */
 #elif defined(__AVR__)
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
 #elif defined(__riscv)

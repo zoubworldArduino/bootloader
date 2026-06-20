@@ -91,7 +91,18 @@
 - [ ] SAML11 (M23, TrustZone — flat-style CMSIS, needs flat-style drivers); STM32G431;
       NXP MK64F (Kinetis FTFE); SAME53/54 (= U2409, J20A clone)
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
-- [ ] RP2040 / RP2350 (Pico)
+- [x] **RP2040 (Raspberry Pi Pico, M0+)** — new vendor (Raspberry Pi); EXTERNAL QSPI
+      flash run in place (XIP @ 0x10000000). Particulars handled: 256-byte **boot2**
+      stage at the flash origin (bootrom checks a CRC32 in its last 4 bytes, then jumps
+      to flash_base+0x100) — RESERVED block + linker `.boot2` section (a CRC-valid boot2
+      must be placed there; HW TODO); self-program via the **bootrom flash functions**
+      (`connect_internal_flash`/`flash_range_erase` 4 KB/`flash_range_program` 256 B,
+      looked up through the ROM table at 0x14/0x18); PL011 UART0 (GPIO0/1), SIO LED
+      (GPIO25), VTOR set (M0+ has it). Minimal hand-written regs (no Pico SDK on host).
+      Reuses cmsis/core + M0+ startup pattern + shared core/lib UNCHANGED. Builds 3504 B
+      (blhex) / 2956 B (arduino), both warning-free. ⚠️ HW-validation TODOs: full clock
+      tree (XOSC+PLL→clk_peri/clk_sys), a CRC-valid boot2, and RAM-resident flash calls.
+- [ ] RP2350 (Pico 2, M33/Hazard3)
 **AVR 8-bit (avr-gcc):**
 - [x] **ATmega328P** (Uno) — builds with avr-gcc (blhex, text 3716 B, fits 4 KB boot).
       **Cross-ISA proven**: src/core + src/library compile UNCHANGED on ARM and AVR;
