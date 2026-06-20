@@ -15,6 +15,8 @@
 #  include "samd20j18.h"
 #elif defined(__SAMD21G18A__)
 #  include "samd21g18a.h"
+#elif defined(__SAM3X8E__)
+#  include "sam3x8e.h"           /* Cortex-M3 (ARMv7-M), EEFC flash, UART/PIO/PMC */
 #elif defined(__AVR__)
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
 #else
