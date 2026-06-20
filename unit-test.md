@@ -41,3 +41,14 @@
 | U6 | write below app_base → BL_ERR_RANGE | ✅ |
 | U2 | SAM-BA `V#` replies banner | ✅ |
 | — | SAM-BA `W,..#` reaches flash; `G,..#` flushes + jumps | ✅ |
+
+### blhex protocol (test_blhex) — 7/7
+
+| Case | What | Result |
+|---|---|---|
+| B1 | IDENTIFY (0xA0) → device info line | ✅ |
+| B2 | ERASE (0xA1) → region set to 0xFF | ✅ |
+| B3 | DATA + IMAGE_CRC + EOF → verify ACK '.' + flash matches | ✅ |
+| B4 | bad IMAGE_CRC → NAK '!' | ✅ |
+| B5 | GO (0xA3) → recorded jump | ✅ |
+| — | Intel-HEX checksum validated by hexparse | ✅ |

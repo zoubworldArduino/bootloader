@@ -51,8 +51,9 @@
 - [ ] `dfu` (USB-DFU 1.1), `uf2` (USB-MSC), `hid` (USB-HID)
 - [ ] `xmodem` (X/Y/Z), `mcuboot` (SMP)
 - [ ] CAN/serial: `uds` (ISO-TP+UDS), `canopen`, `modbus`, `xcp` — ref openblt
-- [ ] **`blhex`** — our own protocol: Intel-HEX base + ext records (IDENTIFY/ERASE/
-      IMAGE_CRC/GO/BLOCK), whole-image CRC-32 (`src/library/blhex/`) — directive #30
+- [x] **`blhex`** lib — Intel-HEX base + ext records (IDENTIFY/ERASE/IMAGE_CRC/GO),
+      whole-image CRC-32 (`src/library/blhex/` + `hexparse`), host-tested 7/7 (#30)
+- [ ] `blhex` as a selectable app personality (`src/app/blhex/`) + on a target build
 - [ ] (later) AVR109, STM32 AN3155, NXP kboot, J1939
 
 ### Target ports — 6 ISAs, ~40 MCUs

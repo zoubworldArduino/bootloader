@@ -35,7 +35,7 @@ typedef struct {
 /** Running parser state (tracks the extended-address base). */
 typedef struct {
     uint32_t base;         /**< Upper address bits from ext-addr records.   */
-    uint8_t  buf[32];      /**< Decode scratch for the current record.      */
+    uint8_t  buf[64];      /**< Decode scratch for the current record.      */
 } ihex_parser_t;
 
 void        ihex_init(ihex_parser_t *p);

@@ -45,12 +45,18 @@ all: $(HEX) $(BIN) size
 
 # Host unit tests (arch-agnostic core + protocol, mock HAL). No cross toolchain.
 HOST_CC ?= gcc
+HOST_INC := -Iinclude -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex
 test:
 	@mkdir -p build/host
-	$(HOST_CC) -std=gnu11 -Wall -Wextra -Iinclude -Isrc/library/crc -Isrc/library/samba \
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
 	  src/library/crc/crc.c src/core/bl_protocol.c src/library/samba/samba.c \
 	  test/host/mock_hal.c test/host/test_protocol.c -o build/host/test_protocol
 	./build/host/test_protocol
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
+	  src/library/crc/crc.c src/core/bl_protocol.c \
+	  src/library/hexparse/hexparse.c src/library/blhex/blhex.c \
+	  test/host/mock_hal.c test/host/test_blhex.c -o build/host/test_blhex
+	./build/host/test_blhex
 
 $(BUILD)/%.o: %.c
 	@mkdir -p $(dir $@)
