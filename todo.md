@@ -45,7 +45,9 @@
 - [x] USART (SERCOM) + **I2C target** (SERCOM) behind one `transport_drv_t`; selectable
       via `TRANSPORT=usart|i2c` (`src/core/app_transport.c`). Same personality runs on
       either → TAL abstraction validated (HW test pending). Foundation for gateway (#52).
-- [ ] SPI (target), CAN/CAN-FD, LIN, USB device stack (CDC/MSC/HID/DFU)
+- [x] **SPI target** (SERCOM) added — `TRANSPORT=spi` (2984 B). USART/I2C/SPI all from
+      one IP behind one `transport_drv_t`. (HW test pending.)
+- [ ] CAN/CAN-FD, LIN, USB device stack (CDC/MSC/HID/DFU)
 - [ ] Autoprobe across candidate pin-mux sets (Q3); multi-protocol on multiple pins (Q8)
 - [ ] `config/transports/*.h` defaults; per-target `config.h` protocol+pin list
 

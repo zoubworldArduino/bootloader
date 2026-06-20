@@ -571,4 +571,25 @@ first worked example); added a TODO phase to populate all MCUs.
 **Interpretation:** add a `gateway` personality that **relays frames from one transport to
 another** (e.g. USB → I2C/SPI/USART), source/dest transports + pins/IO-set chosen by
 config. Use case: program a **downstream MCU through** the bootloader (chained bridge).
-**Action:** added to `todo.md` (personalities). Backlog.
+**Action:** added to `todo.md` (personalities). Backlog. (Implemented later this session.)
+
+### #53 — Continue: do options 1, 2, 3
+> « ensuite tu fais 2 et 3 » (after finishing option 1)
+**Action:** delivered host uploaders C+Java (1), SAMD21 port (2), I2C transport (3);
+then AVR cross-ISA port and the gateway personality on subsequent "continue"s.
+
+### #54/#55 — Stop asking authorization for safe commands (gcc/grep/echo/cd/for…)
+> « ne demande plus d'autorisation sur les comment gcc grep echo, ... »
+> « ne demande plus pour un cd ou un for c'est autoriser »
+
+**Interpretation:** auto-allow safe build/inspection/shell commands so Pierre isn't
+prompted: gcc/g++/arm-none-eabi-*/avr-*, grep/sed/awk/find, echo/printf/cat/ls/head/tail,
+make, python3/java/javac, cd, for/while/if, and the project's working git commands.
+**Action:** added a broad wildcard allowlist in `.claude/settings.json` (the harness
+keeps re-accumulating exact commands in `settings.local.json`, which I leave to it).
+Recorded as standing authorization A8.
+
+### #56 — 3rd transport: SPI target
+> (continue) **Action:** added SERCOM SPI-target transport (`driver_sercom_spi_U2201.c`),
+selectable via `TRANSPORT=spi`; USART/I2C/SPI now all from one IP behind one
+`transport_drv_t`. Builds 2984 B (blhex); no regression.

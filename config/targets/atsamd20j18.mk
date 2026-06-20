@@ -47,6 +47,9 @@ TRANSPORT ?= usart
 ifeq ($(TRANSPORT),i2c)
   CPU_DEF += -DBL_TRANSPORT_I2C
   PORT_SRCS += src/samd20/driver/sercom/driver_sercom_i2c_U2201.c
+else ifeq ($(TRANSPORT),spi)
+  CPU_DEF += -DBL_TRANSPORT_SPI
+  PORT_SRCS += src/samd20/driver/sercom/driver_sercom_spi_U2201.c
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

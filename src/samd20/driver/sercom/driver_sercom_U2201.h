@@ -20,5 +20,7 @@
 extern const transport_drv_t sercom_u2201_usart;
 /** SERCOM-as-I2C-target transport driver instance (directive: 2nd transport). */
 extern const transport_drv_t sercom_u2201_i2c;
+/** SERCOM-as-SPI-target transport driver instance (3rd transport). */
+extern const transport_drv_t sercom_u2201_spi;
 
 #endif /* DRIVER_SERCOM_U2201_H */

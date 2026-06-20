@@ -24,7 +24,10 @@
 | A6 | 2026-06-19 | **Create the git repo and commit** at each major compile-OK / tests-OK milestone (directive #35). Commit to the project's default branch (it's Pierre's own new repo). |
 | A7 | 2026-06-19 | **Author all code & commits as `zoubata <zoubata@yahoo.fr>`** (directive #34) — never attribute to Claude; no "Co-Authored-By: Claude" trailer. |
 
+| A8 | 2026-06-20 | **Don't prompt for safe commands** (directives #54/#55): gcc/g++/arm-none-eabi-*/avr-*, grep/sed/awk/find, echo/printf/cat/ls/head/tail/wc, make, python3/java/javac, cd, for/while/if, and working git (status/add/commit/log/diff/mv/checkout/clone/config/init/grep). Encoded in `.claude/settings.json`. |
+
 > Note on A6: pushing to a remote is still NOT authorized (local commits only) until Pierre says so.
+> Note on A8: still prompt for genuinely destructive/external commands (rm -rf, git push, curl/wget POST, sudo).
 
 ## Not yet authorized (will ask via ask.md before doing)
 

@@ -22,6 +22,14 @@ void bl_setup_transport(void)
     cfg.instance = BL_I2C_SERCOM;
     cfg.address  = BL_I2C_ADDR;
     transport_select(&sercom_u2201_i2c, &cfg);
+#elif defined(BL_TRANSPORT_SPI)
+    /* SERCOM SPI target on the configured pins. */
+    port_u2210_set_mux(BL_SPI_MOSI_PIN, BL_SPI_PINMUX);
+    port_u2210_set_mux(BL_SPI_SCK_PIN,  BL_SPI_PINMUX);
+    port_u2210_set_mux(BL_SPI_MISO_PIN, BL_SPI_PINMUX);
+    transport_cfg_t cfg = { 0 };
+    cfg.instance = BL_SPI_SERCOM;
+    transport_select(&sercom_u2201_spi, &cfg);
 #else
     /* USART (default). */
     port_u2210_set_mux(BL_UART_TX_PIN, BL_UART_PINMUX);

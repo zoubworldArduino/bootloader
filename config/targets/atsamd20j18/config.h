@@ -34,6 +34,13 @@
 #define BL_I2C_SCL_PIN   23u           /* PA23 = SERCOM3/PAD1 (mux C) */
 #define BL_I2C_PINMUX    2u            /* peripheral function C */
 
+/* --- Alternate transport: SPI target (build with TRANSPORT=spi) ------------ */
+#define BL_SPI_SERCOM    1u            /* SERCOM1 as SPI target */
+#define BL_SPI_MOSI_PIN  16u           /* PA16 = SERCOM1/PAD0 (mux C) */
+#define BL_SPI_SCK_PIN   17u           /* PA17 = SERCOM1/PAD1 (mux C) */
+#define BL_SPI_MISO_PIN  18u           /* PA18 = SERCOM1/PAD2 (mux C) */
+#define BL_SPI_PINMUX    2u            /* peripheral function C */
+
 /* --- Gateway downstream link (APP=gateway): I2C on a 2nd SERCOM ------------ */
 /* Host side = USART (BL_UART_* on SERCOM3); downstream = I2C on SERCOM0. */
 #define GW_DN_I2C_SERCOM 0u
