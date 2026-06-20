@@ -88,7 +88,9 @@
 - [ ] AT90CAN128, AT90USB1287
 - [ ] AVR Dx/Ex: AVR DA/DB/DD/EA/EB (32DB28, 64DA32, 128DB48, …)
 **AVR32 (AT32UC3 — needs avr32-gcc):**
-- [ ] AT32UC3 A1/A4/B/C/L
+- [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
+      4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).
+- [ ] AT32UC3 A1/A4/B/C/L (per-part configs); verify on real toolchain
 **MIPS32 (PIC32M — needs XC32):**
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT
 **PIC16 8-bit (needs XC8, separate build path):**

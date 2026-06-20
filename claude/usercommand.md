@@ -593,3 +593,18 @@ Recorded as standing authorization A8.
 > (continue) **Action:** added SERCOM SPI-target transport (`driver_sercom_spi_U2201.c`),
 selectable via `TRANSPORT=spi`; USART/I2C/SPI now all from one IP behind one
 `transport_drv_t`. Builds 2984 B (blhex); no regression.
+
+### continue — CPU support breadth
+ATmega2560 (AVR-family reuse, FAR flash), SAM3X8E/Due (Cortex-M3, EEFC/UART/PIO/PMC),
+SAMC21 (newer-gen OSCCTRL/MCLK/PCHCTRL). 7 CPUs / 2 ISAs / 3 ARM cores, all compile-OK.
+
+### #57 — Implement the UC3 (AT32UC3 / AVR32)
+> « implement aussi les UC3 »
+
+**Interpretation:** add an AT32UC3 (AVR32 — a distinct 32-bit ISA) port.
+**Blocker (one-line, honest):** `avr32-gcc` is NOT installed and the Atmel AVR32 / AT32UC3
+device headers (ASF) are not present → I can write the port but **cannot compile/verify**
+it here. To build it: install the legacy Atmel AVR32 GNU toolchain + AVR32 headers (ASF).
+**Action:** implemented the UC3 port (startup/EVBA, FLASHC flash, USART, GPIO, hal) with a
+minimal `uc3_regs.h` (flagged UNVERIFIED) + config/.mk (avr32-gcc); excluded from the CI
+sweep (no toolchain); documented the blocker in `src/at32uc3/README.md`, `toolchains.md`.
