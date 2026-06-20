@@ -29,6 +29,8 @@
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
 #elif defined(__AVR__)
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
+#elif defined(__ESP32C3__)
+#  include "esp32c3_regs.h"      /* Espressif RISC-V RV32IMC, external XIP SPI flash */
 #elif defined(__riscv)
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
 #else

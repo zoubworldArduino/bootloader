@@ -13,6 +13,17 @@ we **respect every third-party license**, keep original **author names** and the
 | `src/same51/cmsis/`, `src/saml21/cmsis/` | SAME51 / SAML21 CMSIS device headers | Microchip Technology Inc. (Atmel) | Apache-2.0 | `cmsis-header-sam` (same51, saml21b) |
 | `src/kinetis/cmsis/MK64F12.h`, `system_MK64F12.h` | Kinetis MK64F12 CMSIS device header | Freescale Semiconductor, Inc. (NXP) | BSD-3-Clause | `extern/nxp-kinetis-mcuboot/.../devices/MK64F12` |
 
+## Hand-written device headers (NOT vendored — clean-room from public manuals)
+
+These minimal register headers were typed by hand from the published vendor
+Technical Reference Manuals (register names/addresses are facts, not copyrightable
+code). They are our own files under Apache-2.0; no vendor SDK header was copied:
+
+| Path | Reference manual |
+|---|---|
+| `src/gd32vf103/gd32vf103.h` | GigaDevice GD32VF103 User Manual |
+| `src/esp32c3/soc/esp32c3_regs.h` | Espressif ESP32-C3 Technical Reference Manual |
+
 ## Reference implementations studied (NOT copied)
 
 We studied the mechanics of these to design our own clean-room code (see `extern/`):

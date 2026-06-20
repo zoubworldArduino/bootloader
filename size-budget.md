@@ -80,6 +80,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
 | atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
 | gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
+| esp32c3 | RV32IMC | 2108 | Espressif RISC-V, external XIP SPI flash, -nostdlib (arduino: 1680) |
 
 > Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
 > all rows; only the per-MCU driver layer (A) differs. SAME51 added the U2409 flash IP
