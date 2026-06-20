@@ -10,6 +10,8 @@ we **respect every third-party license**, keep original **author names** and the
 |---|---|---|---|---|
 | `src/samd20/cmsis/` | ATSAMD20J18 Device Family Pack headers | Microchip Technology Inc. | Microchip header license (use with Microchip products) | Microchip `ATSAMD20_DFP`; mirrored under `extern/mchp-bootloader-uart/.../packs/ATSAMD20J18_DFP` |
 | `cmsis/core/` | ARM CMSIS Core (Cortex-M0+) | ARM Limited | Apache-2.0 | ARM CMSIS 4.5.0 (`.../tools/CMSIS/4.5.0/CMSIS/Include`) |
+| `src/same51/cmsis/`, `src/saml21/cmsis/` | SAME51 / SAML21 CMSIS device headers | Microchip Technology Inc. (Atmel) | Apache-2.0 | `cmsis-header-sam` (same51, saml21b) |
+| `src/kinetis/cmsis/MK64F12.h`, `system_MK64F12.h` | Kinetis MK64F12 CMSIS device header | Freescale Semiconductor, Inc. (NXP) | BSD-3-Clause | `extern/nxp-kinetis-mcuboot/.../devices/MK64F12` |
 
 ## Reference implementations studied (NOT copied)
 

@@ -14,3 +14,6 @@ extern/
 # Editor / OS
 *.swp
 .DS_Store
+
+# agent worktrees (git worktree dirs, never commit)
+.claude/worktrees/

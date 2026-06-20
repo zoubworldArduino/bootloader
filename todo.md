@@ -88,8 +88,14 @@
       verbatim; only the clock differs (OSC16M @ 16 MHz, GCLK PCHCTRL/MCLK) and the
       SERCOM APB enable is per-instance (SERCOM0..4 APBC, SERCOM5 APBD). 256 KB /
       32 KB. Builds 3596 B.
+- [x] **MK64FN1M0VLL12 (NXP/Freescale Kinetis, M4F)** — 3rd ARM VENDOR (after Atmel/
+      Microchip and ST). 4th ARM flash IP: **FTFE** (FCCOB command file, 4 KB sector /
+      8 B phrase), launch executed FROM RAM (.ramfunc) since the BL shares flash block 0
+      with the app. Two Kinetis-isms in startup: reset watchdog disable + flash config
+      field @ 0x400 (FSEC=0xFE unsecured). MCG kept in FEI reset mode (~20.97 MHz).
+      Vendored Freescale BSD-3 CMSIS header. Builds 3724 B.
 - [ ] SAML11 (M23, TrustZone — flat-style CMSIS, needs flat-style drivers); STM32G431;
-      NXP MK64F (Kinetis FTFE); SAME53/54 (= U2409, J20A clone)
+      SAME53/54 (= U2409, J20A clone)
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [ ] RP2040 / RP2350 (Pico)
 **AVR 8-bit (avr-gcc):**
