@@ -28,7 +28,8 @@ COMMON_SRCS := \
 SRCS := $(COMMON_SRCS) $(TARGET_SRCS)
 OBJS := $(sort $(patsubst %.c,$(BUILD)/%.o,$(SRCS)))   # sort also de-dups
 
-INC := -Iinclude -Icmsis/core $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
+CMSIS_CORE ?= cmsis/core
+INC := -Iinclude -I$(CMSIS_CORE) $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
 
 CFLAGS := $(MCPU) $(CPU_DEF) $(INC) -std=gnu11 -Wall -Wextra \
           -ffunction-sections -fdata-sections -fno-common
