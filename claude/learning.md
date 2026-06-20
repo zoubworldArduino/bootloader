@@ -21,6 +21,16 @@
   "N transports × M personalities" combinatorial without code duplication — the reason the
   TAL and the application-personality interfaces are separate.
 
+- **Match the CMSIS pack style to the driver code.** Microchip ships two header styles:
+  legacy CMSIS-Atmel (`PORT->Group[].DIRSET.reg`, `SERCOM3->USART.CTRLA.reg`) vs the 2022
+  "flat" DFP (`PORT_REGS`, `SERCOM_CTRLA`). Pick the pack matching the code; mixing won't
+  compile. We vendored the legacy samd20 pack (`-D__SAMD20J18__`).
+
+- **Make recipes run under /bin/sh (dash), not bash.** `printf '\x01'` works in bash but
+  dash's printf doesn't grok `\xHH` — it wrote literal text. Use octal `\001` or generate
+  binary via `python3` in the recipe. Caught it via `make test-interop` (good that it
+  asserted the bytes).
+
 - **Vendor references are heavy.** Cloning Microchip Harmony app repos pulled whole device
   packs (hundreds of MB each); OpenBLT was 1.6 GB. Disk hit 93%. Lesson: shallow-clone,
   drop `.git`, and treat extern/ as study-only — don't let it grow unbounded.

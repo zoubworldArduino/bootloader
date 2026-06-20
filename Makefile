@@ -59,6 +59,20 @@ test:
 	  test/host/mock_hal.c test/host/test_blhex.c -o build/host/test_blhex
 	./build/host/test_blhex
 
+# Interop: Python uploader output -> C blhex engine (host↔firmware cross-check).
+.PHONY: test-interop
+test-interop:
+	@mkdir -p build/host
+	$(HOST_CC) -std=gnu11 -Wall $(HOST_INC) src/library/crc/crc.c src/core/bl_protocol.c \
+	  src/library/hexparse/hexparse.c src/library/blhex/blhex.c \
+	  test/host/mock_hal.c test/host/blhex_pipe.c -o build/host/blhex_pipe
+	@python3 host/python/blhex_upload.py --selftest
+	@python3 -c "open('build/host/tiny.bin','wb').write(bytes(range(1,9)))"
+	@out=$$(python3 host/python/blhex_upload.py --dry-run build/host/tiny.bin --addr 0x2000 --go 2>/dev/null | ./build/host/blhex_pipe); \
+	  echo "$$out"; \
+	  echo "$$out" | grep -q "jump=0x00002000 flash@2000=0102030405060708" \
+	    && echo "INTEROP OK" || { echo "INTEROP FAIL"; exit 1; }
+
 $(BUILD)/%.o: %.c
 	@mkdir -p $(dir $@)
 	$(CC) $(CFLAGS) -c $< -o $@

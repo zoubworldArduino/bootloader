@@ -52,3 +52,10 @@
 | B4 | bad IMAGE_CRC → NAK '!' | ✅ |
 | B5 | GO (0xA3) → recorded jump | ✅ |
 | — | Intel-HEX checksum validated by hexparse | ✅ |
+
+### Host↔firmware interop (`make test-interop`)
+
+| Case | What | Result |
+|---|---|---|
+| I1 | Python uploader `--selftest` (crc32, ihex checksum, EOF) | ✅ |
+| I2 | Python uploader output → C blhex engine → flash + jump match | ✅ INTEROP OK |

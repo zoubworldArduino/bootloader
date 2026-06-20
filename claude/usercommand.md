@@ -562,3 +562,13 @@ first worked example); added a TODO phase to populate all MCUs.
 **Interpretation:** the host uploader gets a **third** implementation in **Python**
 (pyserial), alongside C and Java.
 **Action:** updated `spec.md` §11 (three impls) and `todo.md` host tooling (`host/python/`).
+
+### #52 — TODO: gateway/bridge personality
+> « en todo tu ajoute une fonction gateway : ou l'app bootloader, se comporte comme une
+> passerel, example a partir de l'usb, il retransmet les trames, en i2c ou spi ou usart,
+> ... en fonction des option choisit et sur les pin/IOSET choisit »
+
+**Interpretation:** add a `gateway` personality that **relays frames from one transport to
+another** (e.g. USB → I2C/SPI/USART), source/dest transports + pins/IO-set chosen by
+config. Use case: program a **downstream MCU through** the bootloader (chained bridge).
+**Action:** added to `todo.md` (personalities). Backlog.

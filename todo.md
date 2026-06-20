@@ -55,6 +55,9 @@
       whole-image CRC-32 (`src/library/blhex/` + `hexparse`), host-tested 7/7 (#30)
 - [x] `blhex` as a selectable app personality (`src/app/blhex/`); `make APP=blhex` builds
       on SAMD20 (3596 B). App selection via `APP=arduino|blhex` (bl_main moved to core).
+- [ ] **`gateway`** personality (directive #52): bridge/relay frames from one transport
+      to another (e.g. USB → I2C/SPI/USART), source/dest + pins/IO-set chosen by config.
+      Enables programming a downstream MCU *through* the bootloader (chained).
 - [ ] (later) AVR109, STM32 AN3155, NXP kboot, J1939
 
 ### Target ports — 6 ISAs, ~40 MCUs
@@ -81,7 +84,9 @@
 ### Host / PC tooling — directive #30/#31/#51
 - [ ] `host/c/` uploader (POSIX + Win32 serial), static builds
 - [ ] `host/java/` uploader (jSerialComm)
-- [ ] `host/python/` uploader (pyserial) — directive #51
+- [x] `host/python/` uploader (pyserial) — directive #51; speaks blhex, selftest +
+      `make test-interop` cross-checks output against the C engine (host↔firmware ✅)
+- [ ] `host/c/`, `host/java/` uploaders (mirror the Python one)
 - [ ] OS: Windows/Linux/macOS/BSD · Arch: x86-64/x86/arm64/arm32/riscv64
 - [ ] SBC host platforms: RPi Zero/2/3/4/5 + competitors (BeagleBone/Orange/Radxa/Jetson)
 - [ ] Speaks `blhex` + standard personalities (bossac-like, avrdude-like); proto spec in `docs/`
