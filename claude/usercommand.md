@@ -481,3 +481,48 @@ Cortex-M4F. The driver layer will need AVR32 + MIPS ports (toolchains avr32-gcc 
 ISA). **STM32G431** = ARM Cortex-M4. **AVR32DB28 / AVR64DA32 / AVR128DB48** = the modern
 **AVR Dx** 8-bit family (new NVMCTRL; NOT the AVR32 UC3 line).
 **Action:** added to `todo.md` Phase 4e.
+
+### #43 — TODO: per-device Arduino portage in src/<device>/Arduino/
+> « en todo : dans src/<device>/Arduino/ tu mettera les portage de
+> /home/pierre/.arduino15/packages/arduino/hardware/1.6.11/*/ (core/variants/libraries/
+> system) pour touts ces cpu »
+
+**Interpretation:** for each target device, add an `src/<device>/Arduino/` tree porting the
+Arduino runtime (**core / variants / libraries / system**) from the matching Arduino
+hardware package under `~/.arduino15/packages/arduino/hardware/<arch>/<ver>/` (e.g. sam
+1.6.11 for SAM3X/Due, samd 1.8.14 for SAMD21, avr 1.8.8, …). Lets us build Arduino-style
+client/test apps per device and reuse the Arduino HAL. Backlog (TODO only for now).
+**Action:** added to `todo.md` (new Phase 6b — per-device Arduino portage).
+
+### #44 — TODO: per-device Zephyr and FreeRTOS ports
+> « en todo dans ./src/<device>/Zephyr/ tu mettera un port de zephyr pour chaque cpu,
+> idem avec un port de FreeRTOS »
+
+**Interpretation:** for each device, add `src/<device>/Zephyr/` (a Zephyr RTOS port) and
+likewise `src/<device>/FreeRTOS/` (a FreeRTOS port). Parallels the Arduino portage (#43)
+— gives RTOS-based client/test apps and reuse of each RTOS's HAL/board support per CPU.
+Backlog (TODO only).
+**Action:** added to `todo.md` (new Phase 6c — per-device Zephyr + FreeRTOS ports).
+
+### #45 — TODO: PIC32 family expansion
+> « en todo tu ajoutera le support de PIC32CM PL10 ; PIC32CX SG61 ; PIC32 MT ; PIC32CK
+> SG et GC ; PIC32CM LS ; PIC32CM LE ; PIC32CM MC ; PIC32MK MC ; PIC32MZ EF ; PIC32MX »
+
+**Interpretation:** add these PIC32 variants. ARM Cortex-M: PIC32CM PL10/MC (M0+),
+PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC (M33). MIPS32: PIC32MX, PIC32MZ EF,
+PIC32MK MC, PIC32 MT.
+**Action:** added to `todo.md` Phase 4f, grouped by core (ARM vs MIPS).
+
+### #46 — TODO: PIC16F (8-bit, XC8) + modern AVR (EA/EB/DD/DB/DA)
+> « en todo tu ajoutera le support de PIC16F13276 PIC16F13145 PIC16F17576 PIC16F17146
+> PIC16F18176 PIC16F152xx PIC16F184xx ; AVR EA ; AVR DD ; AVR DB ; AVR DA ; AVR EB »
+
+**Interpretation:** add PIC16F 8-bit parts (**PIC16 mid-range core = 6th ISA**; toolchain
+**XC8**, NOT gcc → needs a separate build path, breaks the gcc-only assumption #6) and the
+modern 8-bit AVR families (AVR EA/EB/DD/DB/DA, avr-gcc).
+**Action:** added to `todo.md` Phase 4g; flagged the XC8 toolchain divergence for PIC16.
+
+### #47 — "continue" → resume host unit tests
+> « continue »
+**Action:** resumed implementation — building host unit tests for the protocol layer
+(crc, image manager, samba parsing) with a mock HAL.

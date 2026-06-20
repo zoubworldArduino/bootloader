@@ -45,6 +45,16 @@
 - [ ] **PIC32MX / PIC32MZ** — Microchip **MIPS32** (4th ISA: MIPS; toolchain xc32 / mips-elf-gcc)
 - [ ] Driver layer must abstract AVR32 + MIPS (flash ctrl, startup, no-VTOR / EBASE)
 
+## Phase 4f — PIC32 family expansion (directive #45)
+ARM Cortex-M PIC32C/CM/CX/CK:
+- [ ] PIC32CM PL10 (Cortex-M0+)
+- [ ] PIC32CM MC (Cortex-M0+, motor control)
+- [ ] PIC32CM LS / LE (Cortex-M23, TrustZone)
+- [ ] PIC32CX SG61 (Cortex-M4)
+- [ ] PIC32CK SG / GC (Cortex-M33)
+MIPS32 PIC32M:
+- [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT (MIPS — xc32 / mips-elf-gcc)
+
 ## Phase 4e — More backlog targets (directive #42)
 - [ ] **ESP32-S3** (assumed from "ESP32-53") — Xtensa LX7 (5th ISA; esp toolchain; 2nd-stage flash BL model)
 - [ ] **STM32G431** (Cortex-M4, ARM) — FPEC flash
@@ -102,6 +112,33 @@
 - [ ] OS: Windows/Linux/macOS/BSD; Arch: x86-64/x86/arm64/arm32/riscv64
 - [ ] Speaks `blhex` + standard personalities (bossac-like, avrdude-like)
 - [ ] Shared protocol spec in `docs/`
+
+## Phase 6b — Per-device Arduino portage (directive #43)
+- [ ] For each device, create `src/<device>/Arduino/{core,variants,libraries,system}`
+      ported from `~/.arduino15/packages/arduino/hardware/<arch>/<ver>/`:
+  - [ ] sam 1.6.11  → SAM3X (Due)
+  - [ ] samd 1.8.14 → SAMD21 (Zero/MKR) and adapt for SAMD20 / SAMC21 / SAME51
+  - [ ] avr 1.8.8   → ATmega328P/2560, AT90CAN128, AT90USB1287, AVR Dx
+  - [ ] megaavr / mbed_rp2040 / esp32 as applicable
+- [ ] Use these to build Arduino-style client/test apps + reuse the Arduino HAL
+- [ ] Devices without an Arduino package (SAML11, PIC32*, AVR32, STM32, NXP) = manual port
+
+## Phase 6c — Per-device RTOS ports (directive #44)
+- [ ] For each device, `src/<device>/Zephyr/` — a Zephyr RTOS port (board/SoC support,
+      DTS overlay, prj.conf) usable for client/test apps.
+- [ ] For each device, `src/<device>/FreeRTOS/` — a FreeRTOS port (port layer +
+      FreeRTOSConfig.h + a basic UART task app).
+- [ ] Reuse Zephyr/FreeRTOS HAL where it simplifies a target; keep the bootloader itself
+      RTOS-free (bare-metal), RTOS only for client/test apps.
+
+## Phase 4g — PIC16 (8-bit) + modern AVR families (directive #46)
+PIC16F 8-bit (PIC16 enhanced mid-range core — **6th ISA**; toolchain **XC8**, NOT gcc →
+breaks the gcc-only assumption #6, needs a separate build path / config):
+- [ ] PIC16F13276, PIC16F13145, PIC16F17576, PIC16F17146, PIC16F18176
+- [ ] PIC16F152xx family, PIC16F184xx family
+- [ ] NVM self-write (PIC16 row erase / latches), no VTOR — different jump model
+Modern 8-bit AVR (avr-gcc, recent DFP):
+- [ ] AVR EA, AVR EB (new Ex series), AVR DD, AVR DB, AVR DA
 
 ## Phase 5 — Release (on Pierre's request only)
 - [ ] Full cycle pass on all available targets
