@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# External references & vendor tool sources (study only, huge — not versioned)
+extern/
+
+# Editor / OS
+*.swp
+.DS_Store

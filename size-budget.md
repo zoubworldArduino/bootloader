@@ -1,0 +1,71 @@
+# Code-size budget (per build option)
+
+> Footprint is a first-class constraint (ask.md Q2). The bootloader is composed of a
+> **base** plus optional **transports** and **personalities**; this file documents the
+> code-size cost of each so a target's reserved region can be sized by adding rows.
+>
+> Columns: **Est.** = current design estimate; **Measured** = real `.text+.data` from
+> `arm-none-eabi-size` once implemented (filled during implementation, directive #19).
+> Reference target for measurement: SAMD21 (Cortex-M0+, `-Os`, newlib-nano).
+
+## How to measure (per feature)
+
+Build with a feature off vs on and diff the flash size:
+```bash
+arm-none-eabi-size build/<target>.elf      # text + data = flash footprint
+```
+Record the delta below.
+
+## Base (always present)
+
+| Component | Est. | Measured | Notes |
+|---|---|---|---|
+| startup + driver core (clock, flash, jump, port/led) | ~3.0 KB | — | per-MCU driver layer |
+| protocol core (image mgr, crc, framing) | ~1.0 KB | — | shared layer B |
+| **Base total** | **~4 KB** | **~3.0 KB** | first SAMD20 build: USART+samba+arduino = text 3032 B (`-Os`) |
+
+## Transports (add as configured)
+
+| Transport | Est. | Measured | Notes |
+|---|---|---|---|
+| USART | +0.6 KB | — | smallest; bring-up default |
+| SPI (target) | +0.8 KB | — | |
+| I2C (target) | +1.0 KB | — | Pierre's "+I2c 1KB" |
+| CAN / CAN-FD | +1.5 KB | — | mailbox/filter setup |
+| LIN | +0.8 KB | — | often UART-based |
+| USB device stack (CDC) | +3–4 KB | — | descriptors + endpoint engine |
+| Autoprobe (opt-in, Q3) | +0.4 KB | — | candidate loop + per-driver probe() |
+
+## Personalities (add as configured)
+
+| Personality | Est. | Measured | Notes |
+|---|---|---|---|
+| stk500 / stk600 | +1.0 KB | — | message state machine |
+| samba | +1.0 KB | — | Pierre's "+SAMBA 1kB" |
+| arduino | +0.3 KB | — | mostly reuses stk500/samba |
+| xmodem (X/Y/Z) | +0.8 KB | — | |
+| dfu (USB) | +1.2 KB | — | needs USB transport |
+| uf2 (USB-MSC) | +2.0 KB | — | FAT/MSC emulation |
+| hid (USB) | +1.2 KB | — | needs USB transport |
+| uds (ISO-TP+UDS) | +2.0 KB | — | needs CAN |
+| canopen | +1.5 KB | — | needs CAN |
+| modbus (RTU/ASCII) | +1.2 KB | — | RS-485/UART |
+| xcp | +1.5 KB | — | |
+| mcuboot (SMP) | +3.0 KB | — | + crypto if signed |
+
+## Example configurations (sum of rows)
+
+| Config | Composition | Est. total |
+|---|---|---|
+| Minimal AVR-style | base + USART + stk500 | ~5.6 KB |
+| SAMD21 SAM-BA UART | base + USART + samba | ~5.6 KB |
+| SAMD21 SAM-BA USB | base + USB-CDC + samba | ~8–9 KB |
+| CAN ECU | base + CAN + uds | ~7.5 KB |
+
+## Design rules for low footprint
+
+- No dynamic allocation; static buffers sized to `page_size`.
+- One personality + one transport per build by default (Q3 default).
+- `-Os`, `-ffunction-sections -fdata-sections -Wl,--gc-sections`, newlib-nano.
+- Keep optional features behind config macros so unused code is never linked.
+- Prefer table-driven, branch-light protocol state machines.

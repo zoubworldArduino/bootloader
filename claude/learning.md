@@ -1,0 +1,37 @@
+# Learning log
+
+> Running notes on what I learn while working on this project (directive #22).
+> Newest at the bottom. Technical insights, gotchas, and method realizations.
+
+## 2026-06-19
+
+- **Microchip versioned-IP model.** Atmel/Microchip MCUs are assembled from reusable
+  peripheral IP blocks, each with a module **version code** (`Uxxxx`) exposed in the
+  CMSIS-Atmel `component/<ip>.h` headers. Same IP version across different MCUs ⇒ one
+  driver file can serve several CPUs. This is exactly why Pierre's tree keys drivers on
+  `<IP>/driver_<ip>_V<ver>`. Confirmed SAMD21 codes by grepping the local Arduino pack.
+
+- **Two-ISA portability reality.** AVR (Uno/Mega/AT90*) and ARM Cortex-M share no ISA →
+  there is never one universal binary. "Generic" must mean shared **source + interfaces**
+  with a thin per-arch driver layer, producing per-target binaries. The driver layer is
+  where all divergence lives (SPM vs NVMCTRL/EEFC/FPEC/FTFE; no-VTOR vs VTOR jump).
+
+- **Transport vs protocol are orthogonal.** A clean split: transport = byte stream
+  (USART/SPI/I2C/CAN/LIN/USB); protocol/personality = framing+commands on top. This makes
+  "N transports × M personalities" combinatorial without code duplication — the reason the
+  TAL and the application-personality interfaces are separate.
+
+- **Vendor references are heavy.** Cloning Microchip Harmony app repos pulled whole device
+  packs (hundreds of MB each); OpenBLT was 1.6 GB. Disk hit 93%. Lesson: shallow-clone,
+  drop `.git`, and treat extern/ as study-only — don't let it grow unbounded.
+
+- **Best multi-vendor references found:** OpenBLT (ST/NXP/Atmel, multi-transport, XCP) and
+  MCUboot (image format, signing, A/B slots) are the closest in spirit to this project's
+  generic + multi-transport goals. ST Open Bootloader (`st-openbl`) is a clean layered
+  vendor example mapping protocols to AN3155/3154/4221/4286/3156.
+
+- **Method realization (Pierre's teaching).** Interface-first ordering: tree → APIs(.h),
+  libraries before drivers → implementation(.c) last. Forces contracts to be settled
+  before code, keeping the three layers decoupled. Plus: implement in narrow consistent
+  slices (one protocol / one MCU or one driver-type), checkpoint context periodically,
+  and queue questions in ask.md rather than block.

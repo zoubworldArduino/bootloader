@@ -1,0 +1,19 @@
+# Credits & third-party notices
+
+Our own code is released under the project `LICENSE` (Apache-2.0). Per directive #29/Q7,
+we **respect every third-party license**, keep original **author names** and the
+**location of the original source**, and never import incompatible code into our tree.
+
+## Vendored third-party code
+
+| Path | Origin | Author / Owner | License | Source location |
+|---|---|---|---|---|
+| `src/samd20/cmsis/` | ATSAMD20J18 Device Family Pack headers | Microchip Technology Inc. | Microchip header license (use with Microchip products) | Microchip `ATSAMD20_DFP`; mirrored under `extern/mchp-bootloader-uart/.../packs/ATSAMD20J18_DFP` |
+| `cmsis/core/` | ARM CMSIS Core (Cortex-M0+) | ARM Limited | Apache-2.0 | ARM CMSIS 4.5.0 (`.../tools/CMSIS/4.5.0/CMSIS/Include`) |
+
+## Reference implementations studied (NOT copied)
+
+We studied the mechanics of these to design our own clean-room code (see `extern/`):
+Optiboot (GPL), Arduino cores (LGPL), Adafruit uf2-samdx1, MCUboot (Apache-2.0),
+Microchip MPLAB Harmony bootloaders, ST Open Bootloader, NXP Kinetis MCUBOOT, OpenBLT.
+Algorithms/conventions reused are reimplemented; this file records the lineage.
