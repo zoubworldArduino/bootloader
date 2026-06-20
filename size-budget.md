@@ -31,8 +31,8 @@ Record the delta below.
 | USART | +0.6 KB | — | smallest; bring-up default |
 | SPI (target) | +0.8 KB | — | |
 | I2C (target) | +1.0 KB | — | Pierre's "+I2c 1KB" |
-| CAN / CAN-FD | +1.5 KB | — | mailbox/filter setup |
-| LIN | +0.8 KB | — | often UART-based |
+| CAN (M_CAN, classic) | +1.5 KB | 0.73 KB | SAMC21 `driver_mcan_samc21.o` .text=734 B; 1 TX buf + RX FIFO0, accept-all |
+| LIN | +0.8 KB | 0.46 KB | SAMC21 `driver_lin_samc21.o` .text=470 B; SERCOM USART LIN-master |
 | USB device stack (CDC) | +3–4 KB | — | descriptors + endpoint engine |
 | Autoprobe (opt-in, Q3) | +0.4 KB | — | candidate loop + per-driver probe() |
 
