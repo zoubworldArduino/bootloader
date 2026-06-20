@@ -27,6 +27,8 @@
 #  include "MK64F12.h"           /* NXP/Freescale Kinetis Cortex-M4F, FTFE flash, MCG */
 #elif defined(STM32F405xx) || defined(STM32F407xx) || defined(STM32F4)
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
+#elif defined(__RP2040__)
+#  include "rp2040_regs.h"       /* Raspberry Pi RP2040 Cortex-M0+, XIP QSPI flash, PL011 UART, ROM-function self-program */
 #elif defined(__AVR__)
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
 #elif defined(__ESP32C3__)
