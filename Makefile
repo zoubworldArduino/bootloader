@@ -26,7 +26,7 @@ COMMON_SRCS := \
   src/library/crc/crc.c
 
 SRCS := $(COMMON_SRCS) $(TARGET_SRCS)
-OBJS := $(sort $(patsubst %.c,$(BUILD)/%.o,$(SRCS)))   # sort also de-dups
+OBJS := $(sort $(patsubst %.S,$(BUILD)/%.o,$(patsubst %.c,$(BUILD)/%.o,$(SRCS))))
 
 CMSIS_CORE ?= cmsis/core
 INC := -Iinclude -I$(CMSIS_CORE) $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
@@ -94,6 +94,10 @@ test-interop: host-c host-java
 	 done; echo "INTEROP OK (python, c, java)"
 
 $(BUILD)/%.o: %.c
+	@mkdir -p $(dir $@)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(BUILD)/%.o: %.S
 	@mkdir -p $(dir $@)
 	$(CC) $(CFLAGS) -c $< -o $@
 
