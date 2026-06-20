@@ -58,9 +58,11 @@
       whole-image CRC-32 (`src/library/blhex/` + `hexparse`), host-tested 7/7 (#30)
 - [x] `blhex` as a selectable app personality (`src/app/blhex/`); `make APP=blhex` builds
       on SAMD20 (3596 B). App selection via `APP=arduino|blhex` (bl_main moved to core).
-- [ ] **`gateway`** personality (directive #52): bridge/relay frames from one transport
-      to another (e.g. USB → I2C/SPI/USART), source/dest + pins/IO-set chosen by config.
-      Enables programming a downstream MCU *through* the bootloader (chained).
+- [x] **`gateway`** personality (directive #52): relays bytes between two simultaneous
+      transports (USART host ↔ I2C downstream on a 2nd SERCOM); `make APP=gateway` on
+      SAMD20 (2388 B). Shows multiple transports live at once (Q6/Q8). HW test pending.
+- [ ] gateway: make source/dest + pins fully config-driven; add USB/SPI endpoints;
+      instance-based drivers (current transport drivers are singletons) for same-type bridges
 - [ ] (later) AVR109, STM32 AN3155, NXP kboot, J1939
 
 ### Target ports — 6 ISAs, ~40 MCUs

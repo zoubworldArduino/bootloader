@@ -26,7 +26,7 @@ COMMON_SRCS := \
   src/library/crc/crc.c
 
 SRCS := $(COMMON_SRCS) $(TARGET_SRCS)
-OBJS := $(patsubst %.c,$(BUILD)/%.o,$(SRCS))
+OBJS := $(sort $(patsubst %.c,$(BUILD)/%.o,$(SRCS)))   # sort also de-dups
 
 INC := -Iinclude -Icmsis/core $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
 

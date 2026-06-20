@@ -34,4 +34,12 @@
 #define BL_I2C_SCL_PIN   23u           /* PA23 = SERCOM3/PAD1 (mux C) */
 #define BL_I2C_PINMUX    2u            /* peripheral function C */
 
+/* --- Gateway downstream link (APP=gateway): I2C on a 2nd SERCOM ------------ */
+/* Host side = USART (BL_UART_* on SERCOM3); downstream = I2C on SERCOM0. */
+#define GW_DN_I2C_SERCOM 0u
+#define GW_DN_I2C_ADDR   0x42u
+#define GW_DN_SDA_PIN    8u            /* PA08 = SERCOM0/PAD0 (mux C) */
+#define GW_DN_SCL_PIN    9u            /* PA09 = SERCOM0/PAD1 (mux C) */
+#define GW_DN_PINMUX     2u            /* peripheral function C */
+
 #endif /* BL_CONFIG_H */

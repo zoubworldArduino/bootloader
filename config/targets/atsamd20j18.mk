@@ -35,8 +35,11 @@ ifeq ($(APP),arduino)
 else ifeq ($(APP),blhex)
   APP_SRCS := src/app/blhex/blhex_app.c src/library/blhex/blhex.c src/library/hexparse/hexparse.c
   TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else ifeq ($(APP),gateway)
+  APP_SRCS  := src/app/gateway/gateway_app.c
+  PORT_SRCS += src/samd20/driver/sercom/driver_sercom_i2c_U2201.c   # gateway needs both
 else
-  $(error Unknown APP '$(APP)' — use arduino or blhex)
+  $(error Unknown APP '$(APP)' — use arduino, blhex or gateway)
 endif
 
 # Transport selection (TRANSPORT=usart|i2c). USART is built in; I2C adds its driver.
