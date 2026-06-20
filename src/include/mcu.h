@@ -21,6 +21,8 @@
 #  include "sam3x8e.h"           /* Cortex-M3 (ARMv7-M), EEFC flash, UART/PIO/PMC */
 #elif defined(__SAME51J20A__)
 #  include "same51j20a.h"        /* Cortex-M4F, SERCOM family, NVMCTRL U2409 (block/quad) */
+#elif defined(__SAML21J18B__)
+#  include "saml21j18b.h"        /* Cortex-M0+ low-power, OSC16M, reuses NVMCTRL U2207 */
 #elif defined(STM32F405xx) || defined(STM32F407xx) || defined(STM32F4)
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
 #elif defined(__AVR__)

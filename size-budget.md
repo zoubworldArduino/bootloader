@@ -73,6 +73,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atsamd21g18a | Cortex-M0+ | 3604 | reuses SAMD20 drivers |
 | atsamc21g18a | Cortex-M0+ | 3572 | SAMC21 clock/SERCOM |
 | atsame51j20a | Cortex-M4F (ARMv7-M) | 3780 | NVMCTRL U2409 (8 KB block / 512 B page) |
+| atsaml21j18b | Cortex-M0+ (low-power) | 3596 | reuses NVMCTRL U2207; OSC16M clock |
 | atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
 | stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |

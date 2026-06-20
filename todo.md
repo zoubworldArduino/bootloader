@@ -83,7 +83,13 @@
       flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte
       ADDR). Reuses SAMD PORT + shared SERCOM transport + M3/M4 startup. SERCOM APB
       clocks split across APBA/APBB/APBD. 1 MB flash / 256 KB RAM. Builds 3780 B.
-- [ ] SAML11 (M23, TrustZone); STM32G431; NXP MK64F; SAME53/54 (= U2409, J20A clone)
+- [x] **SAML21J18B (M0+, low-power)** — Atmel low-power family. REUSES the SAMD
+      NVMCTRL U2207 + PORT U2210 drivers + SAMD startup + shared SERCOM transport
+      verbatim; only the clock differs (OSC16M @ 16 MHz, GCLK PCHCTRL/MCLK) and the
+      SERCOM APB enable is per-instance (SERCOM0..4 APBC, SERCOM5 APBD). 256 KB /
+      32 KB. Builds 3596 B.
+- [ ] SAML11 (M23, TrustZone — flat-style CMSIS, needs flat-style drivers); STM32G431;
+      NXP MK64F (Kinetis FTFE); SAME53/54 (= U2409, J20A clone)
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [ ] RP2040 / RP2350 (Pico)
 **AVR 8-bit (avr-gcc):**
