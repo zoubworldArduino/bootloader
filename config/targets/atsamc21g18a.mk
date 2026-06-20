@@ -16,6 +16,8 @@ TARGET_INC := \
   -Isrc/samd20/driver/port \
   -Isrc/samd20/driver/nvmctrl \
   -Isrc/samc21/driver/clock \
+  -Isrc/samc21/driver/can \
+  -Isrc/samc21/driver/lin \
   -Isrc/samd21/driver/sercom
 
 PORT_SRCS := \
@@ -26,6 +28,18 @@ PORT_SRCS := \
   src/samd20/driver/nvmctrl/driver_nvmctrl_U2207.c \
   src/samc21/driver/clock/driver_clock_samc21.c \
   src/samc21/driver/sercom/driver_sercom_samc21.c
+
+# Transport selection (TRANSPORT=usart|can|lin). USART (SERCOM) is built in; CAN
+# adds the M_CAN driver; LIN adds the SERCOM LIN-master driver. Each defines its
+# BL_TRANSPORT_* macro to switch the shared transport binding.
+TRANSPORT ?= usart
+ifeq ($(TRANSPORT),can)
+  CPU_DEF  += -DBL_TRANSPORT_CAN
+  PORT_SRCS += src/samc21/driver/can/driver_mcan_samc21.c
+else ifeq ($(TRANSPORT),lin)
+  CPU_DEF  += -DBL_TRANSPORT_LIN
+  PORT_SRCS += src/samc21/driver/lin/driver_lin_samc21.c
+endif
 
 APP ?= blhex
 ifeq ($(APP),blhex)

@@ -47,7 +47,17 @@
       either → TAL abstraction validated (HW test pending). Foundation for gateway (#52).
 - [x] **SPI target** (SERCOM) added — `TRANSPORT=spi` (2984 B). USART/I2C/SPI all from
       one IP behind one `transport_drv_t`. (HW test pending.)
-- [ ] CAN/CAN-FD, LIN, USB device stack (CDC/MSC/HID/DFU)
+- [x] **CAN (Bosch M_CAN)** on SAMC21 — `make TARGET=atsamc21g18a TRANSPORT=can` binds
+      `mcan_samc21_can` behind one `transport_drv_t` (`src/samc21/driver/can/`). Classic
+      CAN 2.0, 11-bit IDs, 1 TX buffer + RX FIFO0 (accept-all), bytes coalesced into
+      ≤8-byte frames (flush on fill/flush()). blhex+CAN builds 3396 B; driver .text 734 B.
+      Bit timing hardcoded 500 k @ 8 MHz CAN clock; on-bus HW validation pending (TODO).
+- [x] **LIN (UART-based)** on SAMC21 — `make TARGET=atsamc21g18a TRANSPORT=lin` binds
+      `lin_samc21_lin` (`src/samc21/driver/lin/`). LIN-master via SERCOM USART FORM=LIN
+      master + hardware LINCMD break/sync/PID header per frame burst; bytes carried as the
+      LIN response stream. blhex+LIN builds 3692 B; driver .text 470 B. Classic checksum
+      not inserted (protocol carries its own CRC); on-bus LIN-slave interop pending (TODO).
+- [ ] CAN-FD, USB device stack (CDC/MSC/HID/DFU)
 - [ ] Autoprobe across candidate pin-mux sets (Q3); multi-protocol on multiple pins (Q8)
 - [ ] `config/transports/*.h` defaults; per-target `config.h` protocol+pin list
 
@@ -75,7 +85,8 @@
       different peripherals (UART/EEFC/PIO/PMC vs SERCOM/NVMCTRL/PORT/GCLK); same
       hal/transport contracts + shared core. Builds 2516 B.
 - [x] **SAMC21G18A** (M0+, CAN, 5V) — reuses SAMD port/nvmctrl/startup; SAMC21-specific
-      clock (OSC48M/MCLK/PCHCTRL) + SERCOM. Builds 3572 B.
+      clock (OSC48M/MCLK/PCHCTRL) + SERCOM. Builds 3572 B (USART) / 3396 B (CAN) /
+      3692 B (LIN). First target with **CAN (M_CAN)** and **LIN** transports (above).
 - [x] **STM32F405RG (STMicroelectronics, M4)** — vendor independence; FPEC flash, USART2,
       reuses M3/M4 startup. Builds 2800 B. (STM32F407 = same family, needs its part header.)
 - [x] **SAME51J20A (M4F)** — 6th ARM family / 4th ARM core (M0+→M3→M4→M4F). SERCOM
