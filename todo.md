@@ -73,7 +73,10 @@
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [ ] RP2040 / RP2350 (Pico)
 **AVR 8-bit (avr-gcc):**
-- [ ] ATmega328P/2560, AT90CAN128, AT90USB1287
+- [x] **ATmega328P** (Uno) — builds with avr-gcc (blhex, text 3716 B, fits 4 KB boot).
+      **Cross-ISA proven**: src/core + src/library compile UNCHANGED on ARM and AVR;
+      only the driver layer differs (USART0, SPM flash, no-VTOR jump to 0).
+- [ ] ATmega2560, AT90CAN128, AT90USB1287
 - [ ] AVR Dx/Ex: AVR DA/DB/DD/EA/EB (32DB28, 64DA32, 128DB48, …)
 **AVR32 (AT32UC3 — needs avr32-gcc):**
 - [ ] AT32UC3 A1/A4/B/C/L

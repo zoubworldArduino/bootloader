@@ -21,6 +21,7 @@ TARGET_INC := \
 PORT_SRCS := \
   src/samd20/startup/startup_samd20.c \
   src/samd20/hal_samd20.c \
+  src/samd20/app_transport_samd.c \
   src/samd20/driver/gclk/driver_gclk_U2102.c \
   src/samd20/driver/port/driver_port_U2210.c \
   src/samd20/driver/nvmctrl/driver_nvmctrl_U2207.c \

@@ -15,8 +15,10 @@
 #  include "samd20j18.h"
 #elif defined(__SAMD21G18A__)
 #  include "samd21g18a.h"
+#elif defined(__AVR__)
+#  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
 #else
-#  error "mcu.h: no part defined (e.g. -D__SAMD20J18__ or -D__SAMD21G18A__)"
+#  error "mcu.h: no part defined (e.g. -D__SAMD20J18__, -D__SAMD21G18A__, or -mmcu=...)"
 #endif
 
 #endif /* MCU_H */

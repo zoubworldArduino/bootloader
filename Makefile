@@ -22,7 +22,6 @@ BIN     := $(BUILD)/bootloader_$(APP).bin
 COMMON_SRCS := \
   src/core/bl_main.c \
   src/core/transport.c \
-  src/core/app_transport.c \
   src/core/bl_protocol.c \
   src/library/crc/crc.c
 
@@ -39,8 +38,11 @@ else
   CFLAGS += -Os
 endif
 
-LDFLAGS := $(MCPU) -T$(LINKER) -nostartfiles -Wl,--gc-sections \
-           -Wl,-Map=$(BUILD)/bootloader_$(APP).map --specs=nano.specs --specs=nosys.specs
+# Arch-overridable link bits (ARM defaults; AVR .mk sets SPECS/LDEXTRA empty).
+SPECS   ?= --specs=nano.specs --specs=nosys.specs
+LDEXTRA ?= -T$(LINKER) -nostartfiles
+LDFLAGS := $(MCPU) $(LDEXTRA) -Wl,--gc-sections \
+           -Wl,-Map=$(BUILD)/bootloader_$(APP).map $(SPECS)
 
 .PHONY: all size clean test
 all: $(HEX) $(BIN) size

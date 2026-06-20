@@ -26,6 +26,16 @@
   "flat" DFP (`PORT_REGS`, `SERCOM_CTRLA`). Pick the pack matching the code; mixing won't
   compile. We vendored the legacy samd20 pack (`-D__SAMD20J18__`).
 
+- **Cross-ISA proof (ARM ↔ AVR).** The arch-agnostic core (bl_main, transport,
+  bl_protocol, crc) + protocol libs (blhex, hexparse) compiled **byte-identical** for both
+  arm-none-eabi-gcc (Cortex-M0+) and avr-gcc (ATmega328P, 8-bit Harvard). Only the driver
+  layer differs (SERCOM vs USART0; NVMCTRL vs SPM; VTOR jump vs jump-to-0). Keys that made
+  it portable: addresses are `uint32_t` and flash access is **always via hal_flash_*** (no
+  direct flash pointer derefs in the core — Harvard-safe); `mcu.h` device selector; the
+  transport *binding* (which driver + pins) lives in the **port layer**, not the core.
+  Makefile parametrized (`SPECS`/`LDEXTRA`) so AVR drops `--specs`/linker-script and adds
+  `--section-start=.text=0x7000` (boot section).
+
 - **Cross-CPU driver reuse works — but the IP version label isn't 100% reliable.**
   Bringing up SAMD21 by reusing the SAMD20 drivers: gclk/port/nvmctrl + startup + hal
   compiled **unchanged** (same register layout) — the architecture's payoff. BUT the
