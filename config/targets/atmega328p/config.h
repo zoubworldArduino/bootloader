@@ -12,6 +12,7 @@
  * section (BOOTSZ), the bootloader starts at 0x7000 → app region = [0, 0x7000). */
 #define BL_APP_REGION    0x7000u
 
+#define BL_LED_BIT       5u          /* PB5 = Arduino Uno D13 */
 #define BL_UART_BAUD     115200u     /* USART0; F_CPU comes from the build (-DF_CPU) */
 
 #endif /* BL_CONFIG_H */

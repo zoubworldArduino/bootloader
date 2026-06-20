@@ -80,7 +80,9 @@
 - [x] **ATmega328P** (Uno) — builds with avr-gcc (blhex, text 3716 B, fits 4 KB boot).
       **Cross-ISA proven**: src/core + src/library compile UNCHANGED on ARM and AVR;
       only the driver layer differs (USART0, SPM flash, no-VTOR jump to 0).
-- [ ] ATmega2560, AT90CAN128, AT90USB1287
+- [x] **ATmega2560** (Mega) — reuses 328P USART/GPIO/HAL/startup; only the flash driver
+      differs (FAR/RAMPZ, 256 KB). AVR-family reuse like SAMD20↔21. Builds 3948 B.
+- [ ] AT90CAN128, AT90USB1287
 - [ ] AVR Dx/Ex: AVR DA/DB/DD/EA/EB (32DB28, 64DA32, 128DB48, …)
 **AVR32 (AT32UC3 — needs avr32-gcc):**
 - [ ] AT32UC3 A1/A4/B/C/L
