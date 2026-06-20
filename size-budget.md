@@ -42,6 +42,7 @@ Record the delta below.
 |---|---|---|---|
 | stk500 / stk600 | +1.0 KB | — | message state machine |
 | samba | +1.0 KB | — | Pierre's "+SAMBA 1kB" |
+| blhex (+hexparse) | +0.6 KB | ~0.53 KB | samd20 build: blhex 3596 vs arduino 3068 B |
 | arduino | +0.3 KB | — | mostly reuses stk500/samba |
 | xmodem (X/Y/Z) | +0.8 KB | — | |
 | dfu (USB) | +1.2 KB | — | needs USB transport |

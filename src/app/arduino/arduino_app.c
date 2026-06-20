@@ -52,14 +52,4 @@ static const bl_app_t k_app_arduino = {
 };
 
 const bl_app_t *bl_app_selected(void) { return &k_app_arduino; }
-
-void bl_main(void)
-{
-    hal_clock_init();
-    if (!hal_entry_trigger())
-        hal_jump_to_app(hal_memmap()->app_base);
-
-    const bl_app_t *app = bl_app_selected();
-    app->begin();
-    app->run();
-}
+/* bl_main() lives in src/core/bl_main.c (shared by all personalities). */

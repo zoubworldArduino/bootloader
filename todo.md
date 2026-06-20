@@ -53,7 +53,8 @@
 - [ ] CAN/serial: `uds` (ISO-TP+UDS), `canopen`, `modbus`, `xcp` — ref openblt
 - [x] **`blhex`** lib — Intel-HEX base + ext records (IDENTIFY/ERASE/IMAGE_CRC/GO),
       whole-image CRC-32 (`src/library/blhex/` + `hexparse`), host-tested 7/7 (#30)
-- [ ] `blhex` as a selectable app personality (`src/app/blhex/`) + on a target build
+- [x] `blhex` as a selectable app personality (`src/app/blhex/`); `make APP=blhex` builds
+      on SAMD20 (3596 B). App selection via `APP=arduino|blhex` (bl_main moved to core).
 - [ ] (later) AVR109, STM32 AN3155, NXP kboot, J1939
 
 ### Target ports — 6 ISAs, ~40 MCUs

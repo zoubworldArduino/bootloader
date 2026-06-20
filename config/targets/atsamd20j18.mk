@@ -17,13 +17,25 @@ TARGET_INC := \
   -Isrc/samd20/driver/nvmctrl \
   -Isrc/samd20/driver/sercom
 
-# Target (CPU port) + selected app sources.
-TARGET_SRCS := \
+# CPU port (always) — driver layer + startup + hal.
+PORT_SRCS := \
   src/samd20/startup/startup_samd20.c \
   src/samd20/hal_samd20.c \
   src/samd20/driver/gclk/driver_gclk_U2102.c \
   src/samd20/driver/port/driver_port_U2210.c \
   src/samd20/driver/nvmctrl/driver_nvmctrl_U2207.c \
-  src/samd20/driver/sercom/driver_sercom_U2201.c \
-  src/app/arduino/arduino_app.c \
-  src/library/samba/samba.c
+  src/samd20/driver/sercom/driver_sercom_U2201.c
+
+# Selected application personality (APP=arduino|blhex). One CPU + one app per binary.
+APP ?= arduino
+ifeq ($(APP),arduino)
+  APP_SRCS := src/app/arduino/arduino_app.c src/library/samba/samba.c
+  TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else ifeq ($(APP),blhex)
+  APP_SRCS := src/app/blhex/blhex_app.c src/library/blhex/blhex.c src/library/hexparse/hexparse.c
+  TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else
+  $(error Unknown APP '$(APP)' — use arduino or blhex)
+endif
+
+TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

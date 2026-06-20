@@ -14,12 +14,13 @@ OBJCOPY := $(CROSS)objcopy
 SIZE    := $(CROSS)size
 
 BUILD   := build/$(TARGET)
-ELF     := $(BUILD)/bootloader.elf
-HEX     := $(BUILD)/bootloader.hex
-BIN     := $(BUILD)/bootloader.bin
+ELF     := $(BUILD)/bootloader_$(APP).elf
+HEX     := $(BUILD)/bootloader_$(APP).hex
+BIN     := $(BUILD)/bootloader_$(APP).bin
 
 # Architecture-agnostic core + protocol library shared by every target.
 COMMON_SRCS := \
+  src/core/bl_main.c \
   src/core/transport.c \
   src/core/bl_protocol.c \
   src/library/crc/crc.c
@@ -38,7 +39,7 @@ else
 endif
 
 LDFLAGS := $(MCPU) -T$(LINKER) -nostartfiles -Wl,--gc-sections \
-           -Wl,-Map=$(BUILD)/bootloader.map --specs=nano.specs --specs=nosys.specs
+           -Wl,-Map=$(BUILD)/bootloader_$(APP).map --specs=nano.specs --specs=nosys.specs
 
 .PHONY: all size clean test
 all: $(HEX) $(BIN) size
