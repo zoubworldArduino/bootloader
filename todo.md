@@ -74,9 +74,11 @@
 - [x] **SAM3X8E (Arduino Due, Cortex-M3)** — 3rd ARM core (M0+→M3) with entirely
       different peripherals (UART/EEFC/PIO/PMC vs SERCOM/NVMCTRL/PORT/GCLK); same
       hal/transport contracts + shared core. Builds 2516 B.
-- [ ] SAMC21, **SAME51**
-- [ ] SAML11 (M23, TrustZone)
-- [ ] STM32F407, **STM32G431**; NXP **MK64F**
+- [x] **SAMC21G18A** (M0+, CAN, 5V) — reuses SAMD port/nvmctrl/startup; SAMC21-specific
+      clock (OSC48M/MCLK/PCHCTRL) + SERCOM. Builds 3572 B.
+- [x] **STM32F405RG (STMicroelectronics, M4)** — vendor independence; FPEC flash, USART2,
+      reuses M3/M4 startup. Builds 2800 B. (STM32F407 = same family, needs its part header.)
+- [ ] SAME51 (M4F); SAML11 (M23, TrustZone); STM32G431; NXP MK64F
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [ ] RP2040 / RP2350 (Pico)
 **AVR 8-bit (avr-gcc):**
@@ -91,6 +93,10 @@
 - [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
       4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).
 - [ ] AT32UC3 A1/A4/B/C/L (per-part configs); verify on real toolchain
+**RISC-V (RV32, riscv64-unknown-elf-gcc):**
+- [x] **GD32VF103** (RV32IMAC, Bumblebee/Nuclei) — 5th ISA, toolchain-verified build
+      (_start asm, USART0/FMC/GPIO, -nostdlib). Builds 2400 B. Core/lib unchanged.
+- [ ] ESP32-C3 / other RISC-V (per-part regs); verify on HW
 **MIPS32 (PIC32M — needs XC32):**
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT
 **PIC16 8-bit (needs XC8, separate build path):**
@@ -101,12 +107,8 @@
 > AVR32/MIPS/PIC16 flash + jump models.
 
 ### Host / PC tooling — directive #30/#31/#51
-- [ ] `host/c/` uploader (POSIX + Win32 serial), static builds
-- [ ] `host/java/` uploader (jSerialComm)
-- [x] `host/python/` uploader (pyserial) — directive #51; speaks blhex, selftest +
-      `make test-interop` cross-checks output against the C engine (host↔firmware ✅)
-- [x] `host/c/` + `host/java/` uploaders (mirror Python); all 3 cross-checked vs the C
-      engine by `make test-interop` (selftest + dry-run→engine) ✅
+- [x] `host/{python,c,java}/` uploaders speak blhex; all 3 cross-checked vs the C engine
+      by `make test-interop` (selftest + dry-run→engine, host↔firmware ✅)
 - [ ] add real serial paths: C Win32, Java jSerialComm (POSIX C + pyserial done)
 - [ ] OS: Windows/Linux/macOS/BSD · Arch: x86-64/x86/arm64/arm32/riscv64
 - [ ] SBC host platforms: RPi Zero/2/3/4/5 + competitors (BeagleBone/Orange/Radxa/Jetson)
