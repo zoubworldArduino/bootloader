@@ -24,6 +24,17 @@
   artifacts (`.hex`/`.bin`) are kept ready in `build/` for that moment.
 - Host side: `avrdude`/`bossac` (extern/host-tools) and our `host/` uploader.
 
+## Built artifacts (ATSAMD20J18) — ready for HW
+
+| Artifact | Build | Placement | Size |
+|---|---|---|---|
+| `build/atsamd20j18/bootloader.hex` | `make TARGET=atsamd20j18` | boot zone @ 0x0000 | text 3032 B |
+| `build/atsamd20j18/app_uart.hex` | `make TARGET=atsamd20j18 testapp` | app @ 0x2000 (VTOR set) | text 1984 B |
+
+Procedure when HW is connected (Pierre): flash `bootloader.hex` (SWD/openocd), open the
+SERCOM3 USART @115200; the BL stays (no valid app) and speaks SAM-BA; upload `app_uart`,
+verify, jump; the app prints "APP UART OK" and echoes — confirming receive→flash→jump→run.
+
 ## Planned scenarios
 
 | ID | Target | Scenario | Expected |

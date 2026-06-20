@@ -525,4 +525,20 @@ modern 8-bit AVR families (AVR EA/EB/DD/DB/DA, avr-gcc).
 ### #47 — "continue" → resume host unit tests
 > « continue »
 **Action:** resumed implementation — building host unit tests for the protocol layer
-(crc, image manager, samba parsing) with a mock HAL.
+(crc, image manager, samba parsing) with a mock HAL. → 14/14 pass, committed (2ee13e1).
+
+### #48 — Add the necessary toolchains
+> « ajoute les tools chaine necessaire »
+
+**Interpretation:** provide the cross toolchains for all target ISAs.
+**Constraint (one-line):** `sudo` is not passwordless here and disk is ~93% full, so I
+can't auto-install system/proprietary toolchains. Installed already: arm-none-eabi-gcc,
+avr-gcc. Missing: AVR32, MIPS(XC32), Xtensa(ESP-IDF), PIC16(XC8), RISC-V.
+**Action:** wrote `toolchains.md` (full matrix + vendor links) and
+`scripts/setup_toolchains.sh` (apt-installs the free ones: arm/avr/riscv/openocd; lists
+the proprietary ones to install manually). Pierre runs it via `! sudo bash
+scripts/setup_toolchains.sh`.
+
+### #49 — "what's left to develop?" (question)
+> « qu'est ce qui reste a developer ? »
+**Action:** answered in chat with a done/remaining breakdown (see todo.md).

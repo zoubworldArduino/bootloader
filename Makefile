@@ -68,5 +68,27 @@ $(BIN): $(ELF)
 size: $(ELF)
 	$(SIZE) $(ELF)
 
+# Basic UART client/test app (directive #36): links at the app base (app.ld),
+# the payload the bootloader programs and jumps to. Reuses the SAMD20 drivers.
+APP_SRCS := \
+  test/app_uart/app_main.c \
+  src/samd20/startup/startup_samd20.c \
+  src/samd20/hal_samd20.c \
+  src/core/transport.c \
+  src/samd20/driver/gclk/driver_gclk_U2102.c \
+  src/samd20/driver/port/driver_port_U2210.c \
+  src/samd20/driver/nvmctrl/driver_nvmctrl_U2207.c \
+  src/samd20/driver/sercom/driver_sercom_U2201.c
+
+.PHONY: testapp
+testapp:
+	@mkdir -p $(BUILD)
+	$(CC) $(MCPU) $(CPU_DEF) $(INC) -std=gnu11 -Os -ffunction-sections -fdata-sections \
+	  $(APP_SRCS) -Tlinker/samd20j18_app.ld -nostartfiles -Wl,--gc-sections \
+	  --specs=nano.specs --specs=nosys.specs -o $(BUILD)/app_uart.elf
+	$(OBJCOPY) -O ihex $(BUILD)/app_uart.elf $(BUILD)/app_uart.hex
+	$(OBJCOPY) -O binary $(BUILD)/app_uart.elf $(BUILD)/app_uart.bin
+	$(SIZE) $(BUILD)/app_uart.elf
+
 clean:
 	rm -rf build
