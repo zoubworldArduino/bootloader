@@ -8,7 +8,7 @@
  * Binds the generic HAL contract to the SAMD20 IP drivers and implements the
  * Cortex-M0+ jump-to-application sequence.
  */
-#include "samd20j18.h"
+#include "mcu.h"
 #include "hal.h"
 #include "config.h"
 #include "driver_gclk_U2102.h"

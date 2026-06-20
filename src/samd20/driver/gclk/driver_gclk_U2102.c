@@ -5,7 +5,7 @@
  * \file driver_gclk_U2102.c
  * \brief ATSAMD20 GCLK + OSC8M bring-up (8 MHz), minimal for the bootloader.
  */
-#include "samd20j18.h"
+#include "mcu.h"
 #include "driver_gclk_U2102.h"
 
 void gclk_u2102_init_8mhz(void)

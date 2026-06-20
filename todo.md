@@ -62,7 +62,9 @@
 
 ### Target ports — 6 ISAs, ~40 MCUs
 **ARM Cortex-M:**
-- [ ] SAMD21, SAMC21, **SAME51**; SAM3X8E (Due, M3)
+- [x] **SAMD21G18A** — builds (reuses SAMD20 gclk/port/nvmctrl/startup/hal; only SERCOM
+      versioned per-CPU via `mcu.h`). Cross-CPU driver reuse proven.
+- [ ] SAMC21, **SAME51**; SAM3X8E (Due, M3)
 - [ ] SAML11 (M23, TrustZone)
 - [ ] STM32F407, **STM32G431**; NXP **MK64F**
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)

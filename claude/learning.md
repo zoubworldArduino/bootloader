@@ -26,6 +26,15 @@
   "flat" DFP (`PORT_REGS`, `SERCOM_CTRLA`). Pick the pack matching the code; mixing won't
   compile. We vendored the legacy samd20 pack (`-D__SAMD20J18__`).
 
+- **Cross-CPU driver reuse works — but the IP version label isn't 100% reliable.**
+  Bringing up SAMD21 by reusing the SAMD20 drivers: gclk/port/nvmctrl + startup + hal
+  compiled **unchanged** (same register layout) — the architecture's payoff. BUT the
+  **SERCOM** differs (SAMD21 has a dedicated SYNCBUSY register + 2-bit TXPO + SAMPR) even
+  though both packs label it "U2201". Lesson: trust the **register layout**, not just the
+  version code; version-collisions across families happen → keep per-CPU driver files when
+  registers differ (src/samd21/driver/sercom). Added `include/mcu.h` so drivers include a
+  device-selector, not a hardcoded part header.
+
 - **Make recipes run under /bin/sh (dash), not bash.** `printf '\x01'` works in bash but
   dash's printf doesn't grok `\xHH` — it wrote literal text. Use octal `\001` or generate
   binary via `python3` in the recipe. Caught it via `make test-interop` (good that it

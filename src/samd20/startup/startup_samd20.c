@@ -11,7 +11,7 @@
  * vector table is used. Symbols come from the linker scripts in linker/.
  * Conventions follow Atmel/Microchip SAM startup (see CREDITS.md).
  */
-#include "samd20j18.h"
+#include "mcu.h"
 #include "bl_app.h"
 
 /* Linker-provided symbols. */

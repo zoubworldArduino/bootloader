@@ -5,7 +5,7 @@
  * \file driver_port_U2210.c
  * \brief ATSAMD20 PORT (GPIO) elementary operations.
  */
-#include "samd20j18.h"
+#include "mcu.h"
 #include "driver_port_U2210.h"
 
 void port_u2210_set_dir(uint16_t pin_id, port_dir_t dir)

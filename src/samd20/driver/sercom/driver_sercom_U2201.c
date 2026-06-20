@@ -8,7 +8,7 @@
  * Polled, no interrupts. The caller muxes the physical pins; this driver enables
  * the APBC + GCLK clocks, configures CTRLA/CTRLB/BAUD and runs at 16x oversampling.
  */
-#include "samd20j18.h"
+#include "mcu.h"
 #include "driver_sercom_U2201.h"
 #include "driver_gclk_U2102.h"
 

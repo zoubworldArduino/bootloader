@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
+#
+# Per-target build — ATSAMD21G18A. Demonstrates cross-CPU driver reuse: gclk/port/
+# nvmctrl/startup/hal are the SAME files as SAMD20; only SERCOM is SAMD21-specific.
+
+CROSS      := arm-none-eabi-
+MCPU       := -mcpu=cortex-m0plus -mthumb
+CPU_DEF    := -D__SAMD21G18A__
+LINKER     := linker/samd21g18a_bootzone.ld
+
+TARGET_INC := \
+  -Isrc/samd21/cmsis \
+  -Iconfig/targets/atsamd21g18a \
+  -Isrc/samd20/driver/gclk \
+  -Isrc/samd20/driver/port \
+  -Isrc/samd20/driver/nvmctrl \
+  -Isrc/samd21/driver/sercom
+
+# CPU port: 4 shared SAMD2x drivers + startup + hal (reused) + SAMD21 SERCOM (new).
+PORT_SRCS := \
+  src/samd20/startup/startup_samd20.c \
+  src/samd20/hal_samd20.c \
+  src/samd20/driver/gclk/driver_gclk_U2102.c \
+  src/samd20/driver/port/driver_port_U2210.c \
+  src/samd20/driver/nvmctrl/driver_nvmctrl_U2207.c \
+  src/samd21/driver/sercom/driver_sercom_U2201.c
+
+APP ?= arduino
+ifeq ($(APP),arduino)
+  APP_SRCS := src/app/arduino/arduino_app.c src/library/samba/samba.c
+  TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else ifeq ($(APP),blhex)
+  APP_SRCS := src/app/blhex/blhex_app.c src/library/blhex/blhex.c src/library/hexparse/hexparse.c
+  TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else
+  $(error Unknown APP '$(APP)' — use arduino or blhex)
+endif
+
+TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

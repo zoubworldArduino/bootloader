@@ -9,7 +9,7 @@
  * With manual write (MANW=1): clear page buffer, fill it via mapped 32-bit writes,
  * then issue Write Page.
  */
-#include "samd20j18.h"
+#include "mcu.h"
 #include "driver_nvmctrl_U2207.h"
 
 static void nvm_cmd(uint16_t cmd)
