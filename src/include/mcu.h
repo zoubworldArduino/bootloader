@@ -41,6 +41,8 @@
 #  include "nrf52840_regs.h"     /* Nordic Semiconductor Cortex-M4F, NVMC flash, legacy UART0 — 5th ARM vendor */
 #elif defined(__TM4C123GH6PM__)
 #  include "tm4c123_regs.h"      /* Texas Instruments Tiva C Cortex-M4F, TI FMA/FMD/FMC flash, PL011 UART0 — new ARM vendor (TI) */
+#elif defined(__RA4M1__) || defined(__R7FA4M1AB__)
+#  include "ra4m1_regs.h"        /* Renesas RA4M1 (R7FA4M1AB) Cortex-M4F, FACI/FCU code-flash, SCI2 UART — new ARM vendor (Renesas); Arduino UNO R4 MCU */
 #elif defined(__RP2040__)
 #  include "rp2040_regs.h"       /* Raspberry Pi RP2040 Cortex-M0+, XIP QSPI flash, PL011 UART, ROM-function self-program */
 #elif defined(__AVR32DU32__)
