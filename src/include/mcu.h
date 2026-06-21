@@ -37,6 +37,8 @@
 #  include "esp32c3_regs.h"      /* Espressif RISC-V RV32IMC, external XIP SPI flash */
 #elif defined(__riscv)
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
+#elif defined(__dsPIC33CH__) || defined(__dsPIC33CH512MP508__)
+#  include "dspic33ch_regs.h"    /* Microchip 16-bit DSC (6th ISA family: dsPIC), NVMCON flash; XC16: <xc.h> */
 #else
 #  error "mcu.h: no part defined (e.g. -D__SAMD20J18__, -D__SAMD21G18A__, or -mmcu=...)"
 #endif

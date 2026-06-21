@@ -146,6 +146,13 @@
       glue is HW-specific). Minimal hand-written regs (src/esp32c3/soc/esp32c3_regs.h).
 - [ ] ESP32-C3: real flash erase/write via ROM SPIFlash (cache-off, IRAM); verify on HW
 - [ ] other RISC-V (per-part regs); verify on HW
+**dsPIC 16-bit DSC (Microchip — needs XC16):**
+- [~] **dsPIC33CH512MP508** port WRITTEN (src/dspic: startup/IVT-GOTO, NVMCON flash
+      erase-page/write-row + NVMKEY unlock, UART1, GPIO, hal; 6th ISA family: dsPIC,
+      master core only). Requested as "dsPIC32CH" (no such part) → mapped to dsPIC33CH.
+      ⚠️ NOT compiled — needs XC16 (xc16-gcc -mcpu=33CH512MP508) + <xc.h> (UNVERIFIED regs).
+      Slave core / slave flash panel out of scope (documented TODO).
+- [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; verify on XC16
 **MIPS32 (PIC32M — needs XC32):**
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT
 **PIC16 8-bit (needs XC8, separate build path):**
@@ -153,7 +160,7 @@
 **Xtensa (needs ESP-IDF):**
 - [ ] ESP32-S3
 > Driver layer must abstract: VTOR vs no-VTOR, AVR SPM, NVMCTRL/EEFC/FPEC/FTFE,
-> AVR32/MIPS/PIC16 flash + jump models.
+> AVR32/MIPS/PIC16/dsPIC-NVMCON flash + jump models.
 
 ### Host / PC tooling — directive #30/#31/#51
 - [x] `host/{python,c,java}/` uploaders speak blhex; all 3 cross-checked vs the C engine
@@ -174,7 +181,7 @@
 
 ### Toolchains — directive #48
 - [ ] Install free ones via `scripts/setup_toolchains.sh` (arm/avr/riscv/openocd)
-- [ ] Manual: XC8 (PIC16), XC32 (PIC32-MIPS), AVR32 GNU (AT32UC3), ESP-IDF (ESP32-S3)
+- [ ] Manual: XC8 (PIC16), XC16 (dsPIC33CH), XC32 (PIC32-MIPS), AVR32 GNU (AT32UC3), ESP-IDF (ESP32-S3)
 
 ### Tests (per workflow)
 - [ ] Extend host unit tests (hexparse, stk500, blhex, transport autoprobe)
