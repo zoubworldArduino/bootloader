@@ -34,6 +34,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/nrf52840/regs/nrf52840_regs.h` | Nordic Semiconductor nRF52840 Product Specification (NVMC/UART0/GPIO P0 register maps); Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` |
 | `src/ch32v307/regs/ch32v307_regs.h` | WCH CH32V307 Reference Manual / Datasheet (RCC/GPIO/USART1/FLASH; STM32F1-clone IP with WCH register names) |
 | `src/stm32f1/regs/stm32f103_regs.h` | STMicroelectronics RM0008 Reference Manual + STM32F103x8/B Datasheet (RCC/GPIOA/USART1/FLASH FPEC register maps; F1 1 KB page + half-word program); Cortex-M3 core via ARM `core_cm3.h` from `cmsis/core` |
+| `src/stm32g4/regs/stm32g431_regs.h` | STMicroelectronics RM0440 Reference Manual + STM32G431 Datasheet (RCC AHB2/APB1ENR1, GPIOA, USART2 ISR/RDR/TDR, FLASH FPEC G4 register maps; 2 KB page erase via CR.PNB + double-word/64-bit program); Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` — 3rd ST family (G4) |
 | `src/efm32gg/regs/efm32gg_regs.h` | Silicon Labs / Energy Micro EFM32GG (Giant Gecko) Reference Manual (CMU/MSC/USART-UART0/GPIO register maps); Cortex-M3 core via ARM `core_cm3.h` from `cmsis/core` — new ARM vendor (Silicon Labs) |
 | `src/tm4c123/regs/tm4c123_regs.h` | Texas Instruments TM4C123GH6PM Datasheet (SPMS376): SYSCTL run-mode clock gating, TI FLASHCTL FMA/FMD/FMC (WRKEY=0xA442, 1 KB page erase / 32-bit word program), PL011-like UART0, GPIO PORTA/PORTF register maps; Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` — new ARM vendor (Texas Instruments / Tiva C) |
 

@@ -112,6 +112,19 @@
       MINIMAL hand-written device header (`src/stm32f1/regs/stm32f103_regs.h`, RM0008;
       ST CMSIS F1 pack absent on host). 64 KB flash @0x08000000, 20 KB RAM @0x20000000,
       8 KB bootloader region. Builds 2588 B (blhex) / 2108 B (arduino), 0 warnings.
+- [x] **STM32G431 (Nucleo-G431, STMicroelectronics, M4F)** — 3rd ST FAMILY (G4), after the
+      F4 (M4) and F1 (M3); same vendor, a THIRD distinct flash IP. The **G4 FPEC** erases by
+      **2 KB page** selected by NUMBER in `FLASH->CR.PNB` (bits 3:10, +PER+STRT) and programs
+      by **double-word (64 bit = two consecutive 32-bit stores)** with `CR.PG`, polling
+      `SR.BSY`/`SR.EOP` — unlike the F1 (1 KB page, FLASH->AR, half-word) and F4 (sector/PSIZE,
+      word); shares the same KEYR unlock (0x45670123 / 0xCDEF89AB) but at the G4 register
+      offsets. Recent **USART2** IP (F0/G0-style: ISR/RDR/TDR, not SR/DR) on PA2 (TX, AF7)/PA3
+      (RX) via MODER+AFRL, PCLK1 = HSI16 16 MHz at reset. Reuses the M3/M4 startup
+      (`startup_sam3x.c`) + Cortex-M4 CMSIS core (`cmsis/core5`) + VTOR jump; built soft-float
+      (-mcpu=cortex-m4, no -mfpu — the polled bootloader needs no FPU). MINIMAL hand-written
+      device header (`src/stm32g4/regs/stm32g431_regs.h`, RM0440; ST CMSIS G4 pack absent on
+      host). 128 KB flash @0x08000000, 32 KB RAM @0x20000000, 8 KB bootloader region. LED on
+      PA5 (Nucleo-G431 LD2). Builds 2724 B (blhex) / 2216 B (arduino), 0 warnings.
 - [x] **nRF52840 (Nordic Semiconductor, M4F)** — 5th ARM VENDOR (after Atmel/Microchip,
       ST, NXP, Raspberry Pi). 1 MB internal flash @0x00000000 self-programmed through the
       very simple **NVMC** (CONFIG=WEN → store 32-bit words into mapped flash, poll READY;
