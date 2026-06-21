@@ -38,6 +38,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/stm32g4/regs/stm32g431_regs.h` | STMicroelectronics RM0440 Reference Manual + STM32G431 Datasheet (RCC AHB2/APB1ENR1, GPIOA, USART2 ISR/RDR/TDR, FLASH FPEC G4 register maps; 2 KB page erase via CR.PNB + double-word/64-bit program); Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` — 3rd ST family (G4) |
 | `src/efm32gg/regs/efm32gg_regs.h` | Silicon Labs / Energy Micro EFM32GG (Giant Gecko) Reference Manual (CMU/MSC/USART-UART0/GPIO register maps); Cortex-M3 core via ARM `core_cm3.h` from `cmsis/core` — new ARM vendor (Silicon Labs) |
 | `src/tm4c123/regs/tm4c123_regs.h` | Texas Instruments TM4C123GH6PM Datasheet (SPMS376): SYSCTL run-mode clock gating, TI FLASHCTL FMA/FMD/FMC (WRKEY=0xA442, 1 KB page erase / 32-bit word program), PL011-like UART0, GPIO PORTA/PORTF register maps; Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` — new ARM vendor (Texas Instruments / Tiva C) |
+| `src/ra4m1/regs/ra4m1_regs.h` | Renesas RA4M1 Group User's Manual (R01UH0887): SYSTEM PRCR/MSTPCRB module-stop gating, FACI/FCU code-flash command interface (FENTRYR P/E mode, FSADDR/FEADDR/FSTATR, 0x20/0xD0 block erase / 0xE8/0xD0 program — FACI byte stream is a hand-written plausible reconstruction, TODO HW), SCI2 async UART (SMR/BRR/SCR/SSR/TDR/RDR), PFS port-function-select + PORT1 register maps; Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` — new ARM vendor (Renesas / RA, Arduino UNO R4 MCU) |
 
 ## Reference implementations studied (NOT copied)
 

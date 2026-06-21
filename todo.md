@@ -160,6 +160,27 @@
       `cmsis/core5` core_cm4.h. MINIMAL hand-written device header
       (`src/tm4c123/regs/tm4c123_regs.h`, TI TivaWare absent on host). Builds 2712 B (blhex) /
       2252 B (arduino), warning-free.
+- [x] **RA4M1 / R7FA4M1AB (Renesas RA, M4F)** — NEW ARM VENDOR (Renesas joins Atmel/Microchip,
+      ST, NXP, Raspberry Pi, Nordic, Silicon Labs, Texas Instruments → 9th vendor). This is the
+      MCU of the **Arduino UNO R4** (Minima/WiFi). 256 KB code flash @0x00000000 self-programmed
+      through the **FACI/FCU** (Flash Application Command Interface) — the most complex flash IP
+      in the tree: `FENTRYR = 0xAA01` enters code-flash P/E mode, block erase issues FACI `0x20`
+      + `FSADDR`/`FEADDR` + `0xD0` confirm (**2 KB block**), program issues `0xE8` + half-word
+      count + the data half-words + `0xD0` confirm (**8-byte line**), each polled on
+      `FSTATR.FRDY` and checked for ILGLERR/ERSERR/PRGERR, then `FENTRYR = 0xAA00` returns to
+      read mode. ⚠️ The exact FACI command byte stream is a **PLAUSIBLE, documented
+      reconstruction** (TODO HW: validate against the RA4M1 flash chapter / Renesas FSP
+      `r_flash_lp` on real silicon); the code compiles and links cleanly and follows the FACI
+      state machine. Polled **SCI2** async UART on P301(RXD)/P302(TXD): SSR TDRE/RDRF flags,
+      BRR = PCLKB/(32*baud)-1 off the 8 MHz MOCO reset clock, 8N1; SCI2 ungated via
+      **MSTPCRB** (unlock through PRCR=0xA50B), pins muxed through **PFS** (PMR + PSEL=SCI).
+      LED on **P102** (Arduino UNO R4 D13) driven via the PmnPFS PDR/PODR bits. Renesas
+      **Option-Setting Memory** (OFS0/OFS1 @0x400, ID code @0x408) emitted by the startup as
+      all-ones = erased default → IWDT/WDT auto-start OFF; the linker pins the `.ofs` section at
+      flash 0x400. Own M4F startup (ARMv7-M vectors + VTOR), `cmsis/core5` core_cm4.h. MINIMAL
+      hand-written device header (`src/ra4m1/regs/ra4m1_regs.h`, Renesas FSP absent on host).
+      Builds 3840 B (blhex) / 3336 B (arduino) — figure includes the ~1 KB vector→OFS gap pinned
+      at 0x400; pure code ≈ 2.8 KB / 2.3 KB — warning-free.
 - [x] **SAME51J20A (M4F)** — 6th ARM family / 4th ARM core (M0+→M3→M4→M4F). SERCOM
       family like SAMC21 (GCLK PCHCTRL/MCLK, 48 MHz DFLL reset clock) but a DIFFERENT
       flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte
