@@ -184,6 +184,15 @@
       only the literal ROM entry addresses are best-effort (esp-idf absent — overridable via
       -DESP_ROM_SPIFLASH_*_ADDR=0x...). Minimal hand-written regs (src/esp32c3/soc/).
 - [ ] ESP32-C3: CONFIRM the esp_rom_spiflash_* ROM addresses vs esp32c3.rom.ld; verify on HW
+- [x] **CH32V307** (RV32IMAFC Qingke V4F, WCH, 3rd RISC-V vendor) — toolchain-verified
+      build (_start asm calqué gd32, USART1/FLASH/GPIO/RCC, -nostdlib). blhex 2400 B /
+      arduino 1876 B. Core/lib unchanged. WCH clones the STM32F1 IP: FPEC flash
+      (KEYR 0x45670123/0xCDEF89AB, CTLR PG/PER/STRT, STATR BSY, ADDR; 4 KB standard page,
+      16-bit half-word program) + STM32F1-style USART1 (STATR/DATAR/BRR/CTLR1 on PA9/PA10)
+      + RCC->APB2PCENR + GPIOA CFGHR/OUTDR/BSHR. Core is RV32IMAFC but the BL needs no
+      float → built on the guaranteed rv32imac/ilp32 multilib (same as GD32). Minimal
+      hand-written regs (src/ch32v307/regs/ch32v307_regs.h, clean-room from CH32V307 RM).
+- [ ] CH32V307: confirm USART1 PCLK / clock tree (built on IRC8M reset); verify on HW
 - [ ] other RISC-V (per-part regs); verify on HW
 **dsPIC 16-bit DSC (Microchip — needs XC16):**
 - [~] **dsPIC33CH512MP508** port WRITTEN (src/dspic: startup/IVT-GOTO, NVMCON flash

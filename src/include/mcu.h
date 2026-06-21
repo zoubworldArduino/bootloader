@@ -43,6 +43,8 @@
 #  include "esp32c3_regs.h"      /* Espressif RISC-V RV32IMC, external XIP SPI flash */
 #elif defined(__ESP32S3__)
 #  include "esp32s3_regs.h"      /* Espressif Xtensa LX7 dual-core, external XIP SPI flash (NOT RISC-V) */
+#elif defined(__CH32V307__)
+#  include "ch32v307_regs.h"     /* WCH RISC-V RV32IMAFC (Qingke V4F), STM32F1-clone USART/FPEC flash */
 #elif defined(__riscv)
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
 #elif defined(__PIC18F46K50__) || defined(_18F46K50)

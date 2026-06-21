@@ -31,6 +31,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/dspic/regs/dspic33ch_regs.h` | Microchip dsPIC33CH512MP508 family reference manual |
 | `src/esp32s3/soc/esp32s3_regs.h` | Espressif ESP32-S3 Technical Reference Manual |
 | `src/esp32s3/soc/esp32s3_rom.h` | Espressif ESP32-S3 ROM API (public SPIFlash/Cache surface) |
+| `src/ch32v307/regs/ch32v307_regs.h` | WCH CH32V307 Reference Manual / Datasheet (RCC/GPIO/USART1/FLASH; STM32F1-clone IP with WCH register names) |
 
 ## Reference implementations studied (NOT copied)
 

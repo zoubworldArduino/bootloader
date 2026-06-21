@@ -86,6 +86,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
 | atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
 | gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
+| ch32v307 | RV32IMAFC→IMAC | 2400 | WCH RISC-V (3rd vendor); STM32F1-clone FPEC flash + USART1, built on rv32imac/ilp32 (no FP needed), -nostdlib (arduino: 1876) |
 | esp32c3 | RV32IMC | 2432 | Espressif RISC-V, external XIP SPI flash, ROM esp_rom_spiflash_* erase/write, -nostdlib (arduino: 1904) |
 | rp2040 | Cortex-M0+ (ARMv6-M) | 3532 | Raspberry Pi; XIP QSPI flash, RAM-resident bootrom self-program (.ramfunc), boot2 CRC script (arduino: 3004) |
 | esp32c3 | RV32IMC | 2108 | Espressif RISC-V, external XIP SPI flash, -nostdlib (arduino: 1680) |
