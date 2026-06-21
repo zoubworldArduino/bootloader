@@ -31,6 +31,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/dspic/regs/dspic33ch_regs.h` | Microchip dsPIC33CH512MP508 family reference manual |
 | `src/esp32s3/soc/esp32s3_regs.h` | Espressif ESP32-S3 Technical Reference Manual |
 | `src/esp32s3/soc/esp32s3_rom.h` | Espressif ESP32-S3 ROM API (public SPIFlash/Cache surface) |
+| `src/nrf52840/regs/nrf52840_regs.h` | Nordic Semiconductor nRF52840 Product Specification (NVMC/UART0/GPIO P0 register maps); Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` |
 
 ## Reference implementations studied (NOT copied)
 
