@@ -127,7 +127,11 @@
 - [x] **ATmega2560** (Mega) — reuses 328P USART/GPIO/HAL/startup; only the flash driver
       differs (FAR/RAMPZ, 256 KB). AVR-family reuse like SAMD20↔21. Builds 3948 B.
 - [ ] AT90CAN128, AT90USB1287
-- [ ] AVR Dx/Ex: AVR DA/DB/DD/EA/EB (32DB28, 64DA32, 128DB48, …)
+- [~] **AVR32DU32** (modern AVR Dx, USB) WRITTEN — NVMCTRL flash (not SPM), modern
+      USART0/PORT; boot region at flash bottom (app above). Objects COMPILE clean under
+      `-mmcu=avrxmega3` (registers validated); full link needs avr-gcc ≥12 with device
+      crt (7.3.0 links empty). Vendored avr-libc `ioavr32du32.h`. src/avr_du/.
+- [ ] AVR Dx/Ex: AVR DA/DB/DD/EA/EB; finish AVR32DU32 link on newer avr-gcc
 **AVR32 (AT32UC3 — needs avr32-gcc):**
 - [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
       4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).

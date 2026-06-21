@@ -29,6 +29,8 @@
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
 #elif defined(__RP2040__)
 #  include "rp2040_regs.h"       /* Raspberry Pi RP2040 Cortex-M0+, XIP QSPI flash, PL011 UART, ROM-function self-program */
+#elif defined(__AVR32DU32__)
+#  include "avr32du32.h"         /* modern AVR Dx (AVRxt, USB); shim predates avr-libc */
 #elif defined(__AVR__)
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
 #elif defined(__ESP32C3__)

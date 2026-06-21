@@ -12,6 +12,7 @@ we **respect every third-party license**, keep original **author names** and the
 | `cmsis/core/` | ARM CMSIS Core (Cortex-M0+) | ARM Limited | Apache-2.0 | ARM CMSIS 4.5.0 (`.../tools/CMSIS/4.5.0/CMSIS/Include`) |
 | `src/same51/cmsis/`, `src/saml21/cmsis/` | SAME51 / SAML21 CMSIS device headers | Microchip Technology Inc. (Atmel) | Apache-2.0 | `cmsis-header-sam` (same51, saml21b) |
 | `src/kinetis/cmsis/MK64F12.h`, `system_MK64F12.h` | Kinetis MK64F12 CMSIS device header | Freescale Semiconductor, Inc. (NXP) | BSD-3-Clause | `extern/nxp-kinetis-mcuboot/.../devices/MK64F12` |
+| `src/avr_du/regs/ioavr32du32.h` | AVR32DU32 device I/O header | Microchip Technology Inc. | avr-libc (modified-BSD) | local `avr-libc` AVR-Dx iosym header |
 
 ## Hand-written device headers (NOT vendored — clean-room from public manuals)
 
