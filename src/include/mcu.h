@@ -19,6 +19,8 @@
 #  include "samc21g18a.h"        /* Cortex-M0+, newer-gen GCLK/OSCCTRL, CAN, 5 V */
 #elif defined(__SAM3X8E__)
 #  include "sam3x8e.h"           /* Cortex-M3 (ARMv7-M), EEFC flash, UART/PIO/PMC */
+#elif defined(__EFM32GG990F1024__)
+#  include "efm32gg_regs.h"      /* Silicon Labs / Energy Micro "Giant Gecko" Cortex-M3, MSC flash, USART/UART — new ARM vendor */
 #elif defined(__SAMV71Q21B__)
 #  include "samv71q21b.h"        /* Cortex-M7 (ARMv7E-M), single EEFC @0x400000, SAM-style UART/PIO/PMC */
 #elif defined(__SAME51J20A__)

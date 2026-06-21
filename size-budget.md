@@ -84,6 +84,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
 | stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
 | nrf52840 | Cortex-M4F (ARMv7E-M) | 2676 | Nordic vendor (5th ARM vendor); NVMC word-write/page-erase, legacy polled UART0 (arduino: 2204) |
+| efm32gg990 | Cortex-M3 | 2636 | Silicon Labs / Energy Micro "Giant Gecko" (new ARM vendor); MSC word-program/4 KB page-erase, USART-class UART0 (LOC1 PE0/PE1), reuses SAM3X M3 startup, hand-written regs (arduino: 2148) |
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
 | atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
 | at90usb1287 | AVR 8-bit (USB device) | 3846 | 128 KB; reuses 2560 FAR/RAMPZ flash + 328P entry/hal; USART1 (no USART0), PORTD LED (arduino: 2894) |

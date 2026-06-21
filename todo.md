@@ -111,6 +111,18 @@
       M4F startup (ARMv7-M vectors + VTOR). MINIMAL hand-written device header
       (`src/nrf52840/regs/nrf52840_regs.h`, Nordic MDK absent on host). Builds 2676 B
       (blhex) / 2204 B (arduino), warning-free.
+- [x] **EFM32GG990F1024 (Silicon Labs / Energy Micro "Giant Gecko", M3)** — NEW ARM VENDOR
+      (Silicon Labs joins Atmel/Microchip, ST, NXP, Raspberry Pi, Nordic). 1 MB internal
+      flash @0x00000000 self-programmed through the **MSC**: unlock `LOCK=0x1B71`, set
+      `WRITECTRL.WREN`, load `ADDRB`+`WRITECMD.LADDRIM`, then 4 KB page erase
+      (`WRITECMD.ERASEPAGE`) or 32-bit word program (`WDATA`+`WRITECMD.WRITEONCE`,
+      auto-increment), polling `STATUS.BUSY`/`WDATAREADY`. USART-class polled **UART0**
+      (CMD/CTRL/FRAME/CLKDIV/STATUS TXBL/RXDATAV, fractional 16x baud divider), pins via
+      **ROUTE** location 1 (TX=PE0/RX=PE1); peripheral clocks gated through **CMU**
+      HFPERCLKEN0 (GPIO+UART0); reset clock = HFRCO 14 MHz. LED on PE2 (STK3700). Reuses the
+      SAM3X Cortex-M3 startup verbatim (ARMv7-M vectors + VTOR) and `cmsis/core` core_cm3.h.
+      MINIMAL hand-written device header (`src/efm32gg/regs/efm32gg_regs.h`, Silicon Labs
+      CMSIS pack absent on host). Builds 2636 B (blhex) / 2148 B (arduino), warning-free.
 - [x] **SAME51J20A (M4F)** — 6th ARM family / 4th ARM core (M0+→M3→M4→M4F). SERCOM
       family like SAMC21 (GCLK PCHCTRL/MCLK, 48 MHz DFLL reset clock) but a DIFFERENT
       flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte
