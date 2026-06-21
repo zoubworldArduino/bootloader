@@ -6,7 +6,9 @@
  *
  *  EXTERNAL XIP FLASH: the memory map reflects the instruction-bus flash window
  *  (0x42000000). app_base is an IROM virtual address; erase/write are delegated
- *  to the SPI-NOR driver (documented stub on the write path — see that file).
+ *  to the SPI-NOR driver, which programs the chip through the mask-ROM
+ *  esp_rom_spiflash_* routines (real logic; ROM addresses to be confirmed —
+ *  see driver_spiflash_esp32c3.c and soc/esp32c3_rom.h).
  *  No VTOR / no CMSIS: "jump to app" is a plain call to the app entry, which on
  *  a real ESP32-C3 would normally be done by the ROM via the partition table.
  *  UNVERIFIED registers; build is toolchain-verified.
