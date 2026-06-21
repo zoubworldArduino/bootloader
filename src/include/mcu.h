@@ -33,6 +33,8 @@
 #  include "MK66F18.h"           /* Kinetis MK66 sibling of MK64: same FTFE flash IP, 2 MB */
 #elif defined(STM32F405xx) || defined(STM32F407xx) || defined(STM32F4)
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
+#elif defined(__STM32F103xB__) || defined(STM32F103xB) || defined(__STM32F103__)
+#  include "stm32f103_regs.h"    /* STMicroelectronics Cortex-M3, F1 FPEC flash (1KB page, half-word), USART1 — 2nd ST family */
 #elif defined(__NRF52840__)
 #  include "nrf52840_regs.h"     /* Nordic Semiconductor Cortex-M4F, NVMC flash, legacy UART0 — 5th ARM vendor */
 #elif defined(__RP2040__)

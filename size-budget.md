@@ -83,6 +83,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | mk66fn2m0vmd18 | Cortex-M4F (NXP Kinetis) | 3724 | MK64 sibling: reuses FTFE/uart/startup/hal verbatim; 2 MB flash |
 | atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
 | stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
+| stm32f103c8 | Cortex-M3 | 2588 | ST 2nd family (F1); F1 FPEC flash (1 KB page erase via FLASH->AR, half-word program), USART1 PA9/PA10, hand-written minimal header (arduino: 2108) |
 | nrf52840 | Cortex-M4F (ARMv7E-M) | 2676 | Nordic vendor (5th ARM vendor); NVMC word-write/page-erase, legacy polled UART0 (arduino: 2204) |
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
 | atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
