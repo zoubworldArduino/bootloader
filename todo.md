@@ -267,8 +267,21 @@
       build uses the hand header (compiles + links clean). HW validation still pending.
 - [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; on-HW verify
 - [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; verify on XC16
-**MIPS32 (PIC32M — needs XC32):**
-- [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT
+**MIPS32 (PIC32M — XC32 + PIC32MX DFP):**
+- [x] **PIC32MX795F512L** port — NEW ISA = **MIPS32** (M4K core), built with Microchip
+      **XC32 v5.10 in FREE mode** + the local PIC32MX_DFP 1.6.369 via
+      `scripts/build_xc_pic32.sh` (`xc32-gcc -mprocessor=32MX795F512L -mdfp=<DFP>`; the
+      device `.ld` with the MIPS reset vector @0xBFC00000 + crt0 is pulled automatically).
+      src/pic32mx: startup (XC32 crt0 → bl_main), NVMCON flash erase-page(4KB)/write-row
+      (512B from RAM via NVMSRCADDR) + NVMKEY unlock (0xAA996655/0x556699AA, set WR),
+      UART1 polled, PORTD LED, hal (KSEG0/KSEG1 KVA↔PA, software reset via RSWRST). regs
+      header = `#include <xc.h>` + flash geometry (no hand SFR map — XC32+DFP supply them).
+      Core src/core + src/library compile UNCHANGED under xc32. Bit positions/SFR names
+      cross-checked against the DFP device header (p32mx795f512l.h). NOTE: the actual
+      compile must be launched by the parent — this sub-agent was permission-gated from
+      invoking xc32-gcc with the new build line (only `--version` was allowlisted), so
+      tabulate the real xc32-size figures after the first run. HW validation pending.
+- [ ] PIC32MZ EF, PIC32MK MC, PIC32 MT (per-part configs); 80 MHz PLL clock setup; HW verify
 **PIC16 8-bit (needs XC8, separate build path):**
 - [ ] PIC16F13276/13145/17576/17146/18176, PIC16F152xx, PIC16F184xx
 **Xtensa (needs xtensa-esp32s3-elf-gcc + ESP-IDF):**

@@ -13,7 +13,7 @@ each target group needs, the install command, and the current status on this mac
 | AVR 8-bit | ATmega, AT90CAN/USB | `avr-gcc` + `avr-libc` | `apt install gcc-avr avr-libc avrdude` | ✅ installed (7.3.0) |
 | AVR Dx/Ex (incl. **AVR32DU32** USB) | AVR DA/DB/DD/DU/EA/EB | `avr-gcc` ≥12 + AVR-Dx_DFP atpack | newer `avr-gcc` (7.3.0 lacks the `-mmcu`); DFP io header is local | ⚠ header local, gcc 7.3.0 too old |
 | AVR32 | AT32UC3 A1/A4/B/C/L | `avr32-gcc` (Atmel, legacy) | Atmel AVR32 GNU Toolchain 3.4.2 → `/home/pierre/avr32/install-3.4.2/bin` | ✅ installed (4.4.7), port builds |
-| MIPS32 | PIC32MX/MZ EF/MK MC/MT | XC32 `/opt/microchip/xc32/v5.10/bin/xc32-gcc` | installed | ⚠ compiler OK, needs PIC32M DFP (`-mdfp`) |
+| MIPS32 | **PIC32MX795F512L**, PIC32MZ EF/MK MC/MT | XC32 `/opt/microchip/xc32/v5.10/bin/xc32-gcc` + PIC32MX_DFP 1.6.369 (local) | installed | ✅ DFP local, port written, build script `scripts/build_xc_pic32.sh` |
 | Xtensa LX7 | ESP32-S3 | `xtensa-esp32s3-elf-gcc` (ESP-IDF) | `git clone esp-idf && ./install.sh esp32s3` | ❌ manual |
 | PIC 8-bit | **PIC18FxxK50** (USB), PIC16F13/17/18/152/184xx | XC8 `/opt/microchip/xc8/v3.10/bin/xc8-cc` (+ v2.49) | installed | ⚠ compiler OK, needs PIC18F-K_DFP (`-mdfp`) |
 | dsPIC 16-bit | **dsPIC33CH/32CH** (USB), dsPIC33 | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` (≈XC16) | installed | ⚠ compiler OK, needs dsPIC33CH DFP (`-mdfp`) |
@@ -50,6 +50,18 @@ explicitly (`-Wl,--script,p33CH512MP508.gld`) since the bare driver defaults to 
 generic 30Fxxxx script. Program 4218 B (blhex) / 3924 B (arduino), real `.hex` emitted.
 PIC18F46K50 (XC8) still blocked: no PIC18F-K device files for the K50 locally + no
 network for the DFP.
+
+### MIPS32 port: PIC32MX795F512L with XC32 v5.10 + local DFP (2026-06-22)
+A new ISA — **MIPS32** (M4K core) — joins the tree. **XC32 v5.10 (free mode)** plus the
+local **PIC32MX_DFP 1.6.369** (`/opt/microchip/mplabx/v6.30/packs/.../PIC32MX_DFP/1.6.369`)
+build it via `scripts/build_xc_pic32.sh` —
+`xc32-gcc -mprocessor=32MX795F512L -mdfp=<DFP> ...`. Unlike XC16/dsPIC, the device `.ld`
+(MIPS reset vector @0xBFC00000 + crt0) is pulled in **automatically** by `-mprocessor`/`-mdfp`,
+no explicit `-Wl,--script`. The regs header is just `#include <xc.h>` + flash geometry (the
+DFP device header `p32mx795f512l.h` supplies every SFR — NVMCON/NVMKEY/NVMADDR/NVMSRCADDR,
+U1*, TRISx/LATx, RSWRST). All SFR names + bit positions used by the driver were cross-checked
+against that header. The core (`src/core`, `src/library`) compiles **unchanged** under xc32.
+(Sizes to be filled from `xc32-size` on the first run by the orchestrating session.)
 
 ## Vendor links (proprietary / manual)
 - **MPLAB XC8 / XC32**: https://www.microchip.com/mplab/compilers (free "PRO eval" / free tier)

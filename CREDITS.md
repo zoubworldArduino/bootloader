@@ -29,6 +29,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/samv71/cmsis/samv71q21b.h` | Microchip SAM V71 Series Data Sheet (EEFC/UART/PIO/PMC register maps); Cortex-M7 core via ARM `core_cm7.h` from `cmsis/core5` |
 | `src/pic18/regs/pic18f46k50_regs.h` | Microchip PIC18F46K50 Data Sheet (DS30000684); under `-D__XC8` defers to vendor `<xc.h>` |
 | `src/dspic/regs/dspic33ch_regs.h` | Microchip dsPIC33CH512MP508 family reference manual |
+| `src/pic32mx/regs/pic32mx_regs.h` | Microchip PIC32MX795F512L Data Sheet (DS60001156) + PIC32 Family Reference Manual (Flash Programming / NVMCON-NVMKEY, UART, I/O Ports, Reset). SFRs come from the vendor `<xc.h>` (XC32 + PIC32MX_DFP 1.6.369, `p32mx795f512l.h`); the header adds only flash geometry + KSEG0/1 KVA↔PA helpers — NEW ISA: MIPS32 (M4K core) |
 | `src/esp32s3/soc/esp32s3_regs.h` | Espressif ESP32-S3 Technical Reference Manual |
 | `src/esp32s3/soc/esp32s3_rom.h` | Espressif ESP32-S3 ROM API (public SPIFlash/Cache surface) |
 | `src/nrf52840/regs/nrf52840_regs.h` | Nordic Semiconductor nRF52840 Product Specification (NVMC/UART0/GPIO P0 register maps); Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` |

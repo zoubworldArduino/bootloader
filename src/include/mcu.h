@@ -61,6 +61,8 @@
 #  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain */
 #elif defined(__dsPIC33CH__) || defined(__dsPIC33CH512MP508__)
 #  include "dspic33ch_regs.h"    /* Microchip 16-bit DSC (6th ISA family: dsPIC), NVMCON flash; XC16: <xc.h> */
+#elif defined(__PIC32MX__) || defined(__PIC32MX795F512L__) || defined(__32MX795F512L__)
+#  include "pic32mx_regs.h"      /* Microchip PIC32MX795F512L (MIPS32 M4K — new ISA: MIPS32), NVMCON flash, UART1; XC32: <xc.h> */
 #else
 #  error "mcu.h: no part defined (e.g. -D__SAMD20J18__, -D__SAMD21G18A__, or -mmcu=...)"
 #endif

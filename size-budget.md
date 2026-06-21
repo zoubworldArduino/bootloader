@@ -98,6 +98,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | esp32c3 | RV32IMC | 2108 | Espressif RISC-V, external XIP SPI flash, -nostdlib (arduino: 1680) |
 | rp2040 | Cortex-M0+ (ARMv6-M) | 3504 | Raspberry Pi; XIP QSPI flash, PL011 UART, bootrom self-program, boot2 reserved |
 | pic18f46k50 | PIC18 8-bit (Harvard) | n/a | Microchip; written, NOT compiled (XC8 absent). Table-engine flash TBLWT+EECON, EUSART |
+| pic32mx795f512l | MIPS32 (M4K core) | TBD | Microchip; NEW ISA = MIPS32. Built via `scripts/build_xc_pic32.sh` (XC32 v5.10 + local PIC32MX_DFP). NVMCON/NVMKEY erase-page(4KB)/write-row(512B via NVMSRCADDR), UART1, PORTD LED, KSEG0/1. SFRs from vendor `<xc.h>`. Size from `xc32-size` after first run by the orchestrating session |
 
 > Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
 > all rows; only the per-MCU driver layer (A) differs. SAME51 added the U2409 flash IP
