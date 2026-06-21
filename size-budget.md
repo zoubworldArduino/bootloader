@@ -85,6 +85,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
 | atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
+| at90usb1287 | AVR 8-bit (USB device) | 3846 | 128 KB; reuses 2560 FAR/RAMPZ flash + 328P entry/hal; USART1 (no USART0), PORTD LED (arduino: 2894) |
 | gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
 | esp32c3 | RV32IMC | 2432 | Espressif RISC-V, external XIP SPI flash, ROM esp_rom_spiflash_* erase/write, -nostdlib (arduino: 1904) |
 | rp2040 | Cortex-M0+ (ARMv6-M) | 3532 | Raspberry Pi; XIP QSPI flash, RAM-resident bootrom self-program (.ramfunc), boot2 CRC script (arduino: 3004) |
