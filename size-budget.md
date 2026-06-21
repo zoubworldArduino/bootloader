@@ -88,6 +88,9 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
 | esp32c3 | RV32IMC | 2432 | Espressif RISC-V, external XIP SPI flash, ROM esp_rom_spiflash_* erase/write, -nostdlib (arduino: 1904) |
 | rp2040 | Cortex-M0+ (ARMv6-M) | 3532 | Raspberry Pi; XIP QSPI flash, RAM-resident bootrom self-program (.ramfunc), boot2 CRC script (arduino: 3004) |
+| esp32c3 | RV32IMC | 2108 | Espressif RISC-V, external XIP SPI flash, -nostdlib (arduino: 1680) |
+| rp2040 | Cortex-M0+ (ARMv6-M) | 3504 | Raspberry Pi; XIP QSPI flash, PL011 UART, bootrom self-program, boot2 reserved |
+| pic18f46k50 | PIC18 8-bit (Harvard) | n/a | Microchip; written, NOT compiled (XC8 absent). Table-engine flash TBLWT+EECON, EUSART |
 
 > Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
 > all rows; only the per-MCU driver layer (A) differs. SAME51 added the U2409 flash IP
