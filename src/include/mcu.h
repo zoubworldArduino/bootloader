@@ -37,6 +37,8 @@
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
 #elif defined(__STM32F103xB__) || defined(STM32F103xB) || defined(__STM32F103__)
 #  include "stm32f103_regs.h"    /* STMicroelectronics Cortex-M3, F1 FPEC flash (1KB page, half-word), USART1 — 2nd ST family */
+#elif defined(__STM32G431__) || defined(STM32G431xx)
+#  include "stm32g431_regs.h"    /* STMicroelectronics Cortex-M4F, G4 FPEC flash (2KB page via CR.PNB, double-word program), USART2 — 3rd ST family */
 #elif defined(__NRF52840__)
 #  include "nrf52840_regs.h"     /* Nordic Semiconductor Cortex-M4F, NVMC flash, legacy UART0 — 5th ARM vendor */
 #elif defined(__TM4C123GH6PM__)

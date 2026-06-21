@@ -84,6 +84,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
 | stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
 | stm32f103c8 | Cortex-M3 | 2588 | ST 2nd family (F1); F1 FPEC flash (1 KB page erase via FLASH->AR, half-word program), USART1 PA9/PA10, hand-written minimal header (arduino: 2108) |
+| stm32g431 | Cortex-M4F (ARMv7E-M) | 2724 | ST 3rd family (G4); G4 FPEC flash (2 KB page erase via CR.PNB page number, double-word/64-bit program), recent USART2 (ISR/RDR/TDR) PA2/PA3, reuses SAM3X M3/M4 startup, soft-float, hand-written minimal header (arduino: 2216) |
 | nrf52840 | Cortex-M4F (ARMv7E-M) | 2676 | Nordic vendor (5th ARM vendor); NVMC word-write/page-erase, legacy polled UART0 (arduino: 2204) |
 | efm32gg990 | Cortex-M3 | 2636 | Silicon Labs / Energy Micro "Giant Gecko" (new ARM vendor); MSC word-program/4 KB page-erase, USART-class UART0 (LOC1 PE0/PE1), reuses SAM3X M3 startup, hand-written regs (arduino: 2148) |
 | tm4c123 | Cortex-M4F (ARMv7E-M) | 2712 | Texas Instruments Tiva C (new ARM vendor); TI FMA/FMD/FMC flash controller (WRKEY=0xA442, 1 KB page erase / 32-bit word program), PL011-like polled UART0 on PA0/PA1 with SYSCTL run-mode clock gating, PORTF RGB LED, hand-written regs (arduino: 2252) |
