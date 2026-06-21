@@ -133,6 +133,20 @@
       SAM3X Cortex-M3 startup verbatim (ARMv7-M vectors + VTOR) and `cmsis/core` core_cm3.h.
       MINIMAL hand-written device header (`src/efm32gg/regs/efm32gg_regs.h`, Silicon Labs
       CMSIS pack absent on host). Builds 2636 B (blhex) / 2148 B (arduino), warning-free.
+- [x] **TM4C123GH6PM (Texas Instruments Tiva C, M4F)** — NEW ARM VENDOR (Texas Instruments
+      joins Atmel/Microchip, ST, NXP, Raspberry Pi, Nordic, Silicon Labs). 256 KB internal
+      flash @0x00000000 self-programmed through the **TI flash controller**: load `FMA`
+      (target address) + `FMD` (32-bit word), then `FMC = WRKEY(0xA442) | WRITE` to program
+      a word, or `FMC = WRKEY | ERASE` (FMA = page base) to erase a **1 KB page**; the
+      WRITE/ERASE bit self-clears when the operation completes (no unlock sequence — the key
+      gates each command). PL011-like polled **UART0** on PA0(RX)/PA1(TX): TXFF/RXFE flags in
+      UARTFR, IBRD/FBRD baud divider off the 16 MHz PIOSC (UARTCC=PIOSC), 8N1; pins routed via
+      GPIO PORTA AFSEL+PCTL+DEN. Peripheral clocks gated through **SYSCTL** RCGCUART(UART0) +
+      RCGCGPIO(PORTA/PORTF), read-back via PRUART/PRGPIO. Reset clock = PIOSC 16 MHz. LED on
+      PORTF PF1 (Launchpad RGB red, active-high). Own M4F startup (ARMv7-M vectors + VTOR),
+      `cmsis/core5` core_cm4.h. MINIMAL hand-written device header
+      (`src/tm4c123/regs/tm4c123_regs.h`, TI TivaWare absent on host). Builds 2712 B (blhex) /
+      2252 B (arduino), warning-free.
 - [x] **SAME51J20A (M4F)** — 6th ARM family / 4th ARM core (M0+→M3→M4→M4F). SERCOM
       family like SAMC21 (GCLK PCHCTRL/MCLK, 48 MHz DFLL reset clock) but a DIFFERENT
       flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte
