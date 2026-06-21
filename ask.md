@@ -96,3 +96,33 @@ theme). Bare-metal/U-Boot bootloader *on the SBCs themselves* = out of scope unl
 say otherwise.
 **Answer:** ok
 
+---
+
+## Toolchains to install (to unblock written / not-yet-covered ports)
+
+Already present on this machine (no action): `arm-none-eabi-gcc` (13.2.1),
+`avr-gcc` (7.3.0), `riscv64-unknown-elf-gcc`, host `gcc`/`clang`, `make`, `openocd`.
+
+The ports below are **written but cannot build / cannot be added** only because the
+cross toolchain is missing here. Installing these unblocks them:
+
+| Toolchain | Install | Unblocks | Priority |
+|---|---|---|---|
+| **avr-gcc ≥ 12** (+ AVR-Dx_DFP atpack) | Microchip AVR GNU toolchain, or a newer distro `gcc-avr` | **AVR32DU32** link (objects already compile); modern AVR DA/DB/DD/EA/EB | high (closest to done) |
+| **avr32-gcc** (Atmel AVR32 GNU, legacy) | Microchip legacy "AVR Toolchain (AVR32)" download | **AT32UC3** A0/A1/A4/B/C/L (AVR32 ISA) | medium |
+| **MPLAB XC8** | Microchip XC8 installer (free tier) | **PIC18F46K50** + all **PIC18** xxK50; **PIC16** family | medium |
+| **MPLAB XC16 / XC-DSC** | Microchip XC16 installer | **dsPIC33CH512MP508** + dsPIC33CH/CK 16-bit DSC | medium |
+| **MPLAB XC32** (or `mips-mti-elf-gcc`) | Microchip XC32 installer | **PIC32MX / PIC32MZ EF / PIC32MK / PIC32MT** (MIPS32) — not yet started | low |
+| **ESP-IDF** (+ `xtensa-esp32s3-elf-gcc`) | `git clone esp-idf && ./install.sh esp32s3` | **ESP32-S3** (written); ESP32 / ESP32-S2 (Xtensa LX6/7) | low |
+| **msp430-gcc** (TI) | `apt install gcc-msp430` or TI download | MSP430 (TI 16-bit) — not yet started | optional |
+
+Notes:
+- Installing needs `sudo` (not passwordless here) and/or network + free disk — run them
+  yourself, e.g. `! sudo bash scripts/setup_toolchains.sh` for the free GNU ones
+  (arm/avr/riscv/openocd), then the Microchip/Espressif installers manually.
+- **SAML11** (Cortex-M23) is NOT toolchain-blocked (arm-none-eabi works) — it needs a
+  union-style CMSIS pack or hand-written flat-style drivers; tracked separately.
+- After installing, wire the target into the build and run `make TARGET=<t>` +
+  `make test`; see `toolchains.md` for the per-ISA matrix.
+**Answer:**
+
