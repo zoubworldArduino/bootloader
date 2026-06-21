@@ -73,8 +73,10 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atsamd21g18a | Cortex-M0+ | 3604 | reuses SAMD20 drivers |
 | atsamc21g18a | Cortex-M0+ | 3572 | SAMC21 clock/SERCOM |
 | atsame51j20a | Cortex-M4F (ARMv7-M) | 3780 | NVMCTRL U2409 (8 KB block / 512 B page) |
+| atsame54p20a | Cortex-M4F (ARMv7-M) | 3808 | near-clone of SAME51: reuses U2409 + clock drivers, SERCOM0..7 |
 | atsaml21j18b | Cortex-M0+ (low-power) | 3596 | reuses NVMCTRL U2207; OSC16M clock |
 | mk64fn1m0vll12 | Cortex-M4F (NXP Kinetis) | 3724 | FTFE flash (FCCOB, launch from RAM) |
+| mk66fn2m0vmd18 | Cortex-M4F (NXP Kinetis) | 3724 | MK64 sibling: reuses FTFE/uart/startup/hal verbatim; 2 MB flash |
 | atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
 | stm32f405rg | Cortex-M4 | 2800 | ST vendor, FPEC flash |
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
@@ -86,6 +88,10 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 > Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
 > all rows; only the per-MCU driver layer (A) differs. SAME51 added the U2409 flash IP
 > (block erase + page write, command in CTRLB) without touching the shared layers.
+> SAME54 and MK66 are vendor-sibling ports that REUSE existing driver IPs unchanged:
+> SAME54 reuses the SAME51 U2409 + clock drivers (only a SERCOM0..7 table differs);
+> MK66 reuses the MK64 FTFE + UART + startup + HAL verbatim (only flash size + CMSIS
+> header + linker length differ), proving the IP-versioned driver layout scales by family.
 
 ## Design rules for low footprint
 

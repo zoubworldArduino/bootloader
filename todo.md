@@ -94,6 +94,13 @@
       flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte
       ADDR). Reuses SAMD PORT + shared SERCOM transport + M3/M4 startup. SERCOM APB
       clocks split across APBA/APBB/APBD. 1 MB flash / 256 KB RAM. Builds 3780 B.
+- [x] **SAME54P20A (M4F)** — NEAR-CLONE of the SAME51: SAME flash IP (NVMCTRL U2409),
+      SAME PORT (U2210), SAME GCLK PCHCTRL/MCLK, SAME 48 MHz DFLL reset clock. REUSES the
+      SAME51 nvmctrl + clock drivers VERBATIM, the M3/M4 startup, the SAMD PORT driver and
+      SAMD app_transport binding. Only differences: 8 SERCOM instances (vs 6 on the
+      J-package) — a SAME54 SERCOM table (0..7, SERCOM4..7 on APBD) — and more pins.
+      Vendored Apache-2.0 Atmel/Microchip SAME54P20A CMSIS headers. 1 MB / 256 KB.
+      Builds 3808 B (blhex) / 3356 B (arduino), warning-free.
 - [x] **SAML21J18B (M0+, low-power)** — Atmel low-power family. REUSES the SAMD
       NVMCTRL U2207 + PORT U2210 drivers + SAMD startup + shared SERCOM transport
       verbatim; only the clock differs (OSC16M @ 16 MHz, GCLK PCHCTRL/MCLK) and the
@@ -105,8 +112,13 @@
       with the app. Two Kinetis-isms in startup: reset watchdog disable + flash config
       field @ 0x400 (FSEC=0xFE unsecured). MCG kept in FEI reset mode (~20.97 MHz).
       Vendored Freescale BSD-3 CMSIS header. Builds 3724 B.
-- [ ] SAML11 (M23, TrustZone — flat-style CMSIS, needs flat-style drivers); STM32G431;
-      SAME53/54 (= U2409, J20A clone)
+- [x] **MK66FN2M0VMD18 (NXP Kinetis, M4F)** — SIBLING of the MK64FN1M0: SAME FTFE flash
+      IP (4 KB sector / 8 B phrase, FCCOB, launch from RAM). REUSES the MK64 FTFE driver,
+      UART0 driver, Cortex-M4 startup (watchdog disable + flash config field @ 0x400), HAL
+      and transport binding ALL VERBATIM — only the flash size (2 MB vs 1 MB, via the new
+      `BL_FLASH_SIZE` config macro), the CMSIS device header (MK66F18.h, BSD-3) and the
+      linker MEMORY length differ. Builds 3724 B (blhex) / 3248 B (arduino), warning-free.
+- [ ] SAML11 (M23, TrustZone — flat-style CMSIS, needs flat-style drivers); STM32G431
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [x] **RP2040 (Raspberry Pi Pico, M0+)** — new vendor (Raspberry Pi); EXTERNAL QSPI
       flash run in place (XIP @ 0x10000000). Particulars handled: 256-byte **boot2**
