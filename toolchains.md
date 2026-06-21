@@ -13,12 +13,25 @@ each target group needs, the install command, and the current status on this mac
 | AVR 8-bit | ATmega, AT90CAN/USB | `avr-gcc` + `avr-libc` | `apt install gcc-avr avr-libc avrdude` | ✅ installed (7.3.0) |
 | AVR Dx/Ex (incl. **AVR32DU32** USB) | AVR DA/DB/DD/DU/EA/EB | `avr-gcc` ≥12 + AVR-Dx_DFP atpack | newer `avr-gcc` (7.3.0 lacks the `-mmcu`); DFP io header is local | ⚠ header local, gcc 7.3.0 too old |
 | AVR32 | AT32UC3 A1/A4/B/C/L | `avr32-gcc` (Atmel, legacy) | Atmel AVR32 GNU Toolchain (legacy download) | ❌ manual |
-| MIPS32 | PIC32MX/MZ EF/MK MC/MT | XC32 (Microchip) or `mips-mti-elf-gcc` | Microchip MPLAB XC32 installer | ❌ manual |
+| MIPS32 | PIC32MX/MZ EF/MK MC/MT | XC32 `/opt/microchip/xc32/v5.10/bin/xc32-gcc` | installed | ⚠ compiler OK, needs PIC32M DFP (`-mdfp`) |
 | Xtensa LX7 | ESP32-S3 | `xtensa-esp32s3-elf-gcc` (ESP-IDF) | `git clone esp-idf && ./install.sh esp32s3` | ❌ manual |
-| PIC 8-bit | **PIC18FxxK50** (USB), PIC16F13/17/18/152/184xx | XC8 (Microchip) | Microchip MPLAB XC8 installer | ❌ manual |
-| dsPIC 16-bit | **dsPIC33CH/32CH** (USB), dsPIC33 | XC16 / XC-DSC (Microchip) | Microchip MPLAB XC16 installer | ❌ manual |
+| PIC 8-bit | **PIC18FxxK50** (USB), PIC16F13/17/18/152/184xx | XC8 `/opt/microchip/xc8/v3.10/bin/xc8-cc` (+ v2.49) | installed | ⚠ compiler OK, needs PIC18F-K_DFP (`-mdfp`) |
+| dsPIC 16-bit | **dsPIC33CH/32CH** (USB), dsPIC33 | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` (≈XC16) | installed | ⚠ compiler OK, needs dsPIC33CH DFP (`-mdfp`) |
 | RISC-V RV32 | **GD32VF103, ESP32-C3** | `riscv64-unknown-elf-gcc` | `apt install gcc-riscv64-unknown-elf` | ✅ installed & in use |
 | Host (unit tests + PC tools) | x86-64 Linux | `gcc` / `make` | already present | ✅ |
+
+### Toolchain test (2026-06-21) — Microchip compilers found under `/opt/microchip`
+`xc8-cc` (v3.10 + v2.49), `xc32-gcc` (v5.10), `xc-dsc-gcc` (v3.31.01, the XC16 successor)
+are **installed and run** (not on `PATH` — invoke by full path). Trivial compiles work,
+BUT each refuses the specific part with *"no device-support files; use -mdfp"*: the
+**Device Family Packs are not installed**. To actually build the written PIC18/dsPIC ports:
+1. Get the DFP from https://packs.microchip.com (PIC18F-K_DFP, dsPIC33CH-MP_DFP) or via
+   MPLAB X; unzip into a folder.
+2. Build with the full path + `-mdfp=<pack_dir>`, e.g.
+   `/opt/microchip/xc8/v3.10/bin/xc8-cc -mcpu=18F46K50 -mdfp=<PIC18F-K_DFP> ...`.
+3. These compilers have GCC-incompatible CLIs, so they are NOT wired into the gcc
+   `make TARGET=` sweep — a separate build path / per-target rule is needed.
+Still fully missing: `avr32-gcc`, `xtensa-esp32s3-elf-gcc`/ESP-IDF, `avr-gcc` ≥12.
 
 ## Vendor links (proprietary / manual)
 - **MPLAB XC8 / XC32**: https://www.microchip.com/mplab/compilers (free "PRO eval" / free tier)
