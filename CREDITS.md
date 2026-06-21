@@ -33,6 +33,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/esp32s3/soc/esp32s3_rom.h` | Espressif ESP32-S3 ROM API (public SPIFlash/Cache surface) |
 | `src/nrf52840/regs/nrf52840_regs.h` | Nordic Semiconductor nRF52840 Product Specification (NVMC/UART0/GPIO P0 register maps); Cortex-M4F core via ARM `core_cm4.h` from `cmsis/core5` |
 | `src/ch32v307/regs/ch32v307_regs.h` | WCH CH32V307 Reference Manual / Datasheet (RCC/GPIO/USART1/FLASH; STM32F1-clone IP with WCH register names) |
+| `src/stm32f1/regs/stm32f103_regs.h` | STMicroelectronics RM0008 Reference Manual + STM32F103x8/B Datasheet (RCC/GPIOA/USART1/FLASH FPEC register maps; F1 1 KB page + half-word program); Cortex-M3 core via ARM `core_cm3.h` from `cmsis/core` |
 
 ## Reference implementations studied (NOT copied)
 

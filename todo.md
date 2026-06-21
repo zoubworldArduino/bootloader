@@ -102,6 +102,16 @@
       3692 B (LIN). First target with **CAN (M_CAN)** and **LIN** transports (above).
 - [x] **STM32F405RG (STMicroelectronics, M4)** — vendor independence; FPEC flash, USART2,
       reuses M3/M4 startup. Builds 2800 B. (STM32F407 = same family, needs its part header.)
+- [x] **STM32F103C8 ("blue pill", STMicroelectronics, M3)** — 2nd ST FAMILY (F1, Cortex-M3
+      vs the F4's M4); same vendor, DIFFERENT flash IP. The **F1 FPEC** erases by **1 KB page**
+      (page address written to `FLASH->AR`, PER+STRT) and programs by **half-word (16 bit)**,
+      unlike the F4 sector/PSIZE word FPEC — but shares the same KEYR unlock (0x45670123 /
+      0xCDEF89AB). Polled **USART1** on PA9 (TX, AF push-pull)/PA10 (RX) via the F1 CRL/CRH
+      config nibbles (no AFR), PCLK2 = HSI 8 MHz at reset. Reuses the M3/M4 startup
+      (`startup_sam3x.c`) + Cortex-M3 CMSIS core (`cmsis/core`, not core5) + VTOR jump.
+      MINIMAL hand-written device header (`src/stm32f1/regs/stm32f103_regs.h`, RM0008;
+      ST CMSIS F1 pack absent on host). 64 KB flash @0x08000000, 20 KB RAM @0x20000000,
+      8 KB bootloader region. Builds 2588 B (blhex) / 2108 B (arduino), 0 warnings.
 - [x] **nRF52840 (Nordic Semiconductor, M4F)** — 5th ARM VENDOR (after Atmel/Microchip,
       ST, NXP, Raspberry Pi). 1 MB internal flash @0x00000000 self-programmed through the
       very simple **NVMC** (CONFIG=WEN → store 32-bit words into mapped flash, poll READY;
