@@ -24,6 +24,10 @@ Record the delta below.
 | protocol core (image mgr, crc, framing) | ~1.0 KB | — | shared layer B |
 | **Base total** | **~4 KB** | **~3.0 KB** | first SAMD20 build: USART+samba+arduino = text 3032 B (`-Os`) |
 
+> SAMV71Q21B (Cortex-M7, `-Os`, newlib-nano): blhex text = **2604 B**, arduino text =
+> **2196 B**. M7 base sits between the M3 (SAM3X 2516 B) and the SERCOM M0+ ports;
+> reusing the SAM3X startup + SAM-style UART/EEFC keeps it tiny despite the bigger core.
+
 ## Transports (add as configured)
 
 | Transport | Est. | Measured | Notes |
