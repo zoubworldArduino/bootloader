@@ -31,7 +31,10 @@ BUT each refuses the specific part with *"no device-support files; use -mdfp"*: 
    `/opt/microchip/xc8/v3.10/bin/xc8-cc -mcpu=18F46K50 -mdfp=<PIC18F-K_DFP> ...`.
 3. These compilers have GCC-incompatible CLIs, so they are NOT wired into the gcc
    `make TARGET=` sweep — a separate build path / per-target rule is needed.
-Still fully missing: `avr32-gcc`, `xtensa-esp32s3-elf-gcc`/ESP-IDF, `avr-gcc` ≥12.
+Update: **XC8/XC16/XC-DSC/XC32 all switched to free mode** and verified; **avr32-gcc
+4.4.7 found** (`/home/pierre/avr32/install-3.4.2/bin`) and the AT32UC3 port now builds.
+Still fully missing: `xtensa-esp32s3-elf-gcc`/ESP-IDF (ESP32-S3), `avr-gcc` ≥12 (AVR32DU32
+link), msp430-elf-gcc.
 
 ### Free-licence mode + first REAL Microchip build (2026-06-21)
 The installs carried a **roaming PRO licence** (`roam.lic`, RLM) whose checkout failed
