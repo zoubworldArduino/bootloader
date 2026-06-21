@@ -1,7 +1,7 @@
 # Specification — Generic Bootloader
 
 > Source of truth. Fed by Pierre's directives, drives `todo.md` and implementation.
-> Status: **draft v0.3** (2026-06-19).
+> Status: **draft v0.4** (2026-06-21).
 
 ## 1. Objective
 
@@ -15,25 +15,40 @@ per-target config files**.
 
 ## 2. Supported targets (directive #5)
 
-| Board / family | MCU | Core | ISA | Flash driver | USB |
-|---|---|---|---|---|---|
-| Arduino Uno | ATmega328P | AVR | AVR 8-bit | SPM | no |
-| Arduino Mega | ATmega2560 | AVR | AVR 8-bit | SPM | no |
-| AT90CAN128 | AT90CAN128 | AVR | AVR 8-bit | SPM | no (has CAN) |
-| AT90USB1287 | AT90USB1287 | AVR | AVR 8-bit | SPM | yes (device) |
-| Arduino Due | SAM3X8E | Cortex-M3 | ARMv7-M | EEFC | yes |
-| Arduino Zero | SAMD21 | Cortex-M0+ | ARMv6-M | NVMCTRL | yes |
-| ATSAMC21 | SAMC21 | Cortex-M0+ | ARMv6-M | NVMCTRL | no(CAN) |
-| ATSAMD21 | SAMD21 | Cortex-M0+ | ARMv6-M | NVMCTRL | yes |
-| ATSAML11 | SAML11 | Cortex-M23 | ARMv8-M | NVMCTRL | no |
-| PIC32CK* | PIC32CK | Cortex-M33 | ARMv8-M | NVMCTRL-class | yes |
-| PIC32CZ* | PIC32CZ | Cortex-M33 | ARMv8-M | NVMCTRL-class (ECC) | yes |
-| STM32 (≥1, e.g. F4) | STM32F4 | Cortex-M4 | ARMv7E-M | FLASH (FPEC) | yes |
-| NXP (≥1, e.g. Kinetis K64 / LPC) | K64F / LPC | Cortex-M4 | ARMv7E-M | FTFE / IAP | yes |
+Status legend: ✅ built (toolchain-verified) · 📝 written, not buildable (toolchain
+absent) · 📋 planned.
 
-**Constraint:** AVR and ARM share no ISA → no universal binary. Portability is by
-architecture, not a fat binary. Directive #9: support ≥1 product from Atmel/Microchip,
-ST, NXP (Arduino covered by AVR + SAMD targets).
+| MCU | Vendor | Core | ISA | Flash driver | Status |
+|---|---|---|---|---|---|
+| ATmega328P | Microchip (Atmel) | AVR | AVR 8-bit | SPM | ✅ |
+| ATmega2560 | Microchip (Atmel) | AVR | AVR 8-bit | SPM (FAR/RAMPZ) | ✅ |
+| **AVR32DU32** | Microchip | AVR Dx (avrxt) | AVR 8-bit | NVMCTRL (Dx) | ⏳ (USB-capable; new) |
+| AT90CAN128 / AT90USB1287 | Microchip (Atmel) | AVR | AVR 8-bit | SPM | 📋 |
+| SAMD20J18 | Microchip (Atmel) | Cortex-M0+ | ARMv6-M | NVMCTRL U2207 | ✅ |
+| SAMD21G18A | Microchip (Atmel) | Cortex-M0+ | ARMv6-M | NVMCTRL U2207 | ✅ |
+| SAMC21G18A | Microchip (Atmel) | Cortex-M0+ | ARMv6-M | NVMCTRL U2207 | ✅ (CAN/LIN) |
+| SAML21J18B | Microchip (Atmel) | Cortex-M0+ | ARMv6-M | NVMCTRL U2207 | ✅ |
+| SAME51J20A | Microchip (Atmel) | Cortex-M4F | ARMv7E-M | NVMCTRL U2409 | ✅ |
+| SAM3X8E (Due) | Microchip (Atmel) | Cortex-M3 | ARMv7-M | EEFC | ✅ |
+| SAML11 | Microchip (Atmel) | Cortex-M23 | ARMv8-M | NVMCTRL (flat) | 📋 |
+| STM32F405RG | STMicroelectronics | Cortex-M4 | ARMv7E-M | FPEC | ✅ |
+| MK64FN1M0 | NXP (Freescale) | Cortex-M4F | ARMv7E-M | FTFE (FCCOB) | ✅ |
+| RP2040 | Raspberry Pi | Cortex-M0+ | ARMv6-M | ext. QSPI/XIP (ROM) | ✅ |
+| GD32VF103 | GigaDevice | Bumblebee | RISC-V RV32IMAC | FMC | ✅ |
+| ESP32-C3 | Espressif | RISC-V | RV32IMC | ext. SPI/XIP | ✅ |
+| AT32UC3A0512 | Microchip (Atmel) | AVR32 (UC3) | AVR32 | FLASHC | 📝 |
+| **PIC18FxxK50** | Microchip | PIC18 | PIC 8-bit | TBLWT/EECON (USB) | 📝 (needs XC8) |
+| **dsPIC33CH/32CH** | Microchip | dsPIC DSC | dsPIC 16-bit | NVM (USB) | 📝 (needs XC16) |
+| PIC32CK / PIC32CZ | Microchip | Cortex-M33 | ARMv8-M | NVMCTRL-class | 📋 |
+| ESP32-S3 | Espressif | Xtensa LX7 | Xtensa | ext. SPI/XIP | 📋 (needs ESP-IDF) |
+
+**Built so far: 13 targets, 4 ARM vendors (Atmel/Microchip, ST, NXP, Raspberry Pi),
+2 RISC-V vendors (GigaDevice, Espressif), 3 buildable ISAs (ARM, AVR, RISC-V).**
+
+**Constraint:** AVR, ARM, RISC-V, AVR32, PIC and dsPIC share no ISA → no universal
+binary. Portability is by architecture, not a fat binary. Directive #9: support ≥1
+product from Atmel/Microchip, ST, NXP — all met (and exceeded with Raspberry Pi,
+GigaDevice, Espressif).
 
 ## 3. Architecture — three layers (directive #10)
 
