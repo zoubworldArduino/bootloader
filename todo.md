@@ -178,7 +178,10 @@
 ### Host / PC tooling — directive #30/#31/#51
 - [x] `host/{python,c,java}/` uploaders speak blhex; all 3 cross-checked vs the C engine
       by `make test-interop` (selftest + dry-run→engine, host↔firmware ✅)
-- [ ] add real serial paths: C Win32, Java jSerialComm (POSIX C + pyserial done)
+- [x] add real serial paths: C POSIX termios + Win32 DCB (`host/c/serial.h` +
+      `serial_posix.c` + `serial_win32.c`, picked by `#ifdef _WIN32`); Java jSerialComm
+      via reflection (optional jar, `make host-java` green without it); pyserial done.
+      Enable real serial with `--port /dev/ttyUSB0 --baud 115200`
 - [ ] OS: Windows/Linux/macOS/BSD · Arch: x86-64/x86/arm64/arm32/riscv64
 - [ ] SBC host platforms: RPi Zero/2/3/4/5 + competitors (BeagleBone/Orange/Radxa/Jetson)
 - [ ] Speaks `blhex` + standard personalities (bossac-like, avrdude-like); proto spec in `docs/`

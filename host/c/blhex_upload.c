@@ -7,19 +7,14 @@
  *        Intel-HEX + extension-record protocol. Reuses crc32_ieee from the firmware
  *        CRC library so host and target agree on the image CRC.
  *
- * Modes: --selftest · --dry-run img --addr A [--go] · --port P img --addr A [--go]
- * Serial path is POSIX (termios); Win32 is a TODO.
+ * Modes: --selftest · --dry-run img --addr A [--go] · --port P [--baud B] img --addr A [--go]
+ * Real serial I/O goes through serial.h (termios on POSIX, DCB on Win32).
  */
 #include "crc.h"
+#include "serial.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-
-#if !defined(_WIN32)
-#include <fcntl.h>
-#include <unistd.h>
-#include <termios.h>
-#endif
 
 static int ihex_line(char *out, unsigned type, unsigned addr, const uint8_t *data, unsigned len)
 {
@@ -74,30 +69,30 @@ static int selftest(void)
     return 0;
 }
 
-#if !defined(_WIN32)
+/* Send one blhex line over the real port and echo the device's reply. */
 static void send_serial(const char *line, void *ctx)
 {
-    int fd = *(int *)ctx;
+    serial_port *p = (serial_port *)ctx;
     char buf[320]; int n = snprintf(buf, sizeof buf, "%s\n", line);
-    write(fd, buf, n);
-    char r[128]; int k = read(fd, r, sizeof r - 1);
+    serial_write(p, buf, (size_t)n);
+    char r[128]; long k = serial_read(p, r, sizeof r - 1);
     if (k > 0) { r[k] = 0; printf("%.20s -> %s", line, r); }
 }
-#endif
 
 int main(int argc, char **argv)
 {
     const char *image = NULL, *port = NULL;
-    uint32_t addr = 0x2000; int go = 0, dry = 0;
+    uint32_t addr = 0x2000; int go = 0, dry = 0, baud = 115200;
     for (int i = 1; i < argc; i++) {
         if (!strcmp(argv[i], "--selftest")) return selftest();
         else if (!strcmp(argv[i], "--dry-run")) dry = 1;
         else if (!strcmp(argv[i], "--go")) go = 1;
         else if (!strcmp(argv[i], "--addr") && i + 1 < argc) addr = strtoul(argv[++i], NULL, 0);
+        else if (!strcmp(argv[i], "--baud") && i + 1 < argc) baud = (int)strtoul(argv[++i], NULL, 0);
         else if (!strcmp(argv[i], "--port") && i + 1 < argc) port = argv[++i];
         else image = argv[i];
     }
-    if (!image) { fprintf(stderr, "usage: blhex_upload [--selftest] img --addr A [--go] [--port P|--dry-run]\n"); return 2; }
+    if (!image) { fprintf(stderr, "usage: blhex_upload [--selftest] img --addr A [--go] [--port P [--baud B]|--dry-run]\n"); return 2; }
 
     FILE *f = fopen(image, "rb");
     if (!f) { perror("open image"); return 1; }
@@ -106,17 +101,10 @@ int main(int argc, char **argv)
 
     if (dry || !port) { emit_image(data, sz, addr, go, print_line, NULL); free(data); return 0; }
 
-#if !defined(_WIN32)
-    int fd = open(port, O_RDWR | O_NOCTTY);
-    if (fd < 0) { perror("open port"); free(data); return 1; }
-    struct termios t; tcgetattr(fd, &t); cfmakeraw(&t);
-    cfsetspeed(&t, B115200); t.c_cc[VTIME] = 20; t.c_cc[VMIN] = 0;
-    tcsetattr(fd, TCSANOW, &t);
-    emit_image(data, sz, addr, go, send_serial, &fd);
-    close(fd);
-#else
-    fprintf(stderr, "serial on Win32: TODO\n");
-#endif
+    serial_port *p = serial_open(port, baud);
+    if (!p) { perror("open port"); free(data); return 1; }
+    emit_image(data, sz, addr, go, send_serial, p);
+    serial_close(p);
     free(data);
     return 0;
 }

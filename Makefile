@@ -67,8 +67,9 @@ test:
 .PHONY: host-c host-java
 host-c:
 	@mkdir -p build/host
-	$(HOST_CC) -std=gnu11 -Wall -Isrc/include -Isrc/library/crc \
-	  host/c/blhex_upload.c src/library/crc/crc.c -o build/host/blhex_upload_c
+	$(HOST_CC) -std=gnu11 -Wall -Isrc/include -Isrc/library/crc -Ihost/c \
+	  host/c/blhex_upload.c host/c/serial_posix.c host/c/serial_win32.c \
+	  src/library/crc/crc.c -o build/host/blhex_upload_c
 host-java:
 	@mkdir -p build/host/java
 	javac -d build/host/java host/java/BlhexUpload.java
