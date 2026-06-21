@@ -116,9 +116,14 @@
       (`connect_internal_flash`/`flash_range_erase` 4 KB/`flash_range_program` 256 B,
       looked up through the ROM table at 0x14/0x18); PL011 UART0 (GPIO0/1), SIO LED
       (GPIO25), VTOR set (M0+ has it). Minimal hand-written regs (no Pico SDK on host).
-      Reuses cmsis/core + M0+ startup pattern + shared core/lib UNCHANGED. Builds 3504 B
-      (blhex) / 2956 B (arduino), both warning-free. ⚠️ HW-validation TODOs: full clock
-      tree (XOSC+PLL→clk_peri/clk_sys), a CRC-valid boot2, and RAM-resident flash calls.
+      Reuses cmsis/core + M0+ startup pattern + shared core/lib UNCHANGED. Builds 3532 B
+      (blhex) / 3004 B (arduino), both warning-free. **Flash now RAM-resident**: the whole
+      connect→exit_xip→erase/program→flush→enter_xip sequence is one `.ramfunc`
+      (`rp2040_flash_op_ram`) the linker copies into SRAM (.data LMA flash / VMA RAM);
+      `nm` shows it at 0x20000000 with a flash veneer, IRQs disabled across it. **boot2 CRC
+      now real**: scripts/rp2040_boot2_crc.py computes+inserts the CRC-32/MPEG-2 over the
+      252-byte block. ⚠️ Remaining HW TODOs: full clock tree (XOSC+PLL) and a vendor boot2
+      *body* (the CRC slot is handled, the SSI/XIP-setup code is still a placeholder).
 - [ ] RP2350 (Pico 2, M33/Hazard3)
 **AVR 8-bit (avr-gcc):**
 - [x] **ATmega328P** (Uno) — builds with avr-gcc (blhex, text 3716 B, fits 4 KB boot).
@@ -137,10 +142,13 @@
       (_start asm, USART0/FMC/GPIO, -nostdlib). Builds 2400 B. Core/lib unchanged.
 - [x] **ESP32-C3** (RV32IMC, Espressif, 2nd RISC-V vendor) — toolchain-verified build
       (_start asm in SRAM/IRAM, UART0/GPIO/SPI-flash/HAL, -nostdlib, -march=rv32imc).
-      blhex 2108 B / arduino 1680 B. Core/lib unchanged. EXTERNAL XIP SPI flash:
-      read via cache window is real; erase/write are a DOCUMENTED stub (ROM SPIFlash
-      glue is HW-specific). Minimal hand-written regs (src/esp32c3/soc/esp32c3_regs.h).
-- [ ] ESP32-C3: real flash erase/write via ROM SPIFlash (cache-off, IRAM); verify on HW
+      blhex 2432 B / arduino 1904 B. Core/lib unchanged. EXTERNAL XIP SPI flash:
+      read via cache window is real; **erase/write now go through the mask-ROM
+      esp_rom_spiflash_* routines** (unlock + erase_sector + word-aligned write), bound as
+      function pointers in src/esp32c3/soc/esp32c3_rom.h. The program/erase LOGIC is real;
+      only the literal ROM entry addresses are best-effort (esp-idf absent — overridable via
+      -DESP_ROM_SPIFLASH_*_ADDR=0x...). Minimal hand-written regs (src/esp32c3/soc/).
+- [ ] ESP32-C3: CONFIRM the esp_rom_spiflash_* ROM addresses vs esp32c3.rom.ld; verify on HW
 - [ ] other RISC-V (per-part regs); verify on HW
 **MIPS32 (PIC32M — needs XC32):**
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT

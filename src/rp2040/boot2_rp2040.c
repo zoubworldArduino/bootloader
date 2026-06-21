@@ -17,12 +17,16 @@
  *  - reserves exactly 256 bytes in the .boot2 section (linker places it at the
  *    flash origin 0x10000000) so the image layout (boot2 | vectors@+0x100 | code)
  *    is correct and the bootloader links/sizes as it will on real hardware;
- *  - leaves the last 4 bytes as a CRC slot (zeroed); a build/flash step must
- *    overwrite the block with a CRC-valid boot2 before the chip will boot.
+ *  - leaves the last 4 bytes as a CRC slot (zeroed); the CRC32 is computed and
+ *    inserted post-link by scripts/rp2040_boot2_crc.py (CRC-32/MPEG-2: poly
+ *    0x04C11DB7, init 0xFFFFFFFF, no reflect, no xor-out, over bytes [0..251],
+ *    stored little-endian at offset 252). That makes the CRC slot REAL; the boot2
+ *    *body* below is still a placeholder (no SSI/XIP setup), so a CRC-valid block
+ *    alone does not yet boot a real QSPI part — that needs a vendor boot2 body.
  *
  * To make a bootable image: replace this block with a vendor boot2 (the Pico SDK
- * ships per-flash variants such as boot2_w25q080.S) and append the CRC32 with the
- * SDK's `pad_checksum` / `bin2hex` tooling, OR rely on the bootrom's USB MSC
+ * ships per-flash variants such as boot2_w25q080.S), run scripts/rp2040_boot2_crc.py
+ * on the resulting .bin to append the CRC32, OR rely on the bootrom's USB MSC
  * (BOOTSEL/UF2) path to flash a properly-checksummed UF2.
  */
 #include <stdint.h>

@@ -17,10 +17,20 @@
  *          'CX' flash_enter_cmd_xip     - restore XIP so code is executable again
  *
  * Offsets into flash passed to the ROM are FLASH-RELATIVE (0-based), so we strip
- * the XIP base before calling. While the QSPI is in command mode XIP reads fault,
- * so code that calls these MUST run from SRAM. For the bootloader we keep the
- * sequence here and document that the calling path must be RAM-resident on real
- * silicon; the build is toolchain-verified, HW execution is a separate TODO.
+ * the XIP base before calling.
+ *
+ * RAM-RESIDENT CRITICAL SECTION (this is now REAL, not just documented):
+ * While the QSPI is in command mode (between flash_exit_xip and
+ * flash_enter_cmd_xip) the XIP window is unmapped — ANY instruction fetch from
+ * 0x10xxxxxx faults. Therefore the whole connect → exit_xip → erase/program →
+ * flush → enter_xip sequence is packed into a single function placed in the
+ * .ramfunc section (rp2040_flash_op_ram). The linker (rp2040_bootzone.ld) copies
+ * .ramfunc into SRAM as part of .data, so this routine executes from
+ * 0x2000xxxx. Proof: `arm-none-eabi-nm bootloader_*.elf | grep flash_op_ram`
+ * shows a 0x2000xxxx address (same technique as the Kinetis ftfe_launch_ram).
+ * The bootrom helpers it calls live in ROM at 0x0000 (NOT in XIP flash), so
+ * calling them through pointers while XIP is down is safe. IRQs are disabled
+ * across the section so no flash-resident ISR can run while XIP is off.
  *
  * ROM lookup mechanics (datasheet 2.8.3): a 16-bit code is (c1<<8 | c2). The ROM
  * exports rom_func_table (ptr at 0x14) and a rom_table_lookup routine (ptr at
@@ -71,19 +81,32 @@ void rp2040_flash_init(void)
                 rom_flash_flush_cache && rom_flash_enter_cmd_xip;
 }
 
-/* Wrap a flash operation in the connect/exit-XIP ... flush/enter-XIP sequence.
- * MUST execute from RAM on real silicon (XIP is unmapped between the two). */
-static void flash_begin(void)
+/* Operation selector for the single RAM-resident critical section. */
+enum { FLASH_OP_ERASE = 0, FLASH_OP_PROGRAM = 1 };
+
+/*
+ * THE critical section — runs entirely from SRAM (.ramfunc).
+ * No call into XIP flash may happen between exit_xip and enter_cmd_xip; the only
+ * calls here are through the ROM function pointers (ROM @ 0x0000) and this
+ * function itself is RAM-resident, so the constraint is satisfied.
+ *
+ * noinline + the explicit section keep the compiler from cloning or hoisting any
+ * part of it back into a flash-resident .text section.
+ */
+__attribute__((section(".ramfunc"), noinline, used))
+static void rp2040_flash_op_ram(int op, uint32_t off,
+                                const uint8_t *data, uint32_t len)
 {
-    __disable_irq();
     rom_connect_internal_flash();
     rom_flash_exit_xip();
-}
-static void flash_end(void)
-{
+
+    if (op == FLASH_OP_ERASE)
+        rom_flash_range_erase(off, len, BL_FLASH_SECTOR, 0x20u); /* 4 KB, cmd 0x20 */
+    else
+        rom_flash_range_program(off, data, len);
+
     rom_flash_flush_cache();
     rom_flash_enter_cmd_xip();
-    __enable_irq();
 }
 
 bl_status_t rp2040_flash_erase(uint32_t addr, uint32_t len)
@@ -93,10 +116,10 @@ bl_status_t rp2040_flash_erase(uint32_t addr, uint32_t len)
     uint32_t off = addr - RP2040_XIP_BASE;
     if ((off & (BL_FLASH_SECTOR - 1u)) || (len & (BL_FLASH_SECTOR - 1u)))
         return BL_ERR_PARAM;
-    flash_begin();
-    /* block_size 4096, block_cmd 0x20 (sector erase). */
-    rom_flash_range_erase(off, len, BL_FLASH_SECTOR, 0x20u);
-    flash_end();
+
+    __disable_irq();
+    rp2040_flash_op_ram(FLASH_OP_ERASE, off, 0, len);
+    __enable_irq();
     return BL_OK;
 }
 
@@ -107,9 +130,10 @@ bl_status_t rp2040_flash_write(uint32_t addr, const uint8_t *data, uint32_t len)
     uint32_t off = addr - RP2040_XIP_BASE;
     if ((off & (BL_FLASH_PAGE - 1u)) || (len & (BL_FLASH_PAGE - 1u)))
         return BL_ERR_PARAM;
-    flash_begin();
-    rom_flash_range_program(off, data, len);
-    flash_end();
+
+    __disable_irq();
+    rp2040_flash_op_ram(FLASH_OP_PROGRAM, off, data, len);
+    __enable_irq();
     return BL_OK;
 }
 
