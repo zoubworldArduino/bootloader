@@ -1,40 +1,44 @@
 # RESUME checkpoint
 
-- **Last active:** 2026-06-20 ~20:30 CEST. Session: resumed from the +2h pause, then
-  added SAME51, SAML21, Kinetis MK64F by hand; ran 3 parallel agents (worktrees) for
-  CAN/LIN transports, ESP32-C3, RP2040; merged all into master (union strategy for the
-  additive markdown logs, no conflicts).
-- **Mode:** keep adding CPU/transport support, one slice per commit, build+sweep+tests.
+- **Last active:** 2026-06-21. Big parallel-agent session: added many ports via worktree
+  agents (committed + merged by the main agent; subagents can't `git commit` under the
+  env policy). `.gitattributes` union-merges todo.md/size-budget.md/CREDITS.md; mcu.h
+  conflicts resolved by hand (keep all branches).
+- **Mode:** keep widening MCU/ISA/transport coverage; one slice per commit; build+sweep+test.
 
-## State (master) — 13 buildable CPUs / 3 ISAs, 5 transports
-- **ARM (9):** SAMD20J18, SAMD21G18A, SAMC21G18A, SAME51J20A (M4F), SAML21J18B (LP),
-  **MK64FN1M0 (NXP Kinetis, M4F)**, SAM3X8E (Due, M3), STM32F405RG (ST, M4), **RP2040
-  (Raspberry Pi, M0+)**.
-- **AVR (2):** ATmega328P, ATmega2560.  **RISC-V (2):** GD32VF103, **ESP32-C3 (Espressif)**.
-- **Written, not buildable:** AT32UC3 (AVR32 — no avr32-gcc).
-- **ARM vendors: 4** (Atmel/Microchip, ST, NXP, Raspberry Pi). **RISC-V vendors: 2**
-  (GigaDevice, Espressif). ARM cores: M0+/M3/M4/M4F.
-- **Flash IPs:** NVMCTRL U2207, NVMCTRL U2409 (block/quad), EEFC, FPEC, **FTFE (FCCOB,
-  launch-from-RAM)**, **external QSPI/XIP via ROM funcs (RP2040)**, **external SPI/XIP
-  (ESP32-C3, read real / write stub)**, SPM (AVR), FMC (GD32).
-- **Transports (5):** USART, I2C, SPI, **CAN (Bosch M_CAN, SAMC21)**, **LIN (SAMC21)**.
-  `make TARGET=atsamc21g18a TRANSPORT=can|lin`.
-- Full sweep: 13 targets + CAN/LIN = 15 builds green, 0 warning. Host tests 21/21 +
-  `make test-interop` (py/c/java) green.
+## State (master) — 16 buildable targets + 5 written-only, 8 architectures
+**Buildable (gcc toolchain-verified, full sweep green, 0 warning):**
+- ARM (12): SAMD20J18, SAMD21G18A, SAMC21G18A, SAME51J20A, **SAME54P20A**, SAML21J18B,
+  SAM3X8E (M3), **SAMV71Q21B (M7)**, MK64FN1M0, **MK66FN2M0**, STM32F405RG, RP2040.
+- AVR (2): ATmega328P, ATmega2560.  RISC-V (2): GD32VF103, ESP32-C3.
+- ARM cores spanned: **M0+ / M3 / M4 / M4F / M7**. ARM vendors: **4** (Atmel/Microchip,
+  ST, NXP, Raspberry Pi). RISC-V vendors: 2 (GigaDevice, Espressif).
+- Transports (5): USART, I2C, SPI, **CAN (M_CAN)**, **LIN** (`TRANSPORT=can|lin` on SAMC21).
+- Host uploaders (py/c/java) with REAL serial: C termios+Win32, Java jSerialComm.
 
-## NEXT options (buildable offline unless noted)
-1. **SAME53/54** — trivial SAME51 clone (U2409, union CMSIS local).
-2. **Real flash on the external-flash ports:** ESP32-C3 erase/write via ROM SPIFlash
-   (cache-off, IRAM); RP2040 make ROM flash calls RAM-resident + a CRC-valid boot2.
-3. **SAML11 (M23/TrustZone)** — local CMSIS is FLAT-style → needs flat-style drivers.
-4. **STM32G431** (ST G4 FPEC, needs CMSIS) · **Kinetis siblings** (MK22/MK82, same FTFE).
-5. Host real serial paths (C Win32, Java jSerialComm); per-MCU docs/PCB matrix.
+**Written, NOT buildable here (toolchain absent — documented like AT32UC3):**
+- AT32UC3A0512 (AVR32, needs avr32-gcc).
+- **AVR32DU32** (modern AVR Dx/USB): objects COMPILE under avrxmega3; link needs avr-gcc ≥12.
+- **PIC18F46K50** (PIC18, table-engine flash, needs XC8).
+- **dsPIC33CH512MP508** (dsPIC 16-bit DSC, NVMCON flash, needs XC16; requested as "dsPIC32CH").
+- **ESP32-S3** (Xtensa LX7, needs ESP-IDF; 1st Xtensa port).
+
+**Flash IPs:** NVMCTRL U2207/U2409, EEFC (SAM3X/SAMV71), FPEC (STM32), FTFE (Kinetis,
+launch-from-RAM), ext. QSPI/XIP via ROM (RP2040), ext. SPI/XIP via ROM (ESP32-C3/S3),
+SPM (ATmega), NVMCTRL-Dx (AVR Dx), FMC (GD32), TBLWT/EECON (PIC18), NVMCON (dsPIC).
+
+## NEXT options
+1. Install toolchains to turn the 5 written ports green: XC8, XC16, ESP-IDF, avr32-gcc,
+   avr-gcc ≥12 (finishes AVR32DU32 link).
+2. More ARM: STM32G4/F1, nRF52, LPC, RP2350 (M33), PIC32C (M0+/M23/M33).
+3. Personalities: stk500, dfu/uf2/hid, xmodem, uds/modbus; USB device stack; autoprobe.
+4. Per-MCU docs (docs/mcu/<PART>.md) + PCB compatibility matrix; HW validation (nothing
+   tested on real silicon yet).
 
 ## Process reminder
-tree→.h→.c; reuse the driver layer where the IP matches (name drivers by IP/module id,
-e.g. U2207/U2409/FTFE); commit on compile-OK + full sweep + `make test`; author zoubata
-only (never Claude as author, never the real emails — trailer Co-Authored-By is fine);
-keep third-party headers under their own license + CREDITS.md (never the zoubata header).
-Parallel agents: run in `worktree` isolation; subagents can't `git commit` (env policy),
-so the main agent commits their staged work and merges. `.gitattributes` union-merges
-todo.md/size-budget.md/CREDITS.md. Update todo.md + size-budget.md + RESUME.md each slice.
+tree→.h→.c; reuse the driver layer where the IP matches (name drivers by IP/module id);
+commit on compile-OK + full sweep + `make test`; author zoubata only (trailer
+Co-Authored-By Claude is fine); third-party headers keep their own license + CREDITS.md.
+Parallel agents: `worktree` isolation; subagents CANNOT `git commit` (and cross-worktree
+cp/git is sandbox-blocked) — they `git add -A` and the MAIN agent commits + merges. mcu.h
+merge conflicts: keep all branches. Update todo.md/size-budget.md/spec.md/RESUME.md.
