@@ -136,6 +136,12 @@
 - [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
       4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).
 - [ ] AT32UC3 A1/A4/B/C/L (per-part configs); verify on real toolchain
+**PIC18 8-bit (Microchip — needs XC8, separate build path):**
+- [~] **PIC18F46K50** port WRITTEN (src/pic18: startup, hal, EUSART, table-engine flash
+      TBLWT+EECON unlock, GPIO; 6th ISA family). ⚠️ NOT compiled — XC8 absent (like
+      AT32UC3). Minimal SFR header (src/pic18/regs/pic18f46k50_regs.h) or `<xc.h>` under
+      `-D__XC8`. Flash via TBLPTR/TABLAT + EECON1/2 (0x55/0xAA unlock); NOT memory-mapped.
+- [ ] Other PIC18 xxK50 (18F24/25/26/45K50); verify on real XC8 toolchain
 **RISC-V (RV32, riscv64-unknown-elf-gcc):**
 - [x] **GD32VF103** (RV32IMAC, Bumblebee/Nuclei) — 5th ISA, toolchain-verified build
       (_start asm, USART0/FMC/GPIO, -nostdlib). Builds 2400 B. Core/lib unchanged.

@@ -24,6 +24,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 |---|---|
 | `src/gd32vf103/gd32vf103.h` | GigaDevice GD32VF103 User Manual |
 | `src/esp32c3/soc/esp32c3_regs.h` | Espressif ESP32-C3 Technical Reference Manual |
+| `src/pic18/regs/pic18f46k50_regs.h` | Microchip PIC18F46K50 Data Sheet (DS30000684); under `-D__XC8` defers to vendor `<xc.h>` |
 
 ## Reference implementations studied (NOT copied)
 

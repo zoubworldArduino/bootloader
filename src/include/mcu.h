@@ -37,6 +37,8 @@
 #  include "esp32c3_regs.h"      /* Espressif RISC-V RV32IMC, external XIP SPI flash */
 #elif defined(__riscv)
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
+#elif defined(__PIC18F46K50__) || defined(_18F46K50)
+#  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain */
 #else
 #  error "mcu.h: no part defined (e.g. -D__SAMD20J18__, -D__SAMD21G18A__, or -mmcu=...)"
 #endif
