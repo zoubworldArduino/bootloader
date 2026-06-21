@@ -6,15 +6,20 @@
   conflicts resolved by hand (keep all branches).
 - **Mode:** keep widening MCU/ISA/transport coverage; one slice per commit; build+sweep+test.
 
-## State (master) — 16 buildable targets + 5 written-only, 8 architectures
+## State (master) — 19 buildable targets + 5 written-only, 8 architectures
 **Buildable (gcc toolchain-verified, full sweep green, 0 warning):**
-- ARM (12): SAMD20J18, SAMD21G18A, SAMC21G18A, SAME51J20A, **SAME54P20A**, SAML21J18B,
-  SAM3X8E (M3), **SAMV71Q21B (M7)**, MK64FN1M0, **MK66FN2M0**, STM32F405RG, RP2040.
-- AVR (2): ATmega328P, ATmega2560.  RISC-V (2): GD32VF103, ESP32-C3.
-- ARM cores spanned: **M0+ / M3 / M4 / M4F / M7**. ARM vendors: **4** (Atmel/Microchip,
-  ST, NXP, Raspberry Pi). RISC-V vendors: 2 (GigaDevice, Espressif).
+- ARM (13): SAMD20J18, SAMD21G18A, SAMC21G18A, SAME51J20A, **SAME54P20A**, SAML21J18B,
+  SAM3X8E (M3), **SAMV71Q21B (M7)**, MK64FN1M0, **MK66FN2M0**, STM32F405RG, RP2040,
+  **nRF52840**.
+- AVR (3): ATmega328P, ATmega2560, **AT90USB1287**.  RISC-V (3): GD32VF103, ESP32-C3,
+  **CH32V307**.
+- ARM cores spanned: **M0+ / M3 / M4 / M4F / M7**. ARM vendors: **5** (Atmel/Microchip,
+  ST, NXP, Raspberry Pi, **Nordic**). RISC-V vendors: **3** (GigaDevice, Espressif, **WCH**).
 - Transports (5): USART, I2C, SPI, **CAN (M_CAN)**, **LIN** (`TRANSPORT=can|lin` on SAMC21).
+- Personalities: arduino (SAM-BA), blhex, gateway, **stk500 (STK500v2, avrdude-compatible,
+  host-tested 17/17)**.
 - Host uploaders (py/c/java) with REAL serial: C termios+Win32, Java jSerialComm.
+- Host test suite: **38 checks** (14 protocol + 7 blhex + 17 stk500).
 
 **Written, NOT buildable here (toolchain absent — documented like AT32UC3):**
 - AT32UC3A0512 (AVR32, needs avr32-gcc).
