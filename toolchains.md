@@ -33,6 +33,21 @@ BUT each refuses the specific part with *"no device-support files; use -mdfp"*: 
    `make TARGET=` sweep — a separate build path / per-target rule is needed.
 Still fully missing: `avr32-gcc`, `xtensa-esp32s3-elf-gcc`/ESP-IDF, `avr-gcc` ≥12.
 
+### Free-licence mode + first REAL Microchip build (2026-06-21)
+The installs carried a **roaming PRO licence** (`roam.lic`, RLM) whose checkout failed
+("Error getting handle for device 1: I/O Error"), which also broke the linker device
+selection. Switched all to **free mode** by renaming the roaming licences
+(`roam.lic → roam.lic.disabled`, reversible) — the `bin/` dirs were user-writable, so no
+root needed except **XC32 v5.10** (root-owned):
+`sudo find /opt/microchip -name roam.lic -exec mv {} {}.disabled \;`.
+
+Result — **dsPIC33CH512MP508 now builds for real** with **XC16 v2.10** (free; it bundles
+the device, no `-mdfp`) via `scripts/build_xc_dspic.sh`: the device `.gld` is passed
+explicitly (`-Wl,--script,p33CH512MP508.gld`) since the bare driver defaults to the
+generic 30Fxxxx script. Program 4218 B (blhex) / 3924 B (arduino), real `.hex` emitted.
+PIC18F46K50 (XC8) still blocked: no PIC18F-K device files for the K50 locally + no
+network for the DFP.
+
 ## Vendor links (proprietary / manual)
 - **MPLAB XC8 / XC32**: https://www.microchip.com/mplab/compilers (free "PRO eval" / free tier)
 - **AVR32 toolchain**: legacy Atmel AVR Toolchain (AVR32 GNU), archived on Microchip.

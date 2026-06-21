@@ -230,11 +230,15 @@
 - [ ] CH32V307: confirm USART1 PCLK / clock tree (built on IRC8M reset); verify on HW
 - [ ] other RISC-V (per-part regs); verify on HW
 **dsPIC 16-bit DSC (Microchip — needs XC16):**
-- [~] **dsPIC33CH512MP508** port WRITTEN (src/dspic: startup/IVT-GOTO, NVMCON flash
-      erase-page/write-row + NVMKEY unlock, UART1, GPIO, hal; 6th ISA family: dsPIC,
-      master core only). Requested as "dsPIC32CH" (no such part) → mapped to dsPIC33CH.
-      ⚠️ NOT compiled — needs XC16 (xc16-gcc -mcpu=33CH512MP508) + <xc.h> (UNVERIFIED regs).
-      Slave core / slave flash panel out of scope (documented TODO).
+- [x] **dsPIC33CH512MP508** port — BUILDS FOR REAL with Microchip **XC16 v2.10 in FREE
+      mode** (`scripts/build_xc_dspic.sh`): program 4218 B (blhex) / 3924 B (arduino),
+      real Intel-HEX emitted. src/dspic: startup/IVT-GOTO, NVMCON flash erase-page/
+      write-row + NVMKEY unlock, UART1, GPIO, hal; 6th ISA family (dsPIC), master core
+      only. Requested as "dsPIC32CH" (no such part) → mapped to dsPIC33CH. XC16 has a
+      GCC-incompatible CLI + device .gld, so it is NOT in the gcc `make` sweep (separate
+      build script). regs header switches to `<xc.h>` under -DBL_XC_DSC; the default
+      build uses the hand header (compiles + links clean). HW validation still pending.
+- [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; on-HW verify
 - [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; verify on XC16
 **MIPS32 (PIC32M — needs XC32):**
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT

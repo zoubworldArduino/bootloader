@@ -28,6 +28,14 @@
 #ifndef DSPIC33CH_REGS_H
 #define DSPIC33CH_REGS_H
 
+/* When a real Microchip XC-DSC/XC16 toolchain is available (define BL_XC_DSC at
+ * build time), use the canonical device header — it supplies every SFR for the
+ * selected -mcpu, register-accurate. Otherwise fall back to the minimal hand
+ * header below so the port still reads/parses as real code without the toolchain. */
+#if defined(BL_XC_DSC)
+#  include <xc.h>
+#else
+
 #include <stdint.h>
 
 /* dsPIC SFRs are 16-bit, in near data space. */
@@ -89,4 +97,5 @@
 #define DSP_PORTD         DSP_SFR(0x0E42)
 #define DSP_LATD          DSP_SFR(0x0E44)
 
+#endif /* BL_XC_DSC */
 #endif /* DSPIC33CH_REGS_H */
