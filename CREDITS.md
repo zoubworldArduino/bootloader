@@ -29,6 +29,8 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/samv71/cmsis/samv71q21b.h` | Microchip SAM V71 Series Data Sheet (EEFC/UART/PIO/PMC register maps); Cortex-M7 core via ARM `core_cm7.h` from `cmsis/core5` |
 | `src/pic18/regs/pic18f46k50_regs.h` | Microchip PIC18F46K50 Data Sheet (DS30000684); under `-D__XC8` defers to vendor `<xc.h>` |
 | `src/dspic/regs/dspic33ch_regs.h` | Microchip dsPIC33CH512MP508 family reference manual |
+| `src/esp32s3/soc/esp32s3_regs.h` | Espressif ESP32-S3 Technical Reference Manual |
+| `src/esp32s3/soc/esp32s3_rom.h` | Espressif ESP32-S3 ROM API (public SPIFlash/Cache surface) |
 
 ## Reference implementations studied (NOT copied)
 

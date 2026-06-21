@@ -41,6 +41,8 @@
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
 #elif defined(__ESP32C3__)
 #  include "esp32c3_regs.h"      /* Espressif RISC-V RV32IMC, external XIP SPI flash */
+#elif defined(__ESP32S3__)
+#  include "esp32s3_regs.h"      /* Espressif Xtensa LX7 dual-core, external XIP SPI flash (NOT RISC-V) */
 #elif defined(__riscv)
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
 #elif defined(__PIC18F46K50__) || defined(_18F46K50)

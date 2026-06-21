@@ -191,8 +191,16 @@
 - [ ] PIC32MX, PIC32MZ EF, PIC32MK MC, PIC32 MT
 **PIC16 8-bit (needs XC8, separate build path):**
 - [ ] PIC16F13276/13145/17576/17146/18176, PIC16F152xx, PIC16F184xx
-**Xtensa (needs ESP-IDF):**
-- [ ] ESP32-S3
+**Xtensa (needs xtensa-esp32s3-elf-gcc + ESP-IDF):**
+- [~] **ESP32-S3** (Xtensa LX7 dual-core, USB) port WRITTEN — 7th ISA (1st Xtensa),
+      3rd Espressif part. EXTERNAL XIP SPI flash like the ESP32-C3 (read via cache
+      window real; erase/write = documented stub via ROM SPIFlash, cache-off/IRAM,
+      behind -DBL_ESP32S3_HAVE_ROM_FLASH). Xtensa _start (windowed-ABI reset,
+      call0 into C, leans on ROM VECBASE; APP core parked), UART0 reused from C3,
+      hal/transport contracts + shared core unchanged. ⚠️ NOT compiled — needs
+      xtensa-esp32s3-elf-gcc + ESP-IDF (both absent; UNVERIFIED regs). src/esp32s3/.
+- [ ] ESP32-S3: full Xtensa vector table at VECBASE; real ROM flash path; verify on HW
+- [ ] other Xtensa: ESP32, ESP32-S2 (per-part regs/cores)
 > Driver layer must abstract: VTOR vs no-VTOR, AVR SPM, NVMCTRL/EEFC/FPEC/FTFE,
 > AVR32/MIPS/PIC16/dsPIC-NVMCON flash + jump models.
 
@@ -219,6 +227,7 @@
 ### Toolchains — directive #48
 - [ ] Install free ones via `scripts/setup_toolchains.sh` (arm/avr/riscv/openocd)
 - [ ] Manual: XC8 (PIC16), XC16 (dsPIC33CH), XC32 (PIC32-MIPS), AVR32 GNU (AT32UC3), ESP-IDF (ESP32-S3)
+- [ ] Manual: XC8 (PIC16), XC32 (PIC32-MIPS), AVR32 GNU (AT32UC3), xtensa-esp32s3-elf-gcc + ESP-IDF (ESP32-S3)
 
 ### Tests (per workflow)
 - [ ] Extend host unit tests (hexparse, stk500, blhex, transport autoprobe)
