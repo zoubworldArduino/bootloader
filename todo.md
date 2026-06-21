@@ -84,6 +84,14 @@
 - [x] **SAM3X8E (Arduino Due, Cortex-M3)** — 3rd ARM core (M0+→M3) with entirely
       different peripherals (UART/EEFC/PIO/PMC vs SERCOM/NVMCTRL/PORT/GCLK); same
       hal/transport contracts + shared core. Builds 2516 B.
+- [x] **SAMV71Q21B (Microchip, Cortex-M7)** — highest Cortex-M tier (M0+→M3→M4→M4F→**M7**,
+      ARMv7E-M). REUSES the SAM3X M3/M4 startup verbatim (ARMv7-M vectors + VTOR) and the
+      same SAM-style EEFC/UART/PIO/PMC IP (driver logic identical; only single EEFC vs
+      dual, 512 B page, and PIO mux via ABCDSR[0/1] vs ABSR). **Flash @ 0x00400000** (not
+      0x0!), SRAM 384 KB @ 0x20400000. M7 caches/TCM left disabled (no maintenance needed
+      for a BL); FPU soft-float. Cortex-M7 core from `cmsis/core5` (core_cm7.h). Hand-written
+      minimal device header (vendor CMSIS pack unreachable on build host). Builds 2604 B
+      (blhex) / 2196 B (arduino), 0 warnings.
 - [x] **SAMC21G18A** (M0+, CAN, 5V) — reuses SAMD port/nvmctrl/startup; SAMC21-specific
       clock (OSC48M/MCLK/PCHCTRL) + SERCOM. Builds 3572 B (USART) / 3396 B (CAN) /
       3692 B (LIN). First target with **CAN (M_CAN)** and **LIN** transports (above).
