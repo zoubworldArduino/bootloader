@@ -50,7 +50,7 @@ all: $(HEX) $(BIN) size
 
 # Host unit tests (arch-agnostic core + protocol, mock HAL). No cross toolchain.
 HOST_CC ?= gcc
-HOST_INC := -Isrc/include -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex
+HOST_INC := -Isrc/include -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex -Isrc/library/stk500
 test:
 	@mkdir -p build/host
 	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
@@ -62,6 +62,10 @@ test:
 	  src/library/hexparse/hexparse.c src/library/blhex/blhex.c \
 	  test/host/mock_hal.c test/host/test_blhex.c -o build/host/test_blhex
 	./build/host/test_blhex
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
+	  src/library/crc/crc.c src/core/bl_protocol.c src/library/stk500/stk500.c \
+	  test/host/mock_hal.c test/host/test_stk500.c -o build/host/test_stk500
+	./build/host/test_stk500
 
 # Host uploaders (3 langs) build helpers.
 .PHONY: host-c host-java

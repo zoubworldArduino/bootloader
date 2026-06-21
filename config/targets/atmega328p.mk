@@ -31,8 +31,11 @@ ifeq ($(APP),blhex)
   TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
 else ifeq ($(APP),arduino)
   APP_SRCS := src/app/arduino/arduino_app.c src/library/samba/samba.c
+else ifeq ($(APP),stk500)
+  APP_SRCS := src/app/stk500/stk500_app.c src/library/stk500/stk500.c
+  TARGET_INC += -Isrc/library/stk500
 else
-  $(error Unknown APP '$(APP)' — use blhex or arduino)
+  $(error Unknown APP '$(APP)' — use blhex, arduino or stk500)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

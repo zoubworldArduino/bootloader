@@ -62,7 +62,12 @@
 - [ ] `config/transports/*.h` defaults; per-target `config.h` protocol+pin list
 
 ### Personalities (application layer) — directives #10/#11/#12/#13/#30
-- [ ] `stk500` / `stk600` (avrdude-compatible) — ref optiboot
+- [x] **`stk500`** (STK500v2 / AVR068, `avrdude -c stk500v2`-compatible) — byte-fed
+      message engine (`src/library/stk500/stk500.c`): SIGN_ON, GET/SET_PARAMETER,
+      LOAD_ADDRESS, ENTER/LEAVE_PROGMODE, CHIP_ERASE, PROGRAM/READ_FLASH_ISP, SPI_MULTI;
+      delegates flash to the image manager. Personality `src/app/stk500/`, `APP=stk500`
+      (wired on atmega328p, builds 3114 B). Host-tested 17/17 (`test/host/test_stk500.c`).
+      [ ] stk600 variant; wire APP=stk500 on more targets.
 - [ ] `dfu` (USB-DFU 1.1), `uf2` (USB-MSC), `hid` (USB-HID)
 - [ ] `xmodem` (X/Y/Z), `mcuboot` (SMP)
 - [ ] CAN/serial: `uds` (ISO-TP+UDS), `canopen`, `modbus`, `xcp` — ref openblt
