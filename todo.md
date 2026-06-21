@@ -156,7 +156,11 @@
       only the driver layer differs (USART0, SPM flash, no-VTOR jump to 0).
 - [x] **ATmega2560** (Mega) — reuses 328P USART/GPIO/HAL/startup; only the flash driver
       differs (FAR/RAMPZ, 256 KB). AVR-family reuse like SAMD20↔21. Builds 3948 B.
-- [ ] AT90CAN128, AT90USB1287
+- [x] **AT90USB1287** (Microchip/Atmel AVR, USB device, 128 KB) — reuses 328P
+      entry/hal/transport-binding + 2560 FAR/RAMPZ flash driver verbatim. Chip-specific:
+      USART1 (this MCU has NO USART0 — UDR1/UCSR1A/B/C/UBRR1) + PORTD status LED.
+      Boot section 8 KB @ 0x1E000. Builds blhex 3846 B, arduino 2894 B, 0 warning. src/at90usb1287/.
+- [ ] AT90CAN128
 - [~] **AVR32DU32** (modern AVR Dx, USB) WRITTEN — NVMCTRL flash (not SPM), modern
       USART0/PORT; boot region at flash bottom (app above). Objects COMPILE clean under
       `-mmcu=avrxmega3` (registers validated); full link needs avr-gcc ≥12 with device
