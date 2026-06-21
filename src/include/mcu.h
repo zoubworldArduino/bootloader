@@ -21,10 +21,14 @@
 #  include "sam3x8e.h"           /* Cortex-M3 (ARMv7-M), EEFC flash, UART/PIO/PMC */
 #elif defined(__SAME51J20A__)
 #  include "same51j20a.h"        /* Cortex-M4F, SERCOM family, NVMCTRL U2409 (block/quad) */
+#elif defined(__SAME54P20A__)
+#  include "same54p20a.h"        /* Cortex-M4F, near-clone of SAME51: SERCOM0..7, NVMCTRL U2409 */
 #elif defined(__SAML21J18B__)
 #  include "saml21j18b.h"        /* Cortex-M0+ low-power, OSC16M, reuses NVMCTRL U2207 */
 #elif defined(CPU_MK64FN1M0VLL12) || defined(__MK64F12__)
 #  include "MK64F12.h"           /* NXP/Freescale Kinetis Cortex-M4F, FTFE flash, MCG */
+#elif defined(CPU_MK66FN2M0VMD18) || defined(CPU_MK66FN2M0VLQ18) || defined(CPU_MK66FX1M0VMD18) || defined(CPU_MK66FX1M0VLQ18) || defined(__MK66F18__)
+#  include "MK66F18.h"           /* Kinetis MK66 sibling of MK64: same FTFE flash IP, 2 MB */
 #elif defined(STM32F405xx) || defined(STM32F407xx) || defined(STM32F4)
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
 #elif defined(__RP2040__)

@@ -13,9 +13,13 @@
 #include "config.h"
 #include "driver_flash_ftfe.h"
 
+#ifndef BL_FLASH_SIZE
+#define BL_FLASH_SIZE   (1024u * 1024u)   /* MK64FN1M0 default; MK66FN2M0 overrides */
+#endif
+
 static const hal_memmap_t k_memmap = {
     .flash_base = 0x00000000u,
-    .flash_size = 1024u * 1024u,
+    .flash_size = BL_FLASH_SIZE,
     .app_base   = BL_APP_BASE,
     .page_size  = FTFE_PHRASE_SIZE,
     .erase_size = FTFE_SECTOR_SIZE,
