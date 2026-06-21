@@ -31,7 +31,10 @@ OBJS := $(sort $(patsubst %.S,$(BUILD)/%.o,$(patsubst %.c,$(BUILD)/%.o,$(SRCS)))
 CMSIS_CORE ?= cmsis/core
 INC := -Isrc/include -I$(CMSIS_CORE) $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
 
-CFLAGS := $(MCPU) $(CPU_DEF) $(INC) -std=gnu11 -Wall -Wextra \
+# C standard: gnu11 by default; a target .mk may override it (e.g. avr32-gcc 4.4.7
+# predates C11 and only accepts gnu99). Host unit tests below stay on gnu11.
+CSTD   ?= gnu11
+CFLAGS := $(MCPU) $(CPU_DEF) $(INC) -std=$(CSTD) -Wall -Wextra \
           -ffunction-sections -fdata-sections -fno-common
 ifeq ($(DEBUG),1)
   CFLAGS += -Og -g -DBL_DEBUG -DBL_VERBOSE
