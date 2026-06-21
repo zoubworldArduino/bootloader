@@ -102,6 +102,15 @@
       3692 B (LIN). First target with **CAN (M_CAN)** and **LIN** transports (above).
 - [x] **STM32F405RG (STMicroelectronics, M4)** — vendor independence; FPEC flash, USART2,
       reuses M3/M4 startup. Builds 2800 B. (STM32F407 = same family, needs its part header.)
+- [x] **nRF52840 (Nordic Semiconductor, M4F)** — 5th ARM VENDOR (after Atmel/Microchip,
+      ST, NXP, Raspberry Pi). 1 MB internal flash @0x00000000 self-programmed through the
+      very simple **NVMC** (CONFIG=WEN → store 32-bit words into mapped flash, poll READY;
+      CONFIG=EEN + ERASEPAGE for a 4 KB page). Legacy polled **UART0** (NRF_UART0, not the
+      UARTE/DMA block): flexible PSEL pin mux, Nordic-encoded BAUDRATE (115200=0x01D7E000),
+      STARTTX/STARTRX tasks + TXDRDY/RXDRDY events. LED on P0.13 (DK LED1, active-low). Own
+      M4F startup (ARMv7-M vectors + VTOR). MINIMAL hand-written device header
+      (`src/nrf52840/regs/nrf52840_regs.h`, Nordic MDK absent on host). Builds 2676 B
+      (blhex) / 2204 B (arduino), warning-free.
 - [x] **SAME51J20A (M4F)** — 6th ARM family / 4th ARM core (M0+→M3→M4→M4F). SERCOM
       family like SAMC21 (GCLK PCHCTRL/MCLK, 48 MHz DFLL reset clock) but a DIFFERENT
       flash IP: **NVMCTRL U2409** (8 KB block erase, 512 B page, command in CTRLB, byte

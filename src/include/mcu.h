@@ -33,6 +33,8 @@
 #  include "MK66F18.h"           /* Kinetis MK66 sibling of MK64: same FTFE flash IP, 2 MB */
 #elif defined(STM32F405xx) || defined(STM32F407xx) || defined(STM32F4)
 #  include "stm32f4xx.h"         /* STMicroelectronics Cortex-M4, FPEC flash, USART */
+#elif defined(__NRF52840__)
+#  include "nrf52840_regs.h"     /* Nordic Semiconductor Cortex-M4F, NVMC flash, legacy UART0 — 5th ARM vendor */
 #elif defined(__RP2040__)
 #  include "rp2040_regs.h"       /* Raspberry Pi RP2040 Cortex-M0+, XIP QSPI flash, PL011 UART, ROM-function self-program */
 #elif defined(__AVR32DU32__)
