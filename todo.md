@@ -271,7 +271,17 @@
       USART0/PORT; boot region at flash bottom (app above). Objects COMPILE clean under
       `-mmcu=avrxmega3` (registers validated); full link needs avr-gcc ≥12 with device
       crt (7.3.0 links empty). Vendored avr-libc `ioavr32du32.h`. src/avr_du/.
-- [ ] AVR Dx/Ex: AVR DA/DB/DD/EA/EB; finish AVR32DU32 link on newer avr-gcc
+- [x] **avrxmega3 48p-1 group (13 devices)** REAL build with **avr-gcc 15.1.0** — modern
+      AVR, NVMCTRL self-program (not SPM). One family port src/avr_mega0/ (hal_avrxmega3.c
+      + 2 flash IP variants) REUSING the avr_du USART/startup/app-transport drivers
+      VERBATIM; one config/.mk per device; common.mk = config/targets/avrxmega3-48p1-common.mk.
+      megaAVR-0 (ATmega809/1609/3209/4809): NVMCTRL CMD=PAGEERASE/PAGEWRITE, FBUSY, page
+      128 B. AVR Dx (AVR32/64/128 DA/DB 48 + the DA48S secure dies): CMD=FLPER/FLWR,
+      FBUSY/EEBUSY, FLMAP window for the 128 KB parts, page 512 B. The "...DA48S" parts
+      have no avr-gcc device specs → built -mmcu=<non-S> (same IP). Build-verified:
+      atmega4809 blhex 3768 B / arduino 2863 B; avr128da48 3874 / 2970; avr32db48 3860 /
+      2955; all 13 link blhex 0 warning. HW validation pending.
+- [ ] AVR Dx/Ex: remaining packages (DD/EA/EB, other pin groups); finish AVR32DU32 link
 **AVR32 (AT32UC3 — needs avr32-gcc):**
 - [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
       4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).
