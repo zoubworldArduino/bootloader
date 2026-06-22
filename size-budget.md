@@ -92,6 +92,9 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atmega328p | AVR 8-bit | 3716 | SPM flash, no VTOR |
 | atmega2560 | AVR 8-bit | 3948 | FAR/RAMPZ flash |
 | at90usb1287 | AVR 8-bit (USB device) | 3846 | 128 KB; reuses 2560 FAR/RAMPZ flash + 328P entry/hal; USART1 (no USART0), PORTD LED (arduino: 2894) |
+| atxmega32d3 | AVR XMEGA 8-bit | 3924 | TQFP/QFN-64-1 group; NVM-controller flash (LOAD_FLASH_BUFFER + ERASE_WRITE_PAGE via CCP-protected SPM, NOT classic SPM), USARTC0 (PC3/PC2) @2 MHz int-RC, PORT DIRSET/OUTSET LED. 32 KB, 256 B page, 4 KB BOOT @0x8000, no FAR (arduino: 3088) |
+| atxmega128a3u | AVR XMEGA 8-bit | 3984 | same family port; 128 KB, 512 B page, 8 KB BOOT @0x20000, **FAR** (NVM_ADDR2/RAMPZ, pgm_read_byte_far), USB part (arduino: 3182) |
+| atxmega256a3u | AVR XMEGA 8-bit | 3984 | same family port; 256 KB, 512 B page, 8 KB BOOT @0x40000, FAR (arduino: 3182). One src/atxmega/ port + 20 per-device configs covers the whole pin group |
 | gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
 | ch32v307 | RV32IMAFC→IMAC | 2400 | WCH RISC-V (3rd vendor); STM32F1-clone FPEC flash + USART1, built on rv32imac/ilp32 (no FP needed), -nostdlib (arduino: 1876) |
 | esp32c3 | RV32IMC | 2432 | Espressif RISC-V, external XIP SPI flash, ROM esp_rom_spiflash_* erase/write, -nostdlib (arduino: 1904) |

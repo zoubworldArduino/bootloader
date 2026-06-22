@@ -242,6 +242,30 @@
       entry/hal/transport-binding + 2560 FAR/RAMPZ flash driver verbatim. Chip-specific:
       USART1 (this MCU has NO USART0 — UDR1/UCSR1A/B/C/UBRR1) + PORTD status LED.
       Boot section 8 KB @ 0x1E000. Builds blhex 3846 B, arduino 2894 B, 0 warning. src/at90usb1287/.
+- [x] **ATxmega family (TQFP/QFN-64-1 pin group, 20 devices)** — XMEGA is a DIFFERENT AVR
+      core from classic ATmega: flash is self-programmed through the **NVM controller**
+      (NOT the SPM bit-fields — `<avr/boot.h>` rejects XMEGA with "does not provide
+      bootloader support"). ONE family port in `src/atxmega/` (NVM flash + USARTC0 +
+      PORT LED + hal + entry) serves ALL 20 devices; only `-mmcu`, the BOOT section
+      `.text` start and `config.h` differ per device (`config/targets/atxmega-common.mk`
+      + one wrapper `.mk`/`config.h` each). **NVM flash driver** (`driver_flash_nvm.c`):
+      LOAD_FLASH_BUFFER word-by-word (word in R1:R0, in-page offset in Z) then
+      ERASE_WRITE_FLASH_PAGE (24-bit byte address in NVM_ADDR0/1/2), each committed by
+      the CCP-protected SPM instruction (`_PROTECTED_WRITE_SPM`/inline `out CCP;spm`),
+      polling NVM.STATUS.NVMBUSY. **FAR > 64 KB** handled via NVM_ADDR2 + RAMPZ
+      (`pgm_read_byte_far` reads). **USARTC0** (PC3=TXD/PC2=RXD), 2 MHz internal-RC reset
+      clock, BSEL = F_CPU/(16·baud)-1, 8N1. **PORT** LED via DIRSET/OUTSET/OUTCLR (PR0
+      default). Jump-to-app = call 0; stay in BL if app word == 0xFFFF; SWRST software
+      reset. Flash page = 256 B (32/64 KB) or 512 B (128/192/256/384 KB), BOOT section
+      4 KB (32/64) or 8 KB (128+) at the top of flash, app at 0x0000. Devices: ATxmega
+      128A3/128A3U/128C3/128D3/192A3/192A3U/192D3/256A3/256A3B/256A3U/256C3/256D3/32C3/
+      32D3/384C3/384D3/64A3/64A3U/64C3/64D3. **All 20 build clean** (blhex + arduino, 0
+      warning -Wall -Wextra) under avr-gcc 7.3.0 — including the four the spec flagged as
+      possibly unsupported (192A3U, 256A3B, 384C3, 384D3): 7.3.0's device specs DO know
+      them (verified by trivial compile + `__AVR_ATxmega…__`/SPM_PAGESIZE/RAMPZ defines).
+      Build-verified representatives: atxmega32d3 (32 KB, 256 B page, no FAR) / atxmega128a3u
+      (128 KB, 512 B page, FAR, USB) / atxmega256a3u (256 KB, 512 B page, FAR). `-mrelax`
+      keeps the 32/64 KB parts (4 KB BOOT) within budget. HW validation pending.
 - [ ] AT90CAN128
 - [~] **AVR32DU32** (modern AVR Dx, USB) WRITTEN — NVMCTRL flash (not SPM), modern
       USART0/PORT; boot region at flash bottom (app above). Objects COMPILE clean under
