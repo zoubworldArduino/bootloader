@@ -63,6 +63,11 @@
 #  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain. 45K50 = DFP-present sibling of 46K50, identical IP; header is part-agnostic under <xc.h> */
 #elif defined(__dsPIC33CH__) || defined(__dsPIC33CH512MP508__)
 #  include "dspic33ch_regs.h"    /* Microchip 16-bit DSC (6th ISA family: dsPIC), NVMCON flash; XC16: <xc.h> */
+#elif defined(__dsPIC33AK512MC206__) || defined(__dsPIC33AK512MC506__) || \
+      defined(__dsPIC33AK512MPS206__) || defined(__dsPIC33AK512MPS506__) || \
+      defined(__dsPIC33AK256MC206__) || defined(__dsPIC33AK256MC506__) || \
+      defined(__dsPIC33AK256MPS206__) || defined(__dsPIC33AK256MPS506__) || defined(__dsPIC33AK__)
+#  include "dspic33ak_regs.h"    /* Microchip dsPIC33A core (NEW gen, distinct from 33CH): 32-bit SFRs, flat 24-bit flash, new UART block; REAL build with XC-DSC v3.31.01 + <xc.h> */
 #elif defined(__PIC32MX__) || defined(__PIC32MX795F512L__) || defined(__32MX795F512L__)
 #  include "pic32mx_regs.h"      /* Microchip PIC32MX795F512L (MIPS32 M4K — new ISA: MIPS32), NVMCON flash, UART1; XC32: <xc.h> */
 #else
