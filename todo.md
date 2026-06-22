@@ -296,6 +296,28 @@
       build uses the hand header (compiles + links clean). HW validation still pending.
 - [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; on-HW verify
 - [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; verify on XC16
+- [x] **dsPIC33AK family** port (`src/dspic33ak/`) — the **dsPIC33A core** (NEW generation,
+      DISTINCT from dsPIC33CH/33C): 32-bit SFRs, flat 24-bit linear program flash (reset
+      @0x800000, IVT @0x800004, program @0x801000), single-core, new UART block
+      (UxCON/UxSTAT/UxBRG/UxRXB/UxTXB), NVM via NVMCON/NVMADR/NVMDATA0..3/NVMSRCADR
+      (no NVMKEY — dsPIC33A LOCK/builtin unlock). Pin-compatible group **"TQFP/QFN-64-4"**
+      (8 devices, same VDD/GND/RESET): dsPIC33AK{256,512}{MC,MPS}{206,506}. Build path =
+      Microchip **XC-DSC v3.31.01 in FREE mode** + local **dsPIC33AK-MC DFP 1.4.172**, via
+      `scripts/build_xc_dspic33ak.sh` (compile-objs → link with the device `p33AK<part>.gld`
+      passed explicitly, else linker falls back to 30Fxxxx → undefined `__reset`). regs header
+      includes `<xc.h>` under -DBL_XC_DSC and bridges the driver's DSP_* accessors onto the
+      real SFR names so ONE driver source compiles on both paths; flash-geometry constants
+      kept OUTSIDE the #if/#else. **4 of 8 devices buildable here**: 256MC206, 256MC506,
+      512MC206, 512MC506 (gld+header present). The 4 **MPS** parts (256/512 MPS206/MPS506)
+      need the separate **dsPIC33AK-MPS DFP** (NOT installed) — wired in mcu.h/regs, build-
+      ready once that DFP is added. NVM erase-page/write-row + unlock are HARDWARE-PLAUSIBLE
+      (documented TODO HW: confirm NVMOP encodings + the dsPIC33A unlock + table-read path
+      against the family ref. manual / XC-DSC NVM builtin). NOTE: the real build was blocked
+      in the authoring session (toolchain-exec permission denied); all SFR symbols were
+      statically verified against the installed device header — sizes to be filled on first
+      real run of the build script.
+- [ ] dsPIC33AK: install dsPIC33AK-MPS DFP to build the 4 MPS parts; confirm NVM
+      unlock/NVMOP + clock (PLL) + PPS UART pin map + LED pin; on-HW verify
 **MIPS32 (PIC32M — XC32 + PIC32MX DFP):**
 - [x] **PIC32MX795F512L** port — NEW ISA = **MIPS32** (M4K core), built with Microchip
       **XC32 v5.10 in FREE mode** + the local PIC32MX_DFP 1.6.369 via

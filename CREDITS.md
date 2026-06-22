@@ -29,6 +29,7 @@ code). They are our own files under Apache-2.0; no vendor SDK header was copied:
 | `src/samv71/cmsis/samv71q21b.h` | Microchip SAM V71 Series Data Sheet (EEFC/UART/PIO/PMC register maps); Cortex-M7 core via ARM `core_cm7.h` from `cmsis/core5` |
 | `src/pic18/regs/pic18f46k50_regs.h` | Microchip PIC18F46K50 Data Sheet (DS30000684); under `-D__XC8` defers to vendor `<xc.h>` |
 | `src/dspic/regs/dspic33ch_regs.h` | Microchip dsPIC33CH512MP508 family reference manual |
+| `src/dspic33ak/regs/dspic33ak_regs.h` | Microchip dsPIC33AK family (dsPIC33A core) data sheet + family reference manual (NVMCON/NVMADR/NVMDATA0..3/NVMSRCADR flash, new-block UART UxCON/UxSTAT/UxBRG/UxRXB/UxTXB, I/O Ports). SFRs come from the vendor `<xc.h>` under `-DBL_XC_DSC` (XC-DSC v3.31.01 + dsPIC33AK-MC_DFP 1.4.172, `p33AK512MC206.h`); the header adds only flash geometry kept outside the `#if`. NEW gen distinct from dsPIC33CH/33C; pin-compatible group TQFP/QFN-64-4 (8 devices) |
 | `src/pic32mx/regs/pic32mx_regs.h` | Microchip PIC32MX795F512L Data Sheet (DS60001156) + PIC32 Family Reference Manual (Flash Programming / NVMCON-NVMKEY, UART, I/O Ports, Reset). SFRs come from the vendor `<xc.h>` (XC32 + PIC32MX_DFP 1.6.369, `p32mx795f512l.h`); the header adds only flash geometry + KSEG0/1 KVA↔PA helpers — NEW ISA: MIPS32 (M4K core) |
 | `src/esp32s3/soc/esp32s3_regs.h` | Espressif ESP32-S3 Technical Reference Manual |
 | `src/esp32s3/soc/esp32s3_rom.h` | Espressif ESP32-S3 ROM API (public SPIFlash/Cache surface) |

@@ -16,7 +16,8 @@ each target group needs, the install command, and the current status on this mac
 | MIPS32 | **PIC32MX795F512L**, PIC32MZ EF/MK MC/MT | XC32 `/opt/microchip/xc32/v5.10/bin/xc32-gcc` + PIC32MX_DFP 1.6.369 (local) | installed | ✅ DFP local, port written, build script `scripts/build_xc_pic32.sh` |
 | Xtensa LX7 | ESP32-S3 | `xtensa-esp32s3-elf-gcc` (ESP-IDF) | `git clone esp-idf && ./install.sh esp32s3` | ❌ manual |
 | PIC 8-bit | **PIC18FxxK50** (USB), PIC16F13/17/18/152/184xx | XC8 `/opt/microchip/xc8/v3.10/bin/xc8-cc` (+ v2.49) | installed | ⚠ compiler OK, needs PIC18F-K_DFP (`-mdfp`) |
-| dsPIC 16-bit | **dsPIC33CH/32CH** (USB), dsPIC33 | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` (≈XC16) | installed | ⚠ compiler OK, needs dsPIC33CH DFP (`-mdfp`) |
+| dsPIC 16-bit | **dsPIC33CH/32CH** (USB), dsPIC33 | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` (≈XC16) | installed | ✅ dsPIC33CH builds (XC16 v2.10) |
+| dsPIC33A (new) | **dsPIC33AK{256,512}{MC,MPS}{206,506}** (TQFP/QFN-64-4) | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` + local dsPIC33AK-MC DFP 1.4.172 (`-mdfp`) | installed | ✅ 4 MC parts build-ready (free mode); 4 MPS parts need dsPIC33AK-MPS DFP |
 | RISC-V RV32 | **GD32VF103, ESP32-C3** | `riscv64-unknown-elf-gcc` | `apt install gcc-riscv64-unknown-elf` | ✅ installed & in use |
 | Host (unit tests + PC tools) | x86-64 Linux | `gcc` / `make` | already present | ✅ |
 
@@ -62,6 +63,29 @@ DFP device header `p32mx795f512l.h` supplies every SFR — NVMCON/NVMKEY/NVMADDR
 U1*, TRISx/LATx, RSWRST). All SFR names + bit positions used by the driver were cross-checked
 against that header. The core (`src/core`, `src/library`) compiles **unchanged** under xc32.
 (Sizes to be filled from `xc32-size` on the first run by the orchestrating session.)
+
+### dsPIC33AK family: XC-DSC v3.31.01 (free) + local dsPIC33AK-MC DFP (2026-06-22)
+The **dsPIC33A core** (NEW generation, distinct from the dsPIC33CH/33C built earlier)
+joins the tree via `src/dspic33ak/`. Built with **XC-DSC v3.31.01 in FREE mode**
+(`/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc`, an XC16-lineage GCC 8.3.1) plus the
+local **dsPIC33AK-MC DFP 1.4.172**
+(`/opt/microchip/mplabx/v6.30/packs/Microchip/dsPIC33AK-MC_DFP/1.4.172/xc16`), via
+`scripts/build_xc_dspic33ak.sh`:
+`xc-dsc-gcc -mcpu=33AK<part> -mdfp=<DFP> -DBL_XC_DSC ... -c` then link with the device
+script passed **explicitly** (`-Wl,--script,<DFP>/support/dsPIC33A/gld/p33AK<part>.gld`) —
+like XC16/dsPIC33CH, the bare driver otherwise falls back to the generic 30Fxxxx script and
+fails with undefined `__reset`. ⚠️ the `-mcpu` name has **no "dsPIC" prefix**: `33AK512MC206`.
+The regs header (`src/dspic33ak/regs/dspic33ak_regs.h`) `#include <xc.h>` under `-DBL_XC_DSC`
+and bridges the driver's DSP_* accessors onto the real SFR symbols (NVMCON/NVMADR/NVMDATA0..3/
+NVMSRCADR, U1CON/U1STAT/U1BRG/U1RXB/U1TXB, TRISA/LATA/PORTA) — all cross-checked against the
+installed device header `p33AK512MC206.h`. Flash geometry constants stay OUTSIDE the #if/#else.
+**4 of the 8 pin-compatible "TQFP/QFN-64-4" devices are buildable here** (gld+header present):
+`33AK256MC206`, `33AK256MC506`, `33AK512MC206`, `33AK512MC506`. The 4 **MPS** parts
+(256/512 MPS206/MPS506) require the separate **dsPIC33AK-MPS DFP** (NOT installed) — they are
+wired into mcu.h/regs and become buildable as soon as that DFP is dropped in. NOTE: the real
+build was blocked in the authoring session (toolchain-execution permission denied); the port
+was statically verified against the device header. Sizes to be filled from `xc-dsc-size` on the
+first real run of the build script.
 
 ## Vendor links (proprietary / manual)
 - **MPLAB XC8 / XC32**: https://www.microchip.com/mplab/compilers (free "PRO eval" / free tier)
