@@ -210,7 +210,10 @@
       and transport binding ALL VERBATIM — only the flash size (2 MB vs 1 MB, via the new
       `BL_FLASH_SIZE` config macro), the CMSIS device header (MK66F18.h, BSD-3) and the
       linker MEMORY length differ. Builds 3724 B (blhex) / 3248 B (arduino), warning-free.
-- [ ] SAML11 (M23, TrustZone — flat-style CMSIS, needs flat-style drivers); STM32G431
+- [~] **SAML11E16A** (M23, TrustZone) — PARTIAL/WIP in `src/saml11/`: startup, NVMCTRL
+      U2802 (flat-style) + PORT drivers, vendored CMSIS regs. Missing: .mk, SERCOM USART,
+      hal, app_transport, linker → not yet buildable (agent cut by session limit). M23
+      adds a new ARM core (ARMv8-M baseline). Finish next.
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
 - [x] **RP2040 (Raspberry Pi Pico, M0+)** — new vendor (Raspberry Pi); EXTERNAL QSPI
       flash run in place (XIP @ 0x10000000). Particulars handled: 256-byte **boot2**

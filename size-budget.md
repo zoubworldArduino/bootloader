@@ -98,7 +98,7 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | rp2040 | Cortex-M0+ (ARMv6-M) | 3532 | Raspberry Pi; XIP QSPI flash, RAM-resident bootrom self-program (.ramfunc), boot2 CRC script (arduino: 3004) |
 | esp32c3 | RV32IMC | 2108 | Espressif RISC-V, external XIP SPI flash, -nostdlib (arduino: 1680) |
 | rp2040 | Cortex-M0+ (ARMv6-M) | 3504 | Raspberry Pi; XIP QSPI flash, PL011 UART, bootrom self-program, boot2 reserved |
-| pic18f46k50 | PIC18 8-bit (Harvard) | n/a | Microchip; written, NOT compiled (XC8 absent). Table-engine flash TBLWT+EECON, EUSART |
+| pic18f45k50 | PIC18 8-bit (Harvard) | 6898 | Microchip; REAL build via `scripts/build_xc_pic18.sh` (XC8 v3.10 free + local PIC18F-K_DFP). Program space 6898 B / 32 KB (21%). Table-engine flash TBLWT+EECON (0x55/0xAA unlock), EUSART, `<xc.h>` under -DBL_XC8. (46K50 written-first; 45K50 = same family, in DFP) |
 | pic32mx795f512l | MIPS32 (M4K core) | 6612 | Microchip; NEW ISA = MIPS32. Built via `scripts/build_xc_pic32.sh` (XC32 v5.10 + local PIC32MX_DFP). NVMCON/NVMKEY erase-page(4KB)/write-row(512B via NVMSRCADDR), UART1, PORTD LED, KSEG0/1. SFRs from vendor `<xc.h>`. Real build: blhex 6612 B / arduino  B (xc32-size). NEW ISA compiled for real |
 
 > Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
