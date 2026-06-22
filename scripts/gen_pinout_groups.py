@@ -88,17 +88,38 @@ def collect():
     return buckets
 
 
+def _pos_list(sig, cls):
+    """Sorted position numbers of a given class in a signature."""
+    def k(p):
+        try:
+            return int(p)
+        except (TypeError, ValueError):
+            return 0
+    return sorted((p for p, c in sig if c == cls), key=k)
+
+
 def emit_bucket(npins, groups, lines):
     multi = {s: sorted(set(v)) for s, v in groups.items() if len(set(v)) >= 2}
     if not multi:
         return 0
+    ordered = sorted(multi.items(), key=lambda kv: -len(set(kv[1])))
     lines.append(f"## {npins}-pin packages")
     lines.append("")
     lines.append(f"{len(groups)} distinct power/ground/reset signatures; "
                  f"**{len(multi)} shared by ≥2 devices**.")
     lines.append("")
-    for gi, (sig, members) in enumerate(
-            sorted(multi.items(), key=lambda kv: -len(set(kv[1]))), 1):
+    # --- per-package summary table: one row per group, compare at a glance -----
+    lines.append("| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |")
+    lines.append("|---|---|---|---|---|---|")
+    for gi, (sig, members) in enumerate(ordered, 1):
+        devs = sorted({d for d, _ in members})
+        rst = ",".join(_pos_list(sig, "RST")) or "—"
+        pwr = ",".join(_pos_list(sig, "PWR")) or "—"
+        gnd = ",".join(_pos_list(sig, "GND")) or "—"
+        lines.append(f"| {npins}p-{gi} | {len(devs)} | {rst} | {pwr} | {gnd} | {devs[0]} |")
+    lines.append("")
+    # --- detailed group listings ---------------------------------------------
+    for gi, (sig, members) in enumerate(ordered, 1):
         devs = sorted({d for d, _ in members})
         pkgs = sorted({p for _, p in members})
         lines.append(f"### Group {npins}p-{gi} — {len(devs)} devices "

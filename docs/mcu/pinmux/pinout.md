@@ -20,6 +20,11 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 2 distinct power/ground/reset signatures; **2 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 6p-1 | 4 | — | 5 | 2 | ATtiny10 |
+| 6p-2 | 4 | — | 7 | 4 | ATtiny10 |
+
 ### Group 6p-1 — 4 devices (2 power/reset pins)
 
 - **Package id(s):** SOT23_6
@@ -35,6 +40,14 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 8-pin packages
 
 5 distinct power/ground/reset signatures; **5 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 8p-1 | 5 | — | 1 | 8 | ATtiny102 |
+| 8p-2 | 5 | — | 8 | 4 | ATtiny13 |
+| 8p-3 | 3 | — | 15 | 8 | ATtiny25 |
+| 8p-4 | 2 | — | 15 | 21 | ATtiny13 |
+| 8p-5 | 2 | — | 10 | 5 | ATtiny13 |
 
 ### Group 8p-1 — 5 devices (2 power/reset pins)
 
@@ -70,6 +83,14 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 5 distinct power/ground/reset signatures; **5 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 14p-1 | 19 | — | 1 | 14 | ATtiny104 |
+| 14p-2 | 6 | — | 14 | 1 | AVR16DU14 |
+| 14p-3 | 6 | — | 9 | 8 | ATtiny20 |
+| 14p-4 | 4 | — | 12 | 11 | ATSAMD09C13A |
+| 14p-5 | 3 | — | 9,14 | — | AVR16DD14 |
+
 ### Group 14p-1 — 19 devices (2 power/reset pins)
 
 - **Package id(s):** DIP, SOIC14, SOIC_14
@@ -104,15 +125,32 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 15p-1 | 4 | — | D4 | D2,D3 | ATtiny20 |
+
 ### Group 15p-1 — 4 devices (3 power/reset pins)
 
 - **Package id(s):** BGA_16, UFBGA
-- **VDD/GND/RESET map:** D2:GND, D3:GND, D4:PWR
+- **VDD/GND/RESET map:** D2:GND, D4:PWR, D3:GND
 - **Devices:** ATtiny20, ATtiny24A, ATtiny44A, ATtiny84A
 
 ## 20-pin packages
 
 13 distinct power/ground/reset signatures; **10 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 20p-1 | 11 | — | 4 | 3 | ATtiny1606 |
+| 20p-2 | 8 | — | 1 | 20 | ATtiny1606 |
+| 20p-3 | 6 | — | 20 | 1 | AVR16DU20 |
+| 20p-4 | 5 | — | 13 | 14 | AVR16DU20 |
+| 20p-5 | 3 | — | 17 | 16 | ATSAMD10D13AS |
+| 20p-6 | 3 | — | 15,20 | — | AVR16DD20 |
+| 20p-7 | 3 | — | 5 | 6 | ATtiny261 |
+| 20p-8 | 3 | — | 4 | 5 | ATtiny261 |
+| 20p-9 | 2 | — | B1 | C2 | ATSAMD10D14AU |
+| 20p-10 | 2 | — | 8,13 | — | AVR16DD20 |
 
 ### Group 20p-1 — 11 devices (2 power/reset pins)
 
@@ -178,6 +216,13 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 4 distinct power/ground/reset signatures; **4 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 24p-1 | 10 | — | 4 | 3 | ATtiny1607 |
+| 24p-2 | 6 | 19 | 8,20,23 | 9,21 | ATSAML10D14A |
+| 24p-3 | 6 | 22 | 2,11,23 | 12,24 | ATSAML10D14A |
+| 24p-4 | 4 | — | 24 | 23 | ATSAMD09D14A |
+
 ### Group 24p-1 — 10 devices (2 power/reset pins)
 
 - **Package id(s):** QFN24
@@ -205,6 +250,19 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 28-pin packages
 
 10 distinct power/ground/reset signatures; **10 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 28p-1 | 18 | — | 7 | 8,22 | ATmega168 |
+| 28p-2 | 14 | — | 14,20 | 15,21 | ATmega1608 |
+| 28p-3 | 14 | — | 3 | 4,18 | ATmega168A |
+| 28p-4 | 10 | — | 18,24 | 19,25 | AVR16DU28 |
+| 28p-5 | 3 | 28 | 4,9,18,27 | 3,8,17,26 | dsPIC33AK128MC102 |
+| 28p-6 | 6 | — | 14,20 | 21 | AVR128DA28 |
+| 28p-7 | 6 | — | 6,14,20 | 21 | AVR128DB28 |
+| 28p-8 | 3 | — | 10,18,24 | 25 | AVR16DD28 |
+| 28p-9 | 2 | — | 10,18,24 | 19,25 | AVR32SD28 |
+| 28p-10 | 2 | — | 6,14,20 | 15,21 | AVR32SD28 |
 
 ### Group 28p-1 — 18 devices (3 power/reset pins)
 
@@ -270,15 +328,36 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 31p-1 | 6 | — | D1,D2 | C1,C6 | ATmega168A |
+
 ### Group 31p-1 — 6 devices (4 power/reset pins)
 
 - **Package id(s):** UFBGA32
-- **VDD/GND/RESET map:** C1:GND, D2:PWR, D1:PWR, C6:GND
+- **VDD/GND/RESET map:** D1:PWR, D2:PWR, C1:GND, C6:GND
 - **Devices:** ATmega168A, ATmega168PA, ATmega48A, ATmega48PA, ATmega88A, ATmega88PA
 
 ## 32-pin packages
 
 14 distinct power/ground/reset signatures; **14 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 32p-1 | 16 | — | 4,6 | 3,5,21 | ATmega168 |
+| 32p-2 | 14 | — | 18,28 | 19,29 | ATmega1608 |
+| 32p-3 | 6 | — | 4 | 5,21 | ATmega168PB |
+| 32p-4 | 6 | — | 4 | 5 | ATmega16M1 |
+| 32p-5 | 6 | — | 10,18,28 | 29 | AVR128DB32 |
+| 32p-6 | 6 | — | 18,28 | 29 | AVR128DA32 |
+| 32p-7 | 6 | 26 | 9,27,30 | 10,28 | ATSAML10E14A |
+| 32p-8 | 6 | C2 | B6,E1,B1 | D1,C6 | ATSAML10E14A |
+| 32p-9 | 3 | — | 4 | 3 | ATmega16U2 |
+| 32p-10 | 3 | 8 | 17 | 1,18 | ATxmega16E5 |
+| 32p-11 | 3 | 26 | 9,29,30 | 10,28 | ATSAMDA1E14B |
+| 32p-12 | 2 | — | 10,18,28 | 19,29 | AVR32SD32 |
+| 32p-13 | 2 | — | D1 | C1,C6 | ATtiny48 |
+| 32p-14 | 1 | 26 | 9,14,27,29,30 | 10,25,28 | PIC32CM1216LE00032 |
 
 ### Group 32p-1 — 16 devices (5 power/reset pins)
 
@@ -325,7 +404,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 32p-8 — 6 devices (6 power/reset pins)
 
 - **Package id(s):** SAML1xEU
-- **VDD/GND/RESET map:** C2:RST, B6:PWR, E1:PWR, C6:GND, B1:PWR, D1:GND
+- **VDD/GND/RESET map:** D1:GND, C6:GND, B6:PWR, E1:PWR, C2:RST, B1:PWR
 - **Devices:** ATSAML10E14A, ATSAML10E15A, ATSAML10E16A, ATSAML11E14A, ATSAML11E15A, ATSAML11E16A
 
 ### Group 32p-9 — 3 devices (2 power/reset pins)
@@ -355,7 +434,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 32p-13 — 2 devices (3 power/reset pins)
 
 - **Package id(s):** UFBGA
-- **VDD/GND/RESET map:** C1:GND, D1:PWR, C6:GND
+- **VDD/GND/RESET map:** D1:PWR, C1:GND, C6:GND
 - **Devices:** ATtiny48, ATtiny88
 
 ### Group 32p-14 — 1 devices (9 power/reset pins)
@@ -368,6 +447,10 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 36p-1 | 6 | 36 | 4,12,23,33 | 3,11,22,32 | PIC32AK1216GC41036 |
+
 ### Group 36p-1 — 6 devices (9 power/reset pins)
 
 - **Package id(s):** QFN36
@@ -378,6 +461,10 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 40p-1 | 16 | 9 | 10 | 11,31 | ATmega1284 |
+
 ### Group 40p-1 — 16 devices (4 power/reset pins)
 
 - **Package id(s):** PDIP40, PDIP_40
@@ -387,6 +474,14 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 44-pin packages
 
 5 distinct power/ground/reset signatures; **5 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 44p-1 | 16 | 4 | 5,17,38 | 6,18,28,39 | ATmega1284 |
+| 44p-2 | 12 | 35 | 9,19,31 | 8,18,30,38 | ATxmega128A4U |
+| 44p-3 | 4 | B2 | A3,B8,A21 | B3,B13,A10,B18 | ATmega164A |
+| 44p-4 | 2 | 13 | 14,34 | 15,23,35,43 | ATmega16U4 |
+| 44p-5 | 1 | 4 | 5 | 6,28 | ATmega324PB |
 
 ### Group 44p-1 — 16 devices (8 power/reset pins)
 
@@ -403,7 +498,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 44p-3 — 4 devices (8 power/reset pins)
 
 - **Package id(s):** DRQFN_44
-- **VDD/GND/RESET map:** A21:PWR, A3:PWR, B8:PWR, B13:GND, B18:GND, B2:RST, A10:GND, B3:GND
+- **VDD/GND/RESET map:** B3:GND, B13:GND, A3:PWR, B2:RST, B8:PWR, A10:GND, B18:GND, A21:PWR
 - **Devices:** ATmega164A, ATmega164PA, ATmega324A, ATmega324PA
 
 ### Group 44p-4 — 2 devices (7 power/reset pins)
@@ -421,6 +516,17 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 48-pin packages
 
 8 distinct power/ground/reset signatures; **8 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 48p-1 | 13 | — | 14,28,42 | 15,43 | ATmega1609 |
+| 48p-2 | 8 | 48 | 7,15,20,28,36,44,46 | 6,14,19,27,35,45 | dsPIC33AK256MC205 |
+| 48p-3 | 6 | 48 | 7,15,20,30,36,46 | 6,14,19,29,35,45 | PIC32AK1216GC41048 |
+| 48p-4 | 5 | 40 | 6,17,36,41,44 | 5,18,35,42 | ATSAME51G18A |
+| 48p-5 | 2 | 30 | 6,14,18,20,31,42 | 7,15,19,32,41 | PIC32CM5112GC00048 |
+| 48p-6 | 4 | — | 14,28,42 | 15,29,43 | AVR16EA48 |
+| 48p-7 | 3 | 40 | 6,18,20,36,41,43,44 | 5,17,19,35,39,42 | PIC32CM1216LE00048 |
+| 48p-8 | 3 | 40 | 6,17,36,43,44 | 5,18,35,42 | ATSAMDA1G14B |
 
 ### Group 48p-1 — 13 devices (5 power/reset pins)
 
@@ -474,27 +580,37 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 3 distinct power/ground/reset signatures; **3 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 49p-1 | 10 | B5 | F1,G6,B7 | D5,E2,B4,A3,E4,G5,C5,E1,C7 | ATxmega128A4U |
+| 49p-2 | 4 | C2 | A5,G3,C1 | D1,G7,D7,G4,A4,G1,A1,D4,A7 | ATmega164A |
+| 49p-3 | 2 | C3 | A5,A3,D7,G5,E1 | B3,E2,F5,C7,D4 | ATSAML22G17A |
+
 ### Group 49p-1 — 10 devices (13 power/reset pins)
 
 - **Package id(s):** BGA_49
-- **VDD/GND/RESET map:** A3:GND, C7:GND, B5:RST, G6:PWR, B4:GND, D5:GND, E4:GND, F1:PWR, E1:GND, G5:GND, C5:GND, B7:PWR, E2:GND
+- **VDD/GND/RESET map:** F1:PWR, D5:GND, G6:PWR, E2:GND, B4:GND, A3:GND, B5:RST, E4:GND, G5:GND, C5:GND, E1:GND, C7:GND, B7:PWR
 - **Devices:** ATxmega128A4U, ATxmega128D4, ATxmega16A4U, ATxmega16C4, ATxmega16D4, ATxmega32A4U, ATxmega32C4, ATxmega32D4, ATxmega64A4U, ATxmega64D4
 
 ### Group 49p-2 — 4 devices (13 power/reset pins)
 
 - **Package id(s):** BGA_49, VFBGA49
-- **VDD/GND/RESET map:** C2:RST, G7:GND, G1:GND, G3:PWR, A1:GND, D7:GND, G4:GND, A7:GND, D4:GND, D1:GND, A5:PWR, C1:PWR, A4:GND
+- **VDD/GND/RESET map:** A5:PWR, G3:PWR, D1:GND, C1:PWR, G7:GND, D7:GND, G4:GND, A4:GND, G1:GND, A1:GND, C2:RST, D4:GND, A7:GND
 - **Devices:** ATmega164A, ATmega164PA, ATmega324A, ATmega324PA
 
 ### Group 49p-3 — 2 devices (11 power/reset pins)
 
 - **Package id(s):** SAML22GU
-- **VDD/GND/RESET map:** C3:RST, C7:GND, F5:GND, A3:PWR, D7:PWR, E1:PWR, D4:GND, B3:GND, A5:PWR, E2:GND, G5:PWR
+- **VDD/GND/RESET map:** A5:PWR, B3:GND, E2:GND, A3:PWR, C3:RST, D7:PWR, G5:PWR, F5:GND, E1:PWR, C7:GND, D4:GND
 - **Devices:** ATSAML22G17A, ATSAML22G18A
 
 ## 50-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 50p-1 | 3 | 26 | 4,5,24,29,30 | DVSS4B,DVSS4A,3,6,11,14,28 | ATSAMR21E16A |
 
 ### Group 50p-1 — 3 devices (13 power/reset pins)
 
@@ -505,6 +621,23 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 64-pin packages
 
 17 distinct power/ground/reset signatures; **14 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 64p-1 | 20 | 57 | 15,25,35,45,53 | 14,24,34,44,52,60 | ATxmega128A3 |
+| 64p-2 | 10 | — | 21,52 | 22,53,63 | ATmega169A |
+| 64p-3 | 10 | 20 | 21,52 | 22,53,63 | AT90CAN128 |
+| 64p-4 | 10 | 52 | 8,21,34,48,53,56 | 7,22,33,47,54 | ATSAME51J18A |
+| 64p-5 | 8 | 64 | 5,11,19,26,38,48,56,58 | 4,10,18,25,37,47,57 | dsPIC33AK256MC206 |
+| 64p-6 | 6 | 64 | 5,11,19,26,40,48,60 | 4,10,18,25,39,47,59 | PIC32AK1216GC41064 |
+| 64p-7 | 6 | — | 6,20,34,56 | 7,21,57 | AVR128DA64 |
+| 64p-8 | 2 | 42 | 9,19,23,25,35,43,58 | 10,20,24,36,44,57 | PIC32CM5112GC00064 |
+| 64p-9 | 3 | — | B10,A28 | A12,B25,A34 | ATmega169A |
+| 64p-10 | 3 | 52 | 8,21,34,48,55,56 | 7,22,33,47,54 | ATSAMDA1J14B |
+| 64p-11 | 3 | — | 3,4,10,13,24,42,52,58,61,64 | 6,14,31 | PIC32CZ1038CA70064 |
+| 64p-12 | 2 | 13 | 10,16,43 | 9,15,42 | ATxmega128B3 |
+| 64p-13 | 2 | B6 | B8,A6,A23 | B4,B20,A8 | ATxmega128B3 |
+| 64p-14 | 2 | 52 | 8,22,24,34,48,53,55,56 | 7,21,23,33,47,51,54 | PIC32CM2532LE00064 |
 
 ### Group 64p-1 — 20 devices (12 power/reset pins)
 
@@ -557,7 +690,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 64p-9 — 3 devices (5 power/reset pins)
 
 - **Package id(s):** DRQFN64
-- **VDD/GND/RESET map:** B25:GND, B10:PWR, A28:PWR, A12:GND, A34:GND
+- **VDD/GND/RESET map:** B10:PWR, A12:GND, B25:GND, A28:PWR, A34:GND
 - **Devices:** ATmega169A, ATmega169P, ATmega169PA
 
 ### Group 64p-10 — 3 devices (12 power/reset pins)
@@ -581,7 +714,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 64p-13 — 2 devices (7 power/reset pins)
 
 - **Package id(s):** DRQFN_64
-- **VDD/GND/RESET map:** A8:GND, B6:RST, B4:GND, B20:GND, B8:PWR, A23:PWR, A6:PWR
+- **VDD/GND/RESET map:** B4:GND, B6:RST, B8:PWR, A6:PWR, B20:GND, A23:PWR, A8:GND
 - **Devices:** ATxmega128B3, ATxmega64B3
 
 ### Group 64p-14 — 2 devices (16 power/reset pins)
@@ -594,25 +727,37 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 66p-1 | 3 | 40 | DEVDD1A,DEVDD1B,6,7,13,36,43,44 | 5,8,14,17,20,29,35,42 | ATSAMR21G16A |
+
 ### Group 66p-1 — 3 devices (17 power/reset pins)
 
 - **Package id(s):** SAMR21G
-- **VDD/GND/RESET map:** DEVDD1B:PWR, DEVDD1A:PWR, 5:GND, 6:PWR, 7:PWR, 8:GND, 13:PWR, 14:GND, 17:GND, 20:GND, 29:GND, 35:GND, 36:PWR, 40:RST, 42:GND, 43:PWR, 44:PWR
+- **VDD/GND/RESET map:** DEVDD1A:PWR, DEVDD1B:PWR, 5:GND, 6:PWR, 7:PWR, 8:GND, 13:PWR, 14:GND, 17:GND, 20:GND, 29:GND, 35:GND, 36:PWR, 40:RST, 42:GND, 43:PWR, 44:PWR
 - **Devices:** ATSAMR21G16A, ATSAMR21G17A, ATSAMR21G18A
 
 ## 75-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 75p-1 | 7 | B6 | H3,C2,A7,C1,A5,H8,G4,A8 | G2,E1,D6,D4,B7,B5,B3,G7,G6,E2,G5,F2,A2,B2,H5 | ATSAMR34J16B |
+
 ### Group 75p-1 — 7 devices (24 power/reset pins)
 
 - **Package id(s):** SAMR34, WLR089
-- **VDD/GND/RESET map:** G7:GND, D6:GND, H3:PWR, B6:RST, A7:PWR, E2:GND, A2:GND, H8:PWR, A8:PWR, B5:GND, G4:PWR, H5:GND, B2:GND, D4:GND, G2:GND, B7:GND, F2:GND, A5:PWR, C1:PWR, G6:GND, C2:PWR, E1:GND, B3:GND, G5:GND
+- **VDD/GND/RESET map:** G2:GND, H3:PWR, E1:GND, D6:GND, D4:GND, B7:GND, B5:GND, C2:PWR, A7:PWR, B3:GND, C1:PWR, G7:GND, A5:PWR, G6:GND, E2:GND, G5:GND, F2:GND, A2:GND, B2:GND, H5:GND, H8:PWR, B6:RST, G4:PWR, A8:PWR
 - **Devices:** ATSAMR34J16B, ATSAMR34J17B, ATSAMR34J18B, ATSAMR35J16B, ATSAMR35J17B, ATSAMR35J18B, WLR089U0
 
 ## 80-pin packages
 
 2 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 80p-1 | 8 | 80 | 6,14,24,33,42,48,60,70,72 | 5,13,23,32,41,47,59,71 | dsPIC33AK256MC208 |
 
 ### Group 80p-1 — 8 devices (18 power/reset pins)
 
@@ -624,15 +769,23 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 90p-1 | 3 | C5 | A5,F3,D8 | C6,E3 | ATSAML22N16A |
+
 ### Group 90p-1 — 3 devices (6 power/reset pins)
 
 - **Package id(s):** SAML22NC
-- **VDD/GND/RESET map:** F3:PWR, D8:PWR, C6:GND, A5:PWR, E3:GND, C5:RST
+- **VDD/GND/RESET map:** A5:PWR, F3:PWR, C6:GND, E3:GND, C5:RST, D8:PWR
 - **Devices:** ATSAML22N16A, ATSAML22N17A, ATSAML22N18A
 
 ## 99-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 99p-1 | 8 | 100 | 9,19,29,41,55,61,73,81,87,89 | 8,18,28,40,54,60,72,80,88 | dsPIC33AK256MC210 |
 
 ### Group 99p-1 — 8 devices (20 power/reset pins)
 
@@ -643,6 +796,22 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 100-pin packages
 
 15 distinct power/ground/reset signatures; **13 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 100p-1 | 7 | 88 | 12,25,30,39,51,63,77,89,92 | 11,24,31,38,50,62,76,90 | ATSAME51N19A |
+| 100p-2 | 3 | — | 4,5,18,19,22,28,39,68,76,81,86,90,93,96 | 3,7,8,10,29,67 | PIC32CZ1038CA70100 |
+| 100p-3 | 4 | 90 | 14,24,34,44,54,64,74,83 | 3,13,23,33,43,53,63,73,84,93 | ATxmega128A1 |
+| 100p-4 | 4 | F3 | C10,K8,A9,C1,A5,A2,K6,F10 | G10,A3,K3,K9,D10,D1,K7,A6,G1,A8 | ATxmega128A1 |
+| 100p-5 | 3 | 30 | 10,31,61,80 | 11,32,62,81,99 | ATmega1280 |
+| 100p-6 | 3 | 88 | 12,25,36,51,63,77,89,92 | 11,24,37,50,62,76,90 | ATSAML22N16A |
+| 100p-7 | 3 | — | C2,D6,B3,C6,D7,G7,G6,E6,F3,C3,C5,E5 | E4,F4,D4,E7,F5,F6,C4,A8 | PIC32CZ1038CA70100 |
+| 100p-8 | 2 | 67 | 7,19,28,32,34,46,56,68,82,92 | 6,20,29,33,45,57,69,81,91 | PIC32CM5112GC00100 |
+| 100p-9 | 2 | H3 | F1,G10,A10,K3 | K4,A9,A1,F10,G1 | ATmega1280 |
+| 100p-10 | 2 | 15 | 11,18,28,70 | 1,10,17,27,69,100 | ATxmega128B1 |
+| 100p-11 | 2 | E2 | F1,D1,D10,K2,A2 | D9,K1,F2,B2,D2 | ATxmega128B1 |
+| 100p-12 | 2 | 71 | 7,20,31,34,43,45,56,69,79,84,93,95 | 6,19,30,35,44,57,70,80,83,94 | PIC32CZ2051CA91100 |
+| 100p-13 | 2 | 88 | 12,25,37,39,51,63,77,89,91,92 | 11,24,36,38,50,62,76,87,90 | PIC32CM2532LE00100 |
 
 ### Group 100p-1 — 7 devices (18 power/reset pins)
 
@@ -665,7 +834,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 100p-4 — 4 devices (19 power/reset pins)
 
 - **Package id(s):** BGA100
-- **VDD/GND/RESET map:** K8:PWR, A9:PWR, C10:PWR, F10:PWR, A8:GND, K9:GND, K3:GND, K7:GND, G1:GND, G10:GND, D10:GND, D1:GND, A2:PWR, A5:PWR, C1:PWR, A3:GND, F3:RST, K6:PWR, A6:GND
+- **VDD/GND/RESET map:** G10:GND, A3:GND, C10:PWR, K8:PWR, A9:PWR, K3:GND, K9:GND, D10:GND, C1:PWR, A5:PWR, D1:GND, K7:GND, A6:GND, G1:GND, A2:PWR, K6:PWR, F10:PWR, F3:RST, A8:GND
 - **Devices:** ATxmega128A1, ATxmega128A1U, ATxmega64A1, ATxmega64A1U
 
 ### Group 100p-5 — 3 devices (10 power/reset pins)
@@ -683,7 +852,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 100p-7 — 3 devices (20 power/reset pins)
 
 - **Package id(s):** PIC32CZCA100CQB
-- **VDD/GND/RESET map:** B3:PWR, G7:PWR, F4:GND, E5:PWR, F3:PWR, G6:PWR, A8:GND, D7:PWR, C6:PWR, D6:PWR, C3:PWR, F5:GND, E6:PWR, D4:GND, F6:GND, C5:PWR, C2:PWR, E4:GND, E7:GND, C4:GND
+- **VDD/GND/RESET map:** E4:GND, F4:GND, D4:GND, E7:GND, C2:PWR, D6:PWR, B3:PWR, C6:PWR, D7:PWR, F5:GND, G7:PWR, G6:PWR, F6:GND, E6:PWR, F3:PWR, C3:PWR, C4:GND, C5:PWR, E5:PWR, A8:GND
 - **Devices:** PIC32CZ1038CA70100, PIC32CZ2051CA70100, PIC32CZ5125CA70100
 
 ### Group 100p-8 — 2 devices (20 power/reset pins)
@@ -695,7 +864,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 100p-9 — 2 devices (10 power/reset pins)
 
 - **Package id(s):** CBGA
-- **VDD/GND/RESET map:** G1:GND, A9:GND, A1:GND, H3:RST, G10:PWR, F10:GND, K3:PWR, K4:GND, A10:PWR, F1:PWR
+- **VDD/GND/RESET map:** F1:PWR, G10:PWR, H3:RST, K4:GND, A10:PWR, A9:GND, A1:GND, F10:GND, G1:GND, K3:PWR
 - **Devices:** ATmega1280, ATmega640
 
 ### Group 100p-10 — 2 devices (11 power/reset pins)
@@ -707,7 +876,7 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 100p-11 — 2 devices (11 power/reset pins)
 
 - **Package id(s):** BGA_100
-- **VDD/GND/RESET map:** D2:GND, E2:RST, K2:PWR, K1:GND, D9:GND, B2:GND, D1:PWR, D10:PWR, A2:PWR, F2:GND, F1:PWR
+- **VDD/GND/RESET map:** F1:PWR, D1:PWR, D9:GND, E2:RST, K1:GND, D10:PWR, F2:GND, B2:GND, K2:PWR, D2:GND, A2:PWR
 - **Devices:** ATxmega128B1, ATxmega64B1
 
 ### Group 100p-12 — 2 devices (23 power/reset pins)
@@ -726,6 +895,11 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 2 distinct power/ground/reset signatures; **2 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 105p-1 | 2 | 88 | 12,25,30,39,51,63,77,89,92 | 11,24,31,38,50,62,76,90 | PIC32CX1025SG60100 |
+| 105p-2 | 2 | C5 | A5,K10,F10,D5,E5,A3,A9,G4,H5 | F9,G3,J10,E4,H4,A2,D6,A8 | PIC32CX1025SG60100 |
+
 ### Group 105p-1 — 2 devices (18 power/reset pins)
 
 - **Package id(s):** TQFP100
@@ -735,22 +909,30 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 105p-2 — 2 devices (18 power/reset pins)
 
 - **Package id(s):** TFBGA100
-- **VDD/GND/RESET map:** G3:GND, F9:GND, K10:PWR, E5:PWR, J10:GND, A3:PWR, F10:PWR, A9:PWR, A8:GND, G4:PWR, H4:GND, D5:PWR, E4:GND, H5:PWR, D6:GND, A5:PWR, C5:RST, A2:GND
+- **VDD/GND/RESET map:** A5:PWR, F9:GND, K10:PWR, F10:PWR, G3:GND, D5:PWR, E5:PWR, J10:GND, A3:PWR, C5:RST, E4:GND, H4:GND, A2:GND, A9:PWR, G4:PWR, D6:GND, H5:PWR, A8:GND
 - **Devices:** PIC32CX1025SG60100, PIC32CX1025SG61100
 
 ## 120-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 120p-1 | 2 | A8 | K10,M2,H10,F8,A7,F7,G6,K7,K6,F10 | G10,K8,J6,K9,D2,F6,H6,F9,J10 | ATSAME54P19A |
+
 ### Group 120p-1 — 2 devices (20 power/reset pins)
 
 - **Package id(s):** SAMD51PC
-- **VDD/GND/RESET map:** K10:PWR, A8:RST, J6:GND, H10:PWR, F10:PWR, H6:GND, K9:GND, A7:PWR, J10:GND, D2:GND, F7:PWR, G10:GND, F8:PWR, F6:GND, K7:PWR, F9:GND, K8:GND, K6:PWR, G6:PWR, M2:PWR
+- **VDD/GND/RESET map:** K10:PWR, M2:PWR, G10:GND, K8:GND, J6:GND, H10:PWR, A8:RST, K9:GND, F8:PWR, A7:PWR, F7:PWR, D2:GND, G6:PWR, K7:PWR, F6:GND, H6:GND, F9:GND, J10:GND, K6:PWR, F10:PWR
 - **Devices:** ATSAME54P19A, ATSAME54P20A
 
 ## 123-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 123p-1 | 4 | 128 | 10,22,38,52,69,78,94,105,111,113,127 | 9,21,37,51,68,77,93,104,112,126 | dsPIC33AK256MPS212 |
 
 ### Group 123p-1 — 4 devices (22 power/reset pins)
 
@@ -762,6 +944,10 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 124p-1 | 4 | 129 | 10,22,38,52,69,78,94,105,112,114,128 | 9,21,37,51,68,77,93,104,113,127 | dsPIC33AK256MPS212 |
+
 ### Group 124p-1 — 4 devices (22 power/reset pins)
 
 - **Package id(s):** TFBGA129
@@ -771,6 +957,11 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ## 128-pin packages
 
 2 distinct power/ground/reset signatures; **2 shared by ≥2 devices**.
+
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 128p-1 | 3 | 108 | 7,12,16,29,37,45,52,60,65,74,76,94,97,102,109,110,112,113,117,124 | 15 | LAN9255ZMX018 |
+| 128p-2 | 3 | 114 | 6,15,26,32,37,46,54,65,79,91,97,107,115,118 | 14,25,31,38,45,53,64,78,90,96,106,116 | ATSAME54P19A |
 
 ### Group 128p-1 — 3 devices (22 power/reset pins)
 
@@ -788,6 +979,10 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 133p-1 | 2 | 114 | 6,15,26,32,37,46,54,65,79,91,97,107,115,118 | 14,25,31,38,45,53,64,78,90,96,106,116 | PIC32CX1025SG60128 |
+
 ### Group 133p-1 — 2 devices (27 power/reset pins)
 
 - **Package id(s):** TQFP128
@@ -798,6 +993,13 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 5 distinct power/ground/reset signatures; **4 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 144p-1 | 4 | — | 3,5,29,30,33,43,50,72,80,81,96,107,123,134,139,143 | 44,61,95,115,135,138 | ATSAMV71Q21RT |
+| 144p-2 | 3 | — | G8,H7,E7,F8,E8,B3,C1,J7,H5,H6,H8,C3 | D5,F5,F7,G7,G6,F6,G5,E6,G4,E5 | PIC32CZ1038CA70144 |
+| 144p-3 | 2 | B10 | K8,H10,E7,G9,F8,B5,D14,N5,J7,N9,F6,G5,E10,H6,J9,A12 | H7,G8,J6,F7,G7,H9,G6,K7,P5,H8,F9,D13,J8,B12 | PIC32CZ2051CA91144 |
+| 144p-4 | 2 | 104 | 7,19,31,45,48,56,65,67,78,90,102,112,117,125,137,139 | 6,18,30,44,49,57,66,79,91,103,113,116,124,138 | PIC32CZ2051CA91144 |
+
 ### Group 144p-1 — 4 devices (22 power/reset pins)
 
 - **Package id(s):** PIC32CZCA144XFB, PIC32CZCA144Z8X, QFP144
@@ -807,13 +1009,13 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 ### Group 144p-2 — 3 devices (22 power/reset pins)
 
 - **Package id(s):** PIC32CZCA144B4B
-- **VDD/GND/RESET map:** G7:GND, E5:GND, B3:PWR, E7:PWR, E6:GND, J7:PWR, F7:GND, G4:GND, G8:PWR, H8:PWR, C3:PWR, H6:PWR, F5:GND, D5:GND, F8:PWR, F6:GND, E8:PWR, G6:GND, C1:PWR, H7:PWR, H5:PWR, G5:GND
+- **VDD/GND/RESET map:** D5:GND, G8:PWR, H7:PWR, E7:PWR, F8:PWR, E8:PWR, B3:PWR, C1:PWR, F5:GND, F7:GND, G7:GND, G6:GND, J7:PWR, F6:GND, G5:GND, E6:GND, H5:PWR, H6:PWR, H8:PWR, G4:GND, C3:PWR, E5:GND
 - **Devices:** PIC32CZ1038CA70144, PIC32CZ2051CA70144, PIC32CZ5125CA70144
 
 ### Group 144p-3 — 2 devices (31 power/reset pins)
 
 - **Package id(s):** PIC32CZCA144LUX
-- **VDD/GND/RESET map:** G7:GND, G9:PWR, B12:GND, K8:PWR, J6:GND, B10:RST, G5:PWR, E7:PWR, H10:PWR, G8:GND, E10:PWR, H8:GND, J7:PWR, F7:GND, N9:PWR, K7:GND, P5:GND, H6:PWR, J9:PWR, H7:GND, F8:PWR, A12:PWR, G6:GND, F9:GND, H9:GND, B5:PWR, D13:GND, N5:PWR, J8:GND, D14:PWR, F6:PWR
+- **VDD/GND/RESET map:** H7:GND, G8:GND, J6:GND, K8:PWR, H10:PWR, E7:PWR, G9:PWR, F8:PWR, B5:PWR, D14:PWR, F7:GND, G7:GND, H9:GND, N5:PWR, G6:GND, J7:PWR, K7:GND, N9:PWR, F6:PWR, G5:PWR, P5:GND, E10:PWR, H8:GND, H6:PWR, F9:GND, B10:RST, J9:PWR, D13:GND, A12:PWR, J8:GND, B12:GND
 - **Devices:** PIC32CZ2051CA91144, PIC32CZ4010CA91144
 
 ### Group 144p-4 — 2 devices (31 power/reset pins)
@@ -826,65 +1028,90 @@ classic PIC/PIC32 keep pin data in EDC `.PIC` files (no positions), absent here.
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 176p-1 | 2 | F16 | J11,G10,G8,R6,H10,K9,R10,L8,J7,E11,K7,B6,K11,E16,H6,F9,J9,H8,D13,B12 | K10,B14,H7,K8,L7,H11,G9,F8,G7,H9,G11,R5,E15,J10,J8,B11,L9,F10 | PIC32CZ2051CA91176 |
+
 ### Group 176p-1 — 2 devices (39 power/reset pins)
 
 - **Package id(s):** PIC32CZCA1765MX
-- **VDD/GND/RESET map:** G7:GND, F10:GND, B14:GND, D13:PWR, R10:PWR, H10:PWR, J7:PWR, E11:PWR, B12:PWR, F8:GND, H11:GND, G8:PWR, H8:PWR, J10:GND, F16:RST, H6:PWR, J9:PWR, H7:GND, E15:GND, K9:PWR, L7:GND, L9:GND, B11:GND, K11:PWR, R5:GND, K7:PWR, K10:GND, L8:PWR, G11:GND, H9:GND, B6:PWR, G9:GND, G10:PWR, J11:PWR, K8:GND, R6:PWR, J8:GND, E16:PWR, F9:PWR
+- **VDD/GND/RESET map:** K10:GND, J11:PWR, B14:GND, G10:PWR, H7:GND, K8:GND, L7:GND, G8:PWR, R6:PWR, H11:GND, H10:PWR, G9:GND, F8:GND, K9:PWR, R10:PWR, G7:GND, H9:GND, L8:PWR, J7:PWR, E11:PWR, K7:PWR, F16:RST, B6:PWR, K11:PWR, E16:PWR, G11:GND, H6:PWR, R5:GND, F9:PWR, J9:PWR, H8:PWR, D13:PWR, E15:GND, J10:GND, J8:GND, B11:GND, B12:PWR, L9:GND, F10:GND
 - **Devices:** PIC32CZ2051CA91176, PIC32CZ4010CA91176
 
 ## 229-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 229p-1 | 2 | J11 | K12,M5,N10,D5,N4,L7,G12,F8,D7,D10,K4,M12,F7,L10,G6,N13,N7,C13,E5,G4,F10,E12 | C10,P14,K3,E7,K5,G13,G3,A16,K13,P3,C7,H9,C14,L8,P10,M7,T1,T16,G5,K11,E10,P7,A1,G11,H8,M10,J8,C3 | SAM9X70 |
+
 ### Group 229p-1 — 2 devices (51 power/reset pins)
 
 - **Package id(s):** BGA240
-- **VDD/GND/RESET map:** J8:GND, P3:GND, C13:PWR, K13:GND, E10:GND, N13:PWR, N4:PWR, M12:PWR, K12:PWR, C3:GND, M5:PWR, G3:GND, H8:GND, E5:PWR, F10:PWR, G6:PWR, J11:RST, D7:PWR, K4:PWR, K3:GND, K11:GND, L8:GND, T16:GND, M10:GND, P7:GND, A1:GND, C14:GND, F7:PWR, G4:PWR, G13:GND, N10:PWR, F8:PWR, A16:GND, K5:GND, G12:PWR, E7:GND, G11:GND, H9:GND, T1:GND, C7:GND, M7:GND, P14:GND, P10:GND, N7:PWR, L7:PWR, D5:PWR, D10:PWR, G5:GND, C10:GND, E12:PWR, L10:PWR
+- **VDD/GND/RESET map:** K12:PWR, M5:PWR, N10:PWR, D5:PWR, N4:PWR, C10:GND, L7:PWR, G12:PWR, J11:RST, P14:GND, K3:GND, E7:GND, K5:GND, G13:GND, F8:PWR, G3:GND, A16:GND, D7:PWR, D10:PWR, K4:PWR, M12:PWR, K13:GND, P3:GND, C7:GND, F7:PWR, H9:GND, C14:GND, L8:GND, P10:GND, L10:PWR, M7:GND, G6:PWR, T1:GND, T16:GND, N13:PWR, G5:GND, K11:GND, E10:GND, P7:GND, A1:GND, G11:GND, N7:PWR, H8:GND, M10:GND, C13:PWR, E5:PWR, J8:GND, C3:GND, G4:PWR, F10:PWR, E12:PWR
 - **Devices:** SAM9X70, SAM9X72
 
 ## 233-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 233p-1 | 3 | — | M3,R6,C2,D6,C6,K4,F5,L6,E14,P11,M7,G14,G5,D8,R12,D11,L4,M15,N11 | M5,K10,B14,B13,K8,P4,N6,R11,H10,L12,R16,D4,A13,E7,M14,K9,R9,L5,P14,J3,M6,L14,F7,H9,N5,P10,L13,M12,U1,G6,R15,T16,N13,M11,J15,U15,F6,E6,B2,P7,A1,T2,F3,H8,N7,J9,M13,C9,C13,N12,J10,A15,J8,C3,U17,E5,R3 | SAM9X60D1G |
+
 ### Group 233p-1 — 3 devices (76 power/reset pins)
 
 - **Package id(s):** BGA233
-- **VDD/GND/RESET map:** D11:PWR, E5:GND, P4:GND, M5:GND, M7:PWR, M14:GND, F3:GND, T2:GND, M6:GND, B14:GND, L12:GND, L13:GND, M3:PWR, C3:GND, G5:PWR, J3:GND, H8:GND, N11:PWR, U1:GND, E6:GND, F7:GND, J9:GND, D8:PWR, R3:GND, K4:PWR, B13:GND, K9:GND, C6:PWR, L5:GND, M13:GND, J15:GND, J10:GND, D6:PWR, L6:PWR, T16:GND, P7:GND, A1:GND, N12:GND, R16:GND, C9:GND, A13:GND, M11:GND, B2:GND, N7:GND, D4:GND, L4:PWR, R15:GND, N5:GND, E14:PWR, F6:GND, A15:GND, G6:GND, K10:GND, G14:PWR, R11:GND, C13:GND, C2:PWR, H9:GND, P11:PWR, F5:PWR, U15:GND, P14:GND, L14:GND, K8:GND, N6:GND, P10:GND, R9:GND, N13:GND, M15:PWR, U17:GND, R6:PWR, M12:GND, J8:GND, E7:GND, H10:GND, R12:PWR
+- **VDD/GND/RESET map:** M5:GND, K10:GND, B14:GND, M3:PWR, B13:GND, K8:GND, P4:GND, N6:GND, R6:PWR, R11:GND, H10:GND, L12:GND, R16:GND, D4:GND, A13:GND, E7:GND, M14:GND, K9:GND, R9:GND, L5:GND, P14:GND, C2:PWR, D6:PWR, C6:PWR, J3:GND, K4:PWR, M6:GND, F5:PWR, L14:GND, F7:GND, H9:GND, L6:PWR, N5:GND, E14:PWR, P10:GND, L13:GND, M12:GND, U1:GND, G6:GND, R15:GND, T16:GND, P11:PWR, N13:GND, M11:GND, J15:GND, M7:PWR, G14:PWR, U15:GND, F6:GND, G5:PWR, E6:GND, B2:GND, P7:GND, D8:PWR, A1:GND, T2:GND, F3:GND, H8:GND, R12:PWR, D11:PWR, N7:GND, J9:GND, M13:GND, C9:GND, C13:GND, N12:GND, J10:GND, L4:PWR, M15:PWR, A15:GND, J8:GND, N11:PWR, C3:GND, U17:GND, E5:GND, R3:GND
 - **Devices:** SAM9X60D1G, SAM9X60D1G_SOM, SAM9X60D5M
 
 ## 243-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 243p-1 | 6 | — | F15,K8,R9,G13,J3,L6,N5,G6,M11,F3,A16,M1,D9,C16,E7,F17,E11,M7,J15,R12,D13,D15,C6,K14,T2,M2,B17,B15,R6,F7,C14,F13,G14,P7,C12,M15,M4,E12 | M3,P4,F4,D6,D4,A13,D12,D14,M6,R10,P6,A14,E6,N7,J14,J9,A15,M12,U1,K10,B14,H10,G12,P14,M14,K9,K13,R7,T16,N13,E13,F6,A1,C9,N12,U17,B13,H9,B16,G5,A17,B2,P12,M13,C13,J8,C3,J4,R3,F12,N6,L12,F14,F5,E14,R15,F11,H8,C15,J10,E5 | SAM9X75D1G |
+
 ### Group 243p-1 — 6 devices (99 power/reset pins)
 
 - **Package id(s):** BGA243
-- **VDD/GND/RESET map:** P4:GND, K13:GND, P12:GND, K8:PWR, F14:GND, R9:PWR, D6:GND, F11:GND, H8:GND, K9:GND, F5:GND, N12:GND, F7:PWR, J4:GND, A17:GND, R15:GND, A15:GND, C14:PWR, M15:PWR, R6:PWR, B16:GND, M11:PWR, G6:PWR, A16:PWR, M2:PWR, E12:PWR, N5:PWR, R12:PWR, M1:PWR, M7:PWR, A14:GND, F17:PWR, F4:GND, E11:PWR, F3:PWR, J9:GND, R3:GND, C6:PWR, K14:PWR, M13:GND, F15:PWR, G12:GND, R7:GND, A1:GND, A13:GND, J15:PWR, F6:GND, K10:GND, P7:PWR, R10:GND, N6:GND, M12:GND, G5:GND, H10:GND, J14:GND, M14:GND, F12:GND, M6:GND, B14:GND, C12:PWR, F13:PWR, L12:GND, U1:GND, M4:PWR, D9:PWR, E14:GND, D12:GND, C9:GND, G14:PWR, G13:PWR, N13:GND, P6:GND, E5:GND, C15:GND, D13:PWR, C3:GND, E7:PWR, E6:GND, E13:GND, T2:PWR, B13:GND, B15:PWR, J10:GND, L6:PWR, J3:PWR, T16:GND, B2:GND, N7:GND, D4:GND, C13:GND, D14:GND, H9:GND, P14:GND, C16:PWR, D15:PWR, U17:GND, B17:PWR, M3:GND, J8:GND
+- **VDD/GND/RESET map:** M3:GND, F15:PWR, P4:GND, K8:PWR, F4:GND, D6:GND, D4:GND, A13:GND, R9:PWR, G13:PWR, D12:GND, J3:PWR, D14:GND, M6:GND, R10:GND, L6:PWR, N5:PWR, P6:GND, G6:PWR, A14:GND, M11:PWR, E6:GND, N7:GND, J14:GND, J9:GND, F3:PWR, A15:GND, M12:GND, A16:PWR, U1:GND, M1:PWR, K10:GND, B14:GND, D9:PWR, H10:GND, G12:GND, C16:PWR, P14:GND, M14:GND, E7:PWR, K9:GND, K13:GND, F17:PWR, R7:GND, E11:PWR, T16:GND, N13:GND, M7:PWR, E13:GND, F6:GND, J15:PWR, A1:GND, R12:PWR, C9:GND, N12:GND, D13:PWR, U17:GND, B13:GND, D15:PWR, C6:PWR, K14:PWR, H9:GND, B16:GND, G5:GND, A17:GND, B2:GND, P12:GND, T2:PWR, M13:GND, C13:GND, J8:GND, C3:GND, J4:GND, R3:GND, F12:GND, M2:PWR, B17:PWR, B15:PWR, N6:GND, R6:PWR, L12:GND, F14:GND, F5:GND, F7:PWR, C14:PWR, F13:PWR, E14:GND, R15:GND, F11:GND, G14:PWR, P7:PWR, H8:GND, C15:GND, C12:PWR, J10:GND, M15:PWR, M4:PWR, E5:GND, E12:PWR
 - **Devices:** SAM9X75D1G, SAM9X75D1GN2, SAM9X75D2G, SAM9X75D2GN4, SAM9X75D5M, SAM9X75D5MN0
 
 ## 245-pin packages
 
 1 distinct power/ground/reset signatures; **1 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 245p-1 | 2 | H14 | M1,J11,L2,R16,K3,F14,D6,D4,L11,E9,K4,F5,K14,F13,U2,L10,G14,G5,K11,D8,P5,N14,C8,C12,E5,R8,J4,T11 | G10,M3,H3,G2,E4,H11,H13,L3,G9,R9,G13,E8,D10,J3,K13,L14,P6,U1,T16,N13,E3,E13,H4,E10,A17,A1,G11,F3,G1,H5,L1,R14,M13,N8,D13,N11,U17,L9 | SAM9X70 |
+
 ### Group 245p-1 — 2 devices (67 power/reset pins)
 
 - **Package id(s):** BGA256
-- **VDD/GND/RESET map:** H13:GND, K13:GND, E10:GND, H3:GND, M1:PWR, N11:GND, F3:GND, F13:PWR, C12:PWR, L11:PWR, E3:GND, G5:PWR, J3:GND, U1:GND, E5:PWR, F14:PWR, D8:PWR, E13:GND, K4:PWR, C8:PWR, K14:PWR, M13:GND, H11:GND, H4:GND, E8:GND, D6:PWR, L3:GND, G1:GND, T16:GND, R8:PWR, A1:GND, G13:GND, G10:GND, T11:PWR, L1:GND, H5:GND, K3:PWR, A17:GND, D10:GND, E9:PWR, L9:GND, G2:GND, K11:PWR, R14:GND, P5:PWR, G14:PWR, N8:GND, G11:GND, F5:PWR, G9:GND, L14:GND, J11:PWR, L2:PWR, R16:PWR, N13:GND, P6:GND, D4:PWR, D13:GND, E4:GND, J4:PWR, R9:GND, H14:RST, M3:GND, U2:PWR, U17:GND, N14:PWR, L10:PWR
+- **VDD/GND/RESET map:** M1:PWR, J11:PWR, L2:PWR, G10:GND, M3:GND, H3:GND, G2:GND, E4:GND, H11:GND, H13:GND, R16:PWR, L3:GND, G9:GND, K3:PWR, F14:PWR, D6:PWR, R9:GND, D4:PWR, G13:GND, E8:GND, D10:GND, L11:PWR, E9:PWR, J3:GND, K4:PWR, F5:PWR, K13:GND, K14:PWR, L14:GND, F13:PWR, U2:PWR, P6:GND, L10:PWR, U1:GND, T16:GND, N13:GND, E3:GND, E13:GND, G14:PWR, G5:PWR, H4:GND, K11:PWR, E10:GND, A17:GND, D8:PWR, A1:GND, G11:GND, F3:GND, G1:GND, H5:GND, L1:GND, P5:PWR, R14:GND, M13:GND, N14:PWR, C8:PWR, C12:PWR, N8:GND, D13:GND, N11:GND, H14:RST, U17:GND, L9:GND, E5:PWR, R8:PWR, J4:PWR, T11:PWR
 - **Devices:** SAM9X70, SAM9X72
 
 ## 427-pin packages
 
 2 distinct power/ground/reset signatures; **2 shared by ≥2 devices**.
 
+| Group | #dev | RESET@ | VDD/PWR @ | GND @ | Example device |
+|---|---|---|---|---|---|
+| 427p-1 | 7 | — | F12,F14,N19,L11,H12,H20,M24,P10,J19,P20,Y18,F21,K16,K20,K18,K24,Y16,T24,T20,B18,J15,M9,N11,P21,M12,L15,L9,B14,B8,H24,P14,D24,K14,F16,T16,N13,N17,G11,M10,V19,F24,T14,K12,K17,M14,G19,J17,L10,L13,B10,P12,N15,U21,M16,R13,B12,F10 | D22,B24,J5,R11,Y10,T5,D4,G3,N18,M6,AA4,R10,L8,J7,L18,AA1,E16,N2,W23,P5,E21,N7,H5,K21,L1,J9,L17,R19,P24,V7,U18,U1,W5,K10,M8,M17,N10,G2,N1,H10,U3,K15,K2,V2,U14,H18,H16,E18,K13,R7,M18,C23,E2,V22,A1,T2,R1,F9,H21,N12,D20,Y2,P8,V4,M2,M5,AA25,K8,L7,N4,R6,L3,G9,U10,L5,Y12,E8,T21,W1,J16,G7,P18,Y7,V20,B16,L16,V24,G5,H14,K11,B2,F1,M13,N14,M21,W11,M15,C3,R3,E12,P2,Y24,F20,L12,U12,T12,J3,L14,E5,W3,J1,E14,H1,P11,M11,N9,AA6,E10,A25,T9,U8,H8,AA8,V9,N16,J10,Y5,U16,P13,T11 | SAMA7G54D1G |
+| 427p-2 | 6 | — | F12,W2,N6,U4,E1,F14,R9,N19,K5,L11,H12,H20,F5,L6,M24,N5,G6,P10,T1,H2,J19,T10,P20,Y18,J2,F21,K6,T8,AA9,K16,Y1,J4,K20,M1,K18,K24,J6,Y6,W7,Y10,Y16,W9,E7,F8,Y8,T24,U2,P6,M7,B18,F2,J15,U7,G1,M9,N8,N11,P21,M12,L15,L9,D22,R2,H24,P14,T6,Y4,K14,AA5,N3,T16,N13,E3,F6,E16,N17,G11,M10,V19,V6,L4,F24,T14,K12,L2,U9,P1,W6,V15,K17,V2,M14,K9,E9,AA7,AA3,G19,J17,L10,L13,K1,K7,P12,H6,R5,N15,U21,M16,R4,U5,R13,F10 | B24,J5,R11,T5,Y9,D4,G3,N18,M6,P16,AA4,R10,L8,J7,L18,AA1,N2,T15,W23,P5,N7,H5,K21,L1,J9,L17,R19,P24,V7,U18,U1,W5,K10,M8,M17,N10,G2,N1,H10,U3,K15,K2,U14,D24,H18,H16,E18,K13,F16,R7,M18,E2,V22,A1,T2,R1,F9,H21,N12,Y2,AA10,P8,V4,M2,M5,AA25,K8,L7,N4,R6,L3,G9,U10,L5,E8,T21,W1,J16,W15,G7,P18,Y7,V20,B16,L16,G5,H14,K11,F1,M13,N14,M21,W11,M15,R3,E12,P2,F20,L12,U12,T12,J3,L14,E5,W3,J1,E14,H1,M11,P11,N9,AA6,E10,A25,T9,U8,H8,AA8,V9,N16,J10,Y5,U16,P13,T11,V1 | SAMA7D65D1G |
+
 ### Group 427p-1 — 7 devices (187 power/reset pins)
 
 - **Package id(s):** TFBGA427
-- **VDD/GND/RESET map:** G7:GND, AA8:GND, M5:GND, AA25:GND, H20:PWR, K13:GND, N2:GND, P8:GND, J17:PWR, R1:GND, T2:GND, H8:GND, N11:PWR, W11:GND, P12:PWR, F10:PWR, J1:GND, M8:GND, V22:GND, N17:PWR, A25:GND, K11:GND, E8:GND, V24:GND, L17:GND, N12:GND, K20:PWR, E21:GND, M15:GND, T21:GND, T12:GND, H5:GND, M11:GND, U18:GND, E16:GND, H16:GND, B10:PWR, M2:GND, K24:PWR, T14:PWR, K15:GND, Y5:GND, M10:PWR, F24:PWR, L14:GND, K8:GND, W23:GND, R19:GND, B16:GND, F16:PWR, L18:GND, P13:GND, K21:GND, F21:PWR, J5:GND, M9:PWR, K12:PWR, G3:GND, N16:GND, B12:PWR, J9:GND, R3:GND, B14:PWR, K2:GND, U21:PWR, N10:GND, Y10:GND, K14:PWR, M13:GND, G19:PWR, H21:GND, R7:GND, A1:GND, T24:PWR, R13:PWR, B18:PWR, T9:GND, M16:PWR, N18:GND, B8:PWR, J15:PWR, R6:GND, K10:GND, E12:GND, N14:GND, R11:GND, N15:PWR, P2:GND, G9:GND, R10:GND, Y24:GND, L9:PWR, N1:GND, V7:GND, G5:GND, AA1:GND, H10:GND, P24:GND, E10:GND, L16:GND, J7:GND, N13:PWR, U16:GND, M6:GND, L12:GND, P20:PWR, M12:PWR, L11:PWR, H18:GND, U1:GND, U8:GND, M18:GND, M14:PWR, T11:GND, F12:PWR, J19:PWR, T20:PWR, L5:GND, J16:GND, E14:GND, W1:GND, N19:PWR, P5:GND, P11:GND, AA6:GND, C23:GND, Y2:GND, D20:GND, Y12:GND, V19:PWR, K18:PWR, T16:PWR, F9:GND, U12:GND, H12:PWR, M24:PWR, P18:GND, V2:GND, M17:GND, V20:GND, U14:GND, Y7:GND, D24:PWR, E5:GND, G11:PWR, H1:GND, H24:PWR, N9:GND, P14:PWR, K16:PWR, AA4:GND, P10:PWR, H14:GND, W3:GND, C3:GND, J3:GND, T5:GND, V4:GND, F14:PWR, W5:GND, L13:PWR, E18:GND, E2:GND, J10:GND, L3:GND, Y16:PWR, L8:GND, K17:PWR, P21:PWR, V9:GND, U10:GND, L7:GND, L1:GND, U3:GND, B2:GND, N7:GND, D4:GND, G2:GND, F1:GND, D22:GND, F20:GND, L15:PWR, N4:GND, Y18:PWR, M21:GND, B24:GND, L10:PWR
+- **VDD/GND/RESET map:** F12:PWR, D22:GND, B24:GND, J5:GND, R11:GND, Y10:GND, T5:GND, D4:GND, F14:PWR, N19:PWR, G3:GND, L11:PWR, N18:GND, H12:PWR, H20:PWR, M6:GND, AA4:GND, R10:GND, M24:PWR, L8:GND, J7:GND, L18:GND, P10:PWR, AA1:GND, E16:GND, J19:PWR, N2:GND, W23:GND, P5:GND, E21:GND, N7:GND, H5:GND, P20:PWR, K21:GND, L1:GND, J9:GND, L17:GND, Y18:PWR, F21:PWR, R19:GND, K16:PWR, P24:GND, V7:GND, U18:GND, U1:GND, W5:GND, K20:PWR, K10:GND, M8:GND, M17:GND, N10:GND, G2:GND, K18:PWR, K24:PWR, N1:GND, H10:GND, U3:GND, K15:GND, Y16:PWR, K2:GND, V2:GND, U14:GND, H18:GND, H16:GND, E18:GND, K13:GND, T24:PWR, R7:GND, M18:GND, C23:GND, T20:PWR, E2:GND, B18:PWR, J15:PWR, V22:GND, A1:GND, T2:GND, R1:GND, F9:GND, H21:GND, N12:GND, M9:PWR, D20:GND, N11:PWR, P21:PWR, Y2:GND, P8:GND, M12:PWR, L15:PWR, V4:GND, L9:PWR, M2:GND, M5:GND, B14:PWR, AA25:GND, K8:GND, L7:GND, N4:GND, B8:PWR, R6:GND, H24:PWR, L3:GND, G9:GND, P14:PWR, U10:GND, L5:GND, Y12:GND, E8:GND, T21:GND, D24:PWR, W1:GND, J16:GND, K14:PWR, F16:PWR, G7:GND, P18:GND, Y7:GND, T16:PWR, N13:PWR, V20:GND, B16:GND, L16:GND, V24:GND, G5:GND, H14:GND, K11:GND, B2:GND, N17:PWR, G11:PWR, F1:GND, M10:PWR, M13:GND, N14:GND, V19:PWR, M21:GND, W11:GND, M15:GND, C3:GND, F24:PWR, T14:PWR, R3:GND, E12:GND, K12:PWR, P2:GND, Y24:GND, F20:GND, K17:PWR, L12:GND, U12:GND, M14:PWR, T12:GND, J3:GND, L14:GND, E5:GND, W3:GND, J1:GND, E14:GND, G19:PWR, H1:GND, J17:PWR, L10:PWR, L13:PWR, B10:PWR, P11:GND, M11:GND, N9:GND, AA6:GND, E10:GND, A25:GND, P12:PWR, T9:GND, U8:GND, H8:GND, N15:PWR, U21:PWR, AA8:GND, V9:GND, N16:GND, J10:GND, M16:PWR, Y5:GND, R13:PWR, U16:GND, P13:GND, B12:PWR, F10:PWR, T11:GND
 - **Devices:** SAMA7G54D1G, SAMA7G54D1GN0, SAMA7G54D1GN2, SAMA7G54D2G, SAMA7G54D2GN4, SAMA7G54D4G, SAMA7G54D4GN8
 
 ### Group 427p-2 — 6 devices (238 power/reset pins)
 
 - **Package id(s):** TFBGA427
-- **VDD/GND/RESET map:** G7:GND, N8:PWR, AA8:GND, M5:GND, AA25:GND, H20:PWR, K13:GND, N2:GND, P8:GND, T1:PWR, J17:PWR, R1:GND, T2:GND, E1:PWR, R9:PWR, H8:GND, W9:PWR, N11:PWR, W11:GND, P12:PWR, F10:PWR, J1:GND, M8:GND, V22:GND, N17:PWR, A25:GND, K11:GND, E8:GND, L17:GND, N12:GND, K20:PWR, M15:GND, T21:GND, T12:GND, H5:GND, M11:GND, U18:GND, H16:GND, M2:GND, T14:PWR, K24:PWR, G1:PWR, K15:GND, Y5:GND, M10:PWR, F24:PWR, J2:PWR, L14:GND, K8:GND, W15:GND, W23:GND, Y4:PWR, R19:GND, J4:PWR, B16:GND, G6:PWR, E16:PWR, L18:GND, N5:PWR, P13:GND, W7:PWR, M1:PWR, K21:GND, F21:PWR, J5:GND, M7:PWR, N6:PWR, M9:PWR, M21:GND, Y6:PWR, K12:PWR, G3:GND, Y1:PWR, N16:GND, J9:GND, P16:GND, R3:GND, K2:GND, U21:PWR, N10:GND, K14:PWR, M13:GND, G19:PWR, AA5:PWR, H21:GND, R7:GND, A1:GND, T24:PWR, R13:PWR, B18:PWR, E9:PWR, T9:GND, M16:PWR, N18:GND, J15:PWR, F8:PWR, R6:GND, Y10:PWR, F16:GND, K7:PWR, E12:GND, K10:GND, N14:GND, N15:PWR, R11:GND, P2:GND, G9:GND, R10:GND, U9:PWR, K6:PWR, L9:PWR, U2:PWR, N1:GND, V7:GND, G5:GND, AA1:GND, H10:GND, F6:PWR, P24:GND, E10:GND, L16:GND, J7:GND, N13:PWR, Y8:PWR, U16:GND, M6:GND, L12:GND, P20:PWR, M12:PWR, L11:PWR, H18:GND, Y18:PWR, U1:GND, U8:GND, M18:GND, M14:PWR, T11:GND, F12:PWR, J19:PWR, L5:GND, J16:GND, E14:GND, W1:GND, N19:PWR, P5:GND, P11:GND, AA6:GND, Y2:GND, L4:PWR, T15:GND, V19:PWR, R4:PWR, U5:PWR, K18:PWR, T16:PWR, F9:GND, U12:GND, T8:PWR, Y9:GND, H12:PWR, M24:PWR, P18:GND, M17:GND, U4:PWR, R2:PWR, AA10:GND, AA9:PWR, D22:PWR, U14:GND, V1:GND, V20:GND, E5:GND, G11:PWR, H24:PWR, H1:GND, N9:GND, Y7:GND, P14:PWR, K16:PWR, AA4:GND, V2:PWR, P10:PWR, H14:GND, P6:PWR, W3:GND, E7:PWR, J3:GND, T5:GND, V4:GND, F14:PWR, W5:GND, T10:PWR, AA3:PWR, J6:PWR, L13:PWR, E18:GND, K1:PWR, P1:PWR, E2:GND, J10:GND, L3:GND, L6:PWR, E3:PWR, L8:GND, Y16:PWR, K17:PWR, AA7:PWR, H6:PWR, P21:PWR, V9:GND, U10:GND, L7:GND, K9:PWR, L1:GND, U3:GND, N7:GND, D4:GND, G2:GND, W6:PWR, F1:GND, F20:GND, W2:PWR, D24:GND, F5:PWR, L15:PWR, T6:PWR, U7:PWR, L2:PWR, H2:PWR, N4:GND, V15:PWR, N3:PWR, V6:PWR, R5:PWR, F2:PWR, K5:PWR, B24:GND, L10:PWR
+- **VDD/GND/RESET map:** F12:PWR, W2:PWR, B24:GND, J5:GND, N6:PWR, R11:GND, U4:PWR, T5:GND, E1:PWR, Y9:GND, D4:GND, F14:PWR, R9:PWR, N19:PWR, G3:GND, K5:PWR, L11:PWR, N18:GND, H12:PWR, H20:PWR, M6:GND, P16:GND, F5:PWR, AA4:GND, R10:GND, L6:PWR, M24:PWR, N5:PWR, L8:GND, G6:PWR, J7:GND, L18:GND, P10:PWR, T1:PWR, H2:PWR, AA1:GND, J19:PWR, N2:GND, T15:GND, T10:PWR, W23:GND, P5:GND, N7:GND, H5:GND, P20:PWR, K21:GND, L1:GND, J9:GND, L17:GND, Y18:PWR, J2:PWR, F21:PWR, K6:PWR, T8:PWR, R19:GND, AA9:PWR, K16:PWR, P24:GND, V7:GND, U18:GND, Y1:PWR, J4:PWR, U1:GND, W5:GND, K20:PWR, M1:PWR, K10:GND, M8:GND, M17:GND, N10:GND, G2:GND, K18:PWR, K24:PWR, J6:PWR, N1:GND, H10:GND, U3:GND, Y6:PWR, K15:GND, W7:PWR, K2:GND, Y10:PWR, Y16:PWR, W9:PWR, E7:PWR, U14:GND, F8:PWR, D24:GND, H18:GND, Y8:PWR, H16:GND, E18:GND, K13:GND, F16:GND, T24:PWR, R7:GND, M18:GND, U2:PWR, P6:PWR, E2:GND, M7:PWR, B18:PWR, F2:PWR, J15:PWR, U7:PWR, V22:GND, A1:GND, T2:GND, G1:PWR, R1:GND, F9:GND, H21:GND, N12:GND, M9:PWR, N8:PWR, N11:PWR, P21:PWR, Y2:GND, AA10:GND, P8:GND, M12:PWR, L15:PWR, V4:GND, L9:PWR, M2:GND, M5:GND, AA25:GND, K8:GND, L7:GND, N4:GND, D22:PWR, R6:GND, R2:PWR, H24:PWR, L3:GND, G9:GND, P14:PWR, U10:GND, L5:GND, T6:PWR, Y4:PWR, E8:GND, T21:GND, W1:GND, J16:GND, W15:GND, K14:PWR, AA5:PWR, G7:GND, N3:PWR, P18:GND, Y7:GND, T16:PWR, N13:PWR, V20:GND, B16:GND, E3:PWR, L16:GND, F6:PWR, G5:GND, H14:GND, E16:PWR, K11:GND, N17:PWR, G11:PWR, F1:GND, M10:PWR, M13:GND, N14:GND, V19:PWR, V6:PWR, M21:GND, W11:GND, L4:PWR, M15:GND, F24:PWR, T14:PWR, R3:GND, E12:GND, K12:PWR, L2:PWR, U9:PWR, P1:PWR, P2:GND, W6:PWR, V15:PWR, F20:GND, K17:PWR, L12:GND, U12:GND, V2:PWR, M14:PWR, K9:PWR, T12:GND, E9:PWR, AA7:PWR, AA3:PWR, J3:GND, L14:GND, E5:GND, W3:GND, J1:GND, E14:GND, G19:PWR, H1:GND, J17:PWR, L10:PWR, L13:PWR, K1:PWR, K7:PWR, M11:GND, P11:GND, N9:GND, AA6:GND, E10:GND, A25:GND, P12:PWR, T9:GND, U8:GND, H8:GND, H6:PWR, R5:PWR, N15:PWR, U21:PWR, AA8:GND, V9:GND, N16:GND, J10:GND, M16:PWR, Y5:GND, R4:PWR, U5:PWR, R13:PWR, U16:GND, P13:GND, F10:PWR, T11:GND, V1:GND
 - **Devices:** SAMA7D65D1G, SAMA7D65D1GN2, SAMA7D65D2G, SAMA7D65D2GN8, SAMA7D65D4G, SAMA7D65D5M
 
