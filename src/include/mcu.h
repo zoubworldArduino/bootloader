@@ -59,8 +59,8 @@
 #  include "ch32v307_regs.h"     /* WCH RISC-V RV32IMAFC (Qingke V4F), STM32F1-clone USART/FPEC flash */
 #elif defined(__riscv)
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
-#elif defined(__PIC18F46K50__) || defined(_18F46K50)
-#  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain */
+#elif defined(__PIC18F46K50__) || defined(_18F46K50) || defined(__PIC18F45K50__) || defined(_18F45K50)
+#  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain. 45K50 = DFP-present sibling of 46K50, identical IP; header is part-agnostic under <xc.h> */
 #elif defined(__dsPIC33CH__) || defined(__dsPIC33CH512MP508__)
 #  include "dspic33ch_regs.h"    /* Microchip 16-bit DSC (6th ISA family: dsPIC), NVMCON flash; XC16: <xc.h> */
 #elif defined(__PIC32MX__) || defined(__PIC32MX795F512L__) || defined(__32MX795F512L__)
