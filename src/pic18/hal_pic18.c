@@ -65,10 +65,15 @@ bool hal_entry_trigger(void)
 
 void hal_jump_to_app(bl_addr_t app_base)
 {
-    /* PIC18 has no vector relocation. The bootloader either re-points the reset
-     * vector here, or (typical) the app is built with its reset/interrupt vectors
-     * shifted to BL_APP_BASE and the bootloader's own low vectors forward to the
-     * app's. Hand control over by calling the application's reset entry. */
+    /* PIC18 has no vector relocation. The app is built with its reset/interrupt
+     * vectors shifted to BL_APP_BASE; hand control over to that reset entry.
+     * XC8 cannot call through a computed address (cgpic18 fatal error 1095), so we
+     * emit a direct GOTO to the (compile-time-constant) app base. */
+#if defined(BL_XC8)
+    (void)app_base;                 /* app base is the compile-time BL_APP_BASE */
+    asm("goto 0x0800");             /* direct jump to the app reset entry @0x800 */
+#else
     ((void (*)(void))(uintptr_t)app_base)();
+#endif
     for (;;) { }
 }

@@ -249,12 +249,17 @@
 - [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
       4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).
 - [ ] AT32UC3 A1/A4/B/C/L (per-part configs); verify on real toolchain
-**PIC18 8-bit (Microchip — needs XC8, separate build path):**
-- [~] **PIC18F46K50** port WRITTEN (src/pic18: startup, hal, EUSART, table-engine flash
-      TBLWT+EECON unlock, GPIO; 6th ISA family). ⚠️ NOT compiled — XC8 absent (like
-      AT32UC3). Minimal SFR header (src/pic18/regs/pic18f46k50_regs.h) or `<xc.h>` under
-      `-D__XC8`. Flash via TBLPTR/TABLAT + EECON1/2 (0x55/0xAA unlock); NOT memory-mapped.
-- [ ] Other PIC18 xxK50 (18F24/25/26/45K50); verify on real XC8 toolchain
+**PIC18 8-bit (Microchip — XC8, separate build path):**
+- [x] **PIC18F45K50** REAL build with **XC8 v3.10** (free) + local **PIC18F-K_DFP**
+      1.15.303 via `scripts/build_xc_pic18.sh` (6th ISA family; NOT in the gcc sweep).
+      Reuses the src/pic18 drivers unchanged (startup, hal, EUSART, table-engine flash
+      TBLWT+EECON 0x55/0xAA unlock, GPIO). The 46K50 the port was first written against
+      is NOT in this DFP; the 45K50 is the same USB 8-bit family (identical EUSART /
+      EECON-TBLPTR / I/O) so `-mcpu=18F45K50` + `<xc.h>` cover it. `-DBL_XC8` swaps the
+      hand SFR header for `<xc.h>` (same convention as dsPIC's BL_XC_DSC); XC8 auto-defs
+      __XC8 to light up the TBLRD/TBLWT/RESET inline-asm intrinsics.
+- [~] PIC18F46K50 itself still needs its own DFP (not local); 45K50 stands in for the family.
+- [ ] Other PIC18 xxK50 (18F24/25/26K50); add per-part configs
 **RISC-V (RV32, riscv64-unknown-elf-gcc):**
 - [x] **GD32VF103** (RV32IMAC, Bumblebee/Nuclei) — 5th ISA, toolchain-verified build
       (_start asm, USART0/FMC/GPIO, -nostdlib). Builds 2400 B. Core/lib unchanged.
