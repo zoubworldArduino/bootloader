@@ -27,8 +27,12 @@
 #  include "same51j20a.h"        /* Cortex-M4F, SERCOM family, NVMCTRL U2409 (block/quad) */
 #elif defined(__SAME54P20A__)
 #  include "same54p20a.h"        /* Cortex-M4F, near-clone of SAME51: SERCOM0..7, NVMCTRL U2409 */
+#elif defined(__SAME53J20A__) || defined(__SAME53J19A__) || defined(__SAME53J18A__)
+#  include "sam.h"               /* Cortex-M4F, EXACT sibling of SAME51 (SERCOM0..5, NVMCTRL U2409); CMSIS re-includes the SAME51 device header */
 #elif defined(__SAML21J18B__)
 #  include "saml21j18b.h"        /* Cortex-M0+ low-power, OSC16M, reuses NVMCTRL U2207 */
+#elif defined(__SAML22J18A__) || defined(__SAML22J17A__) || defined(__SAML22J16A__)
+#  include "sam.h"               /* Cortex-M0+ low-power SLCD cousin of SAML21 (SERCOM0..3, NVMCTRL U2207, OSC16M); CMSIS reuses the SAML21 union register-field headers */
 #elif defined(CPU_MK64FN1M0VLL12) || defined(__MK64F12__)
 #  include "MK64F12.h"           /* NXP/Freescale Kinetis Cortex-M4F, FTFE flash, MCG */
 #elif defined(CPU_MK66FN2M0VMD18) || defined(CPU_MK66FN2M0VLQ18) || defined(CPU_MK66FX1M0VMD18) || defined(CPU_MK66FX1M0VLQ18) || defined(__MK66F18__)
