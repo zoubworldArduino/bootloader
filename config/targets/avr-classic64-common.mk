@@ -16,7 +16,8 @@
 
 CROSS      := avr-
 MCPU       := -mmcu=$(CLASSIC_PART)
-CPU_DEF    := -DF_CPU=16000000UL -mrelax
+CLASSIC_FCPU ?= 16000000UL
+CPU_DEF    := -DF_CPU=$(CLASSIC_FCPU) -mrelax
 SPECS      :=
 LDEXTRA    := -Wl,--section-start=.text=$(CLASSIC_BOOT) -mrelax
 

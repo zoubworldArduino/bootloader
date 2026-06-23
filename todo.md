@@ -257,6 +257,12 @@
       *body* (the CRC slot is handled, the SSI/XIP-setup code is still a placeholder).
 - [ ] RP2350 (Pico 2, M33/Hazard3)
 **AVR 8-bit (avr-gcc):**
+- [x] **TQFP/QFN-64-2 LCD-AVR group** — ATmega329/329A/329P/329PA (32 KB) + ATmega649/
+      649A/649P (64 KB): 7 config-only targets reusing the atmega328p drivers via
+      `avr-classic64-common.mk` (CLASSIC_FAR=0, CLASSIC_FCPU=8 MHz int-RC). Build clean:
+      atmega329p 3570 B, atmega649p 3564 B (blhex + arduino). The 3 ATmega169/169A/169P/
+      169PA (16 KB) are SKIPPED: max 2 KB boot section < ~3.5 KB bootloader — flash too
+      small for any personality (documented, not wired).
 - [x] **ATmega328P** (Uno) — builds with avr-gcc (blhex, text 3716 B, fits 4 KB boot).
       **Cross-ISA proven**: src/core + src/library compile UNCHANGED on ARM and AVR;
       only the driver layer differs (USART0, SPM flash, no-VTOR jump to 0).
