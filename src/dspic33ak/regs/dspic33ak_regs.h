@@ -71,6 +71,12 @@
       defined(__dsPIC33AK256MC205__) || defined(__dsPIC33AK256MC505__) || \
       defined(__dsPIC33AK256MPS205__) || defined(__dsPIC33AK256MPS505__)
 #  define DSP_FLASH_INSTR_WORDS  0x0003F000u
+#elif defined(__dsPIC33AK128MC106__)
+#  define DSP_FLASH_INSTR_WORDS  0x0001F000u  /* 128K member (TQFP/QFN-64-6) */
+#elif defined(__dsPIC33AK64MC106__)
+#  define DSP_FLASH_INSTR_WORDS  0x0000F000u  /* 64K member  (TQFP/QFN-64-6) */
+#elif defined(__dsPIC33AK32MC106__)
+#  define DSP_FLASH_INSTR_WORDS  0x00007000u  /* 32K member  (TQFP/QFN-64-6) */
 #else
 #  define DSP_FLASH_INSTR_WORDS  0x0007F000u  /* default: 512K member */
 #endif

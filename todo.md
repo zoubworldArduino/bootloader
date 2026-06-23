@@ -374,6 +374,16 @@
       in the authoring session (toolchain-exec permission denied); all SFR symbols were
       statically verified against the installed device header — sizes to be filled on first
       real run of the build script.
+- [x] **dsPIC33AK 48-pin (group 48p-2)** + **64-pin low-density (group 64p-6)** — same
+      family, more flash sizes: 48p-2 = {256,512}{MC,MPS}{205,505} (MC build real);
+      64p-6 = dsPIC33AK{128,64,32}MC106 — all three BUILD REAL via XC-DSC free
+      (`scripts/build_xc_dspic33ak.sh <dev>`, .hex emitted), geometry added to regs
+      (128K→0x1F000, 64K→0xF000, 32K→0x7000 instr-words from the device .gld).
+- [~] **PIC32AK GC (group 64p-6)** — PIC32AK1216/3208/6416 GC41064 (Microchip's new
+      "PIC32A" rebadge of the dsPIC33A core). DFP **PIC32AK-GC 1.1.53 is installed** (xc32
+      flow), BUT the local **XC32 v5.10 is too old** (rejects `-mprocessor=32AK1216GC41064`:
+      "CPU not recognized") — needs a newer XC32 with PIC32A support. Pinout-grouped, build
+      pending a newer XC32.
 - [ ] dsPIC33AK: install dsPIC33AK-MPS DFP to build the 4 MPS parts; confirm NVM
       unlock/NVMOP + clock (PLL) + PPS UART pin map + LED pin; on-HW verify
 **MIPS32 (PIC32M — XC32 + PIC32MX DFP):**
