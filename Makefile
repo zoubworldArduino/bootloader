@@ -77,6 +77,11 @@ test:
 	  src/library/usb/usb_device.c src/library/usb/cdc_acm.c \
 	  test/host/mock_usbd.c test/host/test_cdc.c -o build/host/test_cdc
 	./build/host/test_cdc
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
+	  src/library/usb/usb_device.c src/library/usb/dfu.c src/core/bl_protocol.c \
+	  src/library/crc/crc.c test/host/mock_usbd.c test/host/mock_hal.c \
+	  test/host/test_dfu.c -o build/host/test_dfu
+	./build/host/test_dfu
 
 # Host uploaders (3 langs) build helpers.
 .PHONY: host-c host-java
