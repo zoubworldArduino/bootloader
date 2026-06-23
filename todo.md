@@ -68,7 +68,15 @@
       delegates flash to the image manager. Personality `src/app/stk500/`, `APP=stk500`
       (wired on atmega328p, builds 3114 B). Host-tested 17/17 (`test/host/test_stk500.c`).
       [ ] stk600 variant; wire APP=stk500 on more targets.
-- [ ] `dfu` (USB-DFU 1.1), `uf2` (USB-MSC), `hid` (USB-HID)
+- [x] **USB device stack (MCU-independent)** — `src/library/usb/`: chapter-9
+      enumeration core (`usb_device.c`) on the `usbd.h` controller contract, **CDC-ACM**
+      class (`cdc_acm.c`, virtual serial → `transport_drv_t`, runs samba/stk500/blhex
+      over USB) and **DFU 1.1** class (`dfu.c`, `dfu-util -D` flashing via the image
+      manager). Host-tested: test_usb 12 + test_cdc 10 + test_dfu 12 checks. Personality
+      `src/app/usb_dfu/` (`usb-dfu`). Needs a per-MCU USB device-controller driver
+      (`src/<cpu>/driver/usb`) to build on a target — the stack is HW-agnostic & ready.
+- [ ] per-MCU USB controller drivers (SAMD21 USB_DEVICE, AVR Dx/AT90USB, nRF52840 USBD,
+      RA4M1, …); `uf2` (USB-MSC), `hid` (USB-HID)
 - [ ] `xmodem` (X/Y/Z), `mcuboot` (SMP)
 - [ ] CAN/serial: `uds` (ISO-TP+UDS), `canopen`, `modbus`, `xcp` — ref openblt
 - [x] **`blhex`** lib — Intel-HEX base + ext records (IDENTIFY/ERASE/IMAGE_CRC/GO),
