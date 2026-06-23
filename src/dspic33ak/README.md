@@ -7,10 +7,13 @@ This is **distinct from the dsPIC33CH/33C** already in `src/dspic/`: same vendor
 UART block**, and a **new NVM controller** (no NVMKEY 0x55/0xAA — uses NVMCON.LOCK / a
 toolchain unlock builtin).
 
-## Target family: pin-compatible group "TQFP/QFN-64-4" (8 devices)
+## Target families: two pin-compatible groups (16 devices, same core/drivers)
 
-`dsPIC33AK{256,512}{MC,MPS}{206,506}` — same VDD/GND/RESET brochage (see
-`docs/mcu/pinmux/pinout.md`):
+Same dsPIC33A core, same SFRs and the same drivers for both groups; they differ only in
+package pin count (and thus board routing), never in the bootloader code. See
+`docs/mcu/pinmux/pinout.md` for the VDD/GND/RESET maps.
+
+### Group "TQFP/QFN-64-4" (64-pin, 8 devices): `dsPIC33AK{256,512}{MC,MPS}{206,506}`
 
 | Device | Flash | DFP needed | Buildable here |
 |---|---|---|---|
@@ -23,16 +26,33 @@ toolchain unlock builtin).
 | dsPIC33AK512MPS206 | 512 KB | dsPIC33AK-**MPS** | ⛔ |
 | dsPIC33AK512MPS506 | 512 KB | dsPIC33AK-**MPS** | ⛔ |
 
-The 4 **MC** parts (Motor Control) ship in the installed **dsPIC33AK-MC_DFP 1.4.172**. The
-4 **MPS** parts need the separate **dsPIC33AK-MPS DFP** (not installed) — they are wired
-into `mcu.h` / `dspic33ak_regs.h` and become buildable the moment that DFP is dropped in.
+### Group "48p-2" (48-pin, 8 devices): `dsPIC33AK{256,512}{MC,MPS}{205,505}`
+
+The 48-pin variants of the same family (suffix 205/505 instead of 206/506).
+
+| Device | Flash | DFP needed | Buildable here |
+|---|---|---|---|
+| dsPIC33AK256MC205 | 256 KB | dsPIC33AK-MC | ✅ (gld+header present) |
+| dsPIC33AK256MC505 | 256 KB | dsPIC33AK-MC | ✅ |
+| dsPIC33AK512MC205 | 512 KB | dsPIC33AK-MC | ✅ |
+| dsPIC33AK512MC505 | 512 KB | dsPIC33AK-MC | ✅ |
+| dsPIC33AK256MPS205 | 256 KB | dsPIC33AK-**MPS** | ⛔ DFP not installed |
+| dsPIC33AK256MPS505 | 256 KB | dsPIC33AK-**MPS** | ⛔ |
+| dsPIC33AK512MPS205 | 512 KB | dsPIC33AK-**MPS** | ⛔ |
+| dsPIC33AK512MPS505 | 512 KB | dsPIC33AK-**MPS** | ⛔ |
+
+The **MC** parts (Motor Control) of both groups ship in the installed
+**dsPIC33AK-MC_DFP 1.4.172**. The **MPS** parts need the separate **dsPIC33AK-MPS DFP**
+(not installed) — they are wired into `dspic33ak_regs.h` and become buildable the moment
+that DFP is dropped in.
 
 ## Build (REAL) — XC-DSC v3.31.01 free mode + local DFP
 
 ```
 scripts/build_xc_dspic33ak.sh [APP] [DEVICE]
 #   APP    = blhex (default) | arduino
-#   DEVICE = 33AK512MC206 (default) | 33AK256MC206 | 33AK512MC506 | 33AK256MC506
+#   DEVICE 64-pin = 33AK512MC206 (default) | 33AK256MC206 | 33AK512MC506 | 33AK256MC506
+#   DEVICE 48-pin = 33AK512MC205 | 33AK256MC205 | 33AK512MC505 | 33AK256MC505
 ```
 
 - compiler: `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` (+ `xc-dsc-bin2hex`,

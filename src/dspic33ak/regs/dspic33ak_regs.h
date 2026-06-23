@@ -4,8 +4,11 @@
 /**
  * \file dspic33ak_regs.h
  * \brief Microchip dsPIC33AK (dsPIC33A core, 16-bit DSC, NEW generation) SFR access
- *        for the bootloader. Targets the pin-compatible "TQFP/QFN-64-4" family:
- *        dsPIC33AK{256,512}{MC,MPS}{206,506}.
+ *        for the bootloader. Targets the pin-compatible dsPIC33AK groups:
+ *          - "TQFP/QFN-64-4" (64-pin): dsPIC33AK{256,512}{MC,MPS}{206,506}
+ *          - "48p-2"        (48-pin): dsPIC33AK{256,512}{MC,MPS}{205,505}
+ *        Same dsPIC33A core, same SFRs/drivers; only flash geometry differs by
+ *        size (256K/512K), not by pin count.
  *
  * This is the dsPIC33A core — DIFFERENT from the older dsPIC33CH/33C:
  *  - SFRs are 32-bit wide (the device header types them `uint32_t __sfr__`), even
@@ -59,10 +62,14 @@
  * define the build passes. 256K / 512K parts. (0x801000 window length per gld:
  * 0x3F000 words for 256K, 0x7F000 for 512K — used for the host's byte view.) */
 #if   defined(__dsPIC33AK512MC206__) || defined(__dsPIC33AK512MC506__) || \
-      defined(__dsPIC33AK512MPS206__) || defined(__dsPIC33AK512MPS506__)
+      defined(__dsPIC33AK512MPS206__) || defined(__dsPIC33AK512MPS506__) || \
+      defined(__dsPIC33AK512MC205__) || defined(__dsPIC33AK512MC505__) || \
+      defined(__dsPIC33AK512MPS205__) || defined(__dsPIC33AK512MPS505__)
 #  define DSP_FLASH_INSTR_WORDS  0x0007F000u
 #elif defined(__dsPIC33AK256MC206__) || defined(__dsPIC33AK256MC506__) || \
-      defined(__dsPIC33AK256MPS206__) || defined(__dsPIC33AK256MPS506__)
+      defined(__dsPIC33AK256MPS206__) || defined(__dsPIC33AK256MPS506__) || \
+      defined(__dsPIC33AK256MC205__) || defined(__dsPIC33AK256MC505__) || \
+      defined(__dsPIC33AK256MPS205__) || defined(__dsPIC33AK256MPS505__)
 #  define DSP_FLASH_INSTR_WORDS  0x0003F000u
 #else
 #  define DSP_FLASH_INSTR_WORDS  0x0007F000u  /* default: 512K member */

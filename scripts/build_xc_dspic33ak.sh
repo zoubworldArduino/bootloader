@@ -3,8 +3,11 @@
 # Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
 #
 # REAL build of the dsPIC33AK-family bootloader (dsPIC33A core, NEW generation) with
-# Microchip XC-DSC v3.31.01 in FREE mode + a local DFP. The dsPIC33AK pin-compatible
-# group "TQFP/QFN-64-4" (8 devices): dsPIC33AK{256,512}{MC,MPS}{206,506}. Single-core.
+# Microchip XC-DSC v3.31.01 in FREE mode + a local DFP. Two dsPIC33AK pin-compatible
+# groups, same dsPIC33A core / drivers, distinguished only by pin count:
+#   - "TQFP/QFN-64-4" (64-pin): dsPIC33AK{256,512}{MC,MPS}{206,506}
+#   - "48p-2"        (48-pin): dsPIC33AK{256,512}{MC,MPS}{205,505}
+# Single-core. The device passed as $2 selects which gld/header is used.
 #
 # XC-DSC has a GCC-incompatible CLI (Microchip flow), so this port is NOT in the gcc
 # `make TARGET=` sweep; this is its dedicated build path (cf scripts/build_xc_dspic.sh).
@@ -17,8 +20,10 @@
 #
 # Usage: scripts/build_xc_dspic33ak.sh [APP] [DEVICE]
 #        APP    = blhex | arduino     (default blhex)
-#        DEVICE = 33AK512MC206 | 33AK256MC206 | 33AK512MC506 | 33AK256MC506 | ...
-#                 (default 33AK512MC206 — must have a p33AK<DEVICE>.gld in the DFP)
+#        DEVICE = 64-pin: 33AK512MC206 | 33AK256MC206 | 33AK512MC506 | 33AK256MC506
+#                 48-pin: 33AK512MC205 | 33AK256MC205 | 33AK512MC505 | 33AK256MC505
+#                 (default 33AK512MC206 — must have a p33AK<DEVICE>.gld in the DFP;
+#                  the MPS parts need the separate dsPIC33AK-MPS DFP, not installed)
 set -e
 cd "$(dirname "$0")/.."
 

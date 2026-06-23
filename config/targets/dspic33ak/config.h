@@ -1,8 +1,11 @@
 /* SPDX-License-Identifier: Apache-2.0
  * Copyright (c) 2026 zoubata <zoubata@yahoo.fr> */
 /** \file config.h \brief dsPIC33AK family (dsPIC33A core, NEW generation).
- *  Pin-compatible group "TQFP/QFN-64-4": dsPIC33AK{256,512}{MC,MPS}{206,506}.
- *  Default build device: dsPIC33AK512MC206 (overridable in the build script).
+ *  Two pin-compatible groups, same core / drivers / config:
+ *    - "TQFP/QFN-64-4" (64-pin): dsPIC33AK{256,512}{MC,MPS}{206,506}
+ *    - "48p-2"        (48-pin): dsPIC33AK{256,512}{MC,MPS}{205,505}
+ *  Default build device: dsPIC33AK512MC206 (overridable in the build script;
+ *  e.g. 33AK512MC205 for the 48-pin variant). Config is identical for both.
  *
  *  REAL build with Microchip XC-DSC v3.31.01 (free mode) + the dsPIC33AK-MC DFP.
  *  See src/dspic33ak/README.md.
