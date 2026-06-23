@@ -104,6 +104,12 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atmega4809 | AVR avrxmega3 8-bit | 3768 | **48p-1 group** (13 devices), built with avr-gcc 15.1.0. megaAVR-0; NVMCTRL self-program (CMD=PAGEERASE/PAGEWRITE via CCP, FBUSY), 48 KB, 128 B page, mapped flash window. One src/avr_mega0/ family port (hal_avrxmega3) REUSING the avr_du USART/startup/app-transport verbatim (arduino: 2863) |
 | avr128da48 | AVR Dx 8-bit (avrxmega4) | 3874 | 48p-1 group; NVMCTRL CMD=FLPER/FLWR, FBUSY/EEBUSY, 128 KB / 512 B page; >64 KB → 32 KB mapped window pinned FLMAP=SECTION0 for boot+app (arduino: 2970) |
 | avr32db48 | AVR Dx 8-bit (avrxmega3) | 3860 | 48p-1 group; same dx flash driver, 32 KB / 512 B page (arduino: 2955). Group spans ATmega809/1609/3209/4809 + AVR32/64/128 DA/DB 48 + DA48S secure dies (S built -mmcu=<non-S>, same IP) |
+| avr128da64 | AVR Dx 8-bit (avrxmega4) | 3898 | **64p-7 group** (6 devices, QFP/QFN-64), built with avr-gcc 15.1.0. EXTENSION of the avr_mega0 family port: REUSES the dx NVMCTRL flash driver + hal_avrxmega3 + the avr_du USART/startup/app-transport verbatim — only 6 .mk + config.h added, zero driver edits. NVMCTRL CMD=FLPER/FLWR, 128 KB / 512 B page; >64 KB → 32 KB mapped window pinned FLMAP=SECTION0 for boot+app. USART0 PA0/PA1, LED PA7 (default bring-up pins kept on PORTA despite extra 64-pin ports) (arduino: 2994) |
+| avr128da64s | AVR Dx 8-bit (avrxmega4) | 3898 | 64p-7 group; secure die of avr128da64, built -mmcu=avr128da64 (same IP, no S-specific specs) |
+| avr128db64 | AVR Dx 8-bit (avrxmega4) | 3902 | 64p-7 group; DB variant, 128 KB / 512 B page, dx flash driver |
+| avr64da64 | AVR Dx 8-bit (avrxmega3) | 3894 | 64p-7 group; 64 KB / 512 B page (fully mapped, no FLMAP paging) |
+| avr64da64s | AVR Dx 8-bit (avrxmega3) | 3894 | 64p-7 group; secure die of avr64da64, built -mmcu=avr64da64 (same IP) |
+| avr64db64 | AVR Dx 8-bit (avrxmega3) | 3898 | 64p-7 group; DB variant, 64 KB / 512 B page (arduino: 2994). Group: AVR128DA64/DA64S/DB64 + AVR64DA64/DA64S/DB64; DA64S/DA64S secure dies build -mmcu=<non-S> |
 | gd32vf103 | RV32IMAC | 2400 | RISC-V, -nostdlib |
 | ch32v307 | RV32IMAFC→IMAC | 2400 | WCH RISC-V (3rd vendor); STM32F1-clone FPEC flash + USART1, built on rv32imac/ilp32 (no FP needed), -nostdlib (arduino: 1876) |
 | esp32c3 | RV32IMC | 2432 | Espressif RISC-V, external XIP SPI flash, ROM esp_rom_spiflash_* erase/write, -nostdlib (arduino: 1904) |
