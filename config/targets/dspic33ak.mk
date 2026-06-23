@@ -2,8 +2,11 @@
 # Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
 #
 # Per-target build — dsPIC33AK family (Microchip dsPIC33A core, NEW generation, 16-bit
-# DSC). Pin-compatible group "TQFP/QFN-64-4": dsPIC33AK{256,512}{MC,MPS}{206,506}.
-# Default device: dsPIC33AK512MC206. Single-core (NOT the master/slave dsPIC33CH).
+# DSC). Two pin-compatible groups, same core/drivers:
+#   - "TQFP/QFN-64-4" (64-pin): dsPIC33AK{256,512}{MC,MPS}{206,506}
+#   - "48p-2"        (48-pin): dsPIC33AK{256,512}{MC,MPS}{205,505}
+# Default device: dsPIC33AK512MC206 (pass 33AK512MC205 etc. for 48-pin). Single-core
+# (NOT the master/slave dsPIC33CH).
 #
 # ⚠️ Built for REAL with the Microchip XC-DSC compiler (xc-dsc-gcc), whose CLI follows
 # the Microchip flow (-mcpu=33AK..., -mdfp=<DFP>, device .gld passed explicitly) and is
