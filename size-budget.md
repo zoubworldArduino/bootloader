@@ -79,6 +79,12 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | atsame51j20a | Cortex-M4F (ARMv7-M) | 3780 | NVMCTRL U2409 (8 KB block / 512 B page) |
 | atsame54p20a | Cortex-M4F (ARMv7-M) | 3808 | near-clone of SAME51: reuses U2409 + clock drivers, SERCOM0..7 |
 | atsaml21j18b | Cortex-M0+ (low-power) | 3596 | reuses NVMCTRL U2207; OSC16M clock |
+| atsame53j20a | Cortex-M4F (ARMv7-M) | 3780 | exact SAME51 sibling (group 64p-4): reuses U2409 + clock + SERCOM drivers; J18/J19/J20 = 256 KB/512 KB/1 MB |
+| atsame53j18a | Cortex-M4F (ARMv7-M) | 3780 | SAME53 256 KB / 128 KB |
+| atsame53j19a | Cortex-M4F (ARMv7-M) | 3780 | SAME53 512 KB / 192 KB |
+| atsaml22j18a | Cortex-M0+ (low-power SLCD) | 3544 | SAML21 cousin (group 64p-4): reuses U2207 + U2210; SAML22 CMSIS reuses SAML21 union headers; SERCOM0..3 on APBC bit 1+ |
+| atsaml22j17a | Cortex-M0+ (low-power SLCD) | 3544 | SAML22 128 KB / 16 KB |
+| atsaml22j16a | Cortex-M0+ (low-power SLCD) | 3544 | SAML22 64 KB / 8 KB |
 | mk64fn1m0vll12 | Cortex-M4F (NXP Kinetis) | 3724 | FTFE flash (FCCOB, launch from RAM) |
 | mk66fn2m0vmd18 | Cortex-M4F (NXP Kinetis) | 3724 | MK64 sibling: reuses FTFE/uart/startup/hal verbatim; 2 MB flash |
 | atsam3x8e | Cortex-M3 | 2516 | EEFC flash, PIO/UART |
@@ -112,6 +118,15 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 > SAME54 reuses the SAME51 U2409 + clock drivers (only a SERCOM0..7 table differs);
 > MK66 reuses the MK64 FTFE + UART + startup + HAL verbatim (only flash size + CMSIS
 > header + linker length differ), proving the IP-versioned driver layout scales by family.
+> SAME53 (pin-compat group 64p-4) reuses the SAME51 U2409 + clock + SERCOM drivers and
+> the SAMD PORT driver verbatim — its CMSIS device headers simply re-include the
+> register-identical SAME51 headers, so all three flash sizes (J18/J19/J20) build from one
+> HAL keyed on the CMSIS `FLASH_SIZE`. SAML22 (same group, low-power SLCD cousin of the
+> SAML21) reuses the SAMD U2207 NVMCTRL + U2210 PORT drivers verbatim; because Microchip
+> only ships a modern *flat* SAML22 CMSIS (incompatible with the union-style drivers) and
+> no union saml22 exists upstream, its vendored CMSIS reuses the register-identical SAML21
+> union headers and supplies only the SAML22 base map — with the genuine divergences
+> (4-instance SERCOM table, SERCOM at APBC bit 1+) handled in a small SAML22 SERCOM driver.
 
 ## Design rules for low footprint
 

@@ -198,6 +198,30 @@
       verbatim; only the clock differs (OSC16M @ 16 MHz, GCLK PCHCTRL/MCLK) and the
       SERCOM APB enable is per-instance (SERCOM0..4 APBC, SERCOM5 APBD). 256 KB /
       32 KB. Builds 3596 B.
+- [x] **SAME53J18A / J19A / J20A (M4F)** — EXACT sibling of the SAME51 (pin-compat
+      group **64p-4**: SAMD51J/SAML22J TQFP64). Same SERCOM0..5, same NVMCTRL U2409,
+      same PORT U2210, same GCLK PCHCTRL/MCLK, same 48 MHz DFLL reset clock; the
+      families differ only in peripherals the BL never uses (SAME51 CAN0/CAN1 ↔ SAME53
+      GMAC/SDHC1). REUSES the SAME51 clock + U2409 NVMCTRL + SERCOM drivers and the
+      SAMD PORT driver VERBATIM, the M3/M4 startup, and the SAMD app_transport binding.
+      The vendored SAME53 CMSIS device headers re-include the register-identical SAME51
+      headers (`-Isrc/same51/cmsis`); flash size from CMSIS `FLASH_SIZE` (256 KB / 512 KB
+      / 1 MB; RAM 128 / 192 / 256 KB). 3 configs. Builds 3780 B (blhex) / 3328 B
+      (arduino), warning-free.
+- [x] **SAML22J16A / J17A / J18A (M0+, low-power SLCD)** — segment-LCD low-power cousin
+      of the SAML21 (same pin-compat group **64p-4**). Same IP versions: NVMCTRL U2207
+      (256 B row / 64 B page), PORT U2210, SERCOM U2201, OSC16M @ 16 MHz, GCLK PCHCTRL/
+      MCLK — register **field layouts bit-identical** to the SAML21. REUSES the SAMD
+      U2207 NVMCTRL + U2210 PORT drivers and the SAMD startup VERBATIM. The only
+      Microchip-distributed SAML22 CMSIS is the modern *flat* style (incompatible with
+      the union-style SAMD/SAML21 drivers) and no union saml22 exists in cmsis-header-sam,
+      so the vendored SAML22 CMSIS **reuses the SAML21 union register-field headers**
+      (`-Isrc/saml21/cmsis`) and carries only the SAML22 base-address map + GCLK IDs.
+      Divergences handled explicitly: J-package has **only SERCOM0..3** (own 4-entry
+      table) and SERCOM sits at **APBC bit 1+** (EVSYS takes bit 0 — the SAML21 macro
+      starts SERCOM0 at bit 0, so the mask is computed by hand). Flash from CMSIS
+      `FLASH_SIZE` (64 / 128 / 256 KB; RAM 8 / 16 / 32 KB). 3 configs. Builds 3544 B
+      (blhex) / 3020 B (arduino), warning-free.
 - [x] **MK64FN1M0VLL12 (NXP/Freescale Kinetis, M4F)** — 3rd ARM VENDOR (after Atmel/
       Microchip and ST). 4th ARM flash IP: **FTFE** (FCCOB command file, 4 KB sector /
       8 B phrase), launch executed FROM RAM (.ramfunc) since the BL shares flash block 0
