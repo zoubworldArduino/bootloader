@@ -608,3 +608,30 @@ it here. To build it: install the legacy Atmel AVR32 GNU toolchain + AVR32 heade
 **Action:** implemented the UC3 port (startup/EVBA, FLASHC flash, USART, GPIO, hal) with a
 minimal `uc3_regs.h` (flagged UNVERIFIED) + config/.mk (avr32-gcc); excluded from the CI
 sweep (no toolchain); documented the blocker in `src/at32uc3/README.md`, `toolchains.md`.
+
+---
+
+## 2026-06-26 — Batch protocoles non supportés (6 personnalités, sub-agents)
+
+Reprise (« resume ») : la slice UF2 B (MSC bulk-only + perso usb-uf2) était en cours
+non commitée → validée (host 8/8, .text 4008 B) et commitée (380e026).
+
+Pierre : « regarde les protocoles non supportés » → inventaire (placeholders vides :
+xmodem .h seul, uds/isotp/canopen/xcp/modbus/mcuboot/hid vides).
+
+Puis implémentation par **sub-agents** (1 protocole = 1 agent ; plafond 2 agents //) ,
+chaque agent ne touche QUE ses fichiers et rapporte les snippets de câblage ; moi
+j_intègre Makefile + config/targets/*.mk (évite les conflits) et commite 1 slice/commit :
+
+- **xmodem** (0f7c51d) : moteur réception XMODEM/CRC-16, perso série /SAMD21 USART. 8/8, 3048 B.
+- **canopen** (c4e8637) : serveur SDO CiA 302 (download expedited+segmented 0x1F50/1,
+  toggle, control 0x1F51/1, Abort 0x80), /SAMC21 CAN. 25/25, 3008 B.
+- **usb DFU** (0d40203) : complété UPLOAD (hal_flash_read) + manifestation + DETACH,
+  bmAttributes 0x0B→0x0F. 22/22 (12 DNLOAD + 10 neufs).
+- **modbus** (b166bc0) : RTU slave, FC 0x10 data / 0x06 ctrl(erase,go) / 0x03 status,
+  CRC-16/Modbus local, /SAMD21 USART. 30/30, 3256 B.
+- **xcp** (16865ce) : séquence PGM esclave (CONNECT/SET_MTA/PROGRAM_*/RESET),
+  /SAMD21 USART. 34/34, 3100 B.
+
+Toujours non supportés (vides) : uds, isotp, mcuboot, hid. Suite host : 12 suites vertes.
+Pattern réutilisé : lib frame-oriented (init/feed(req->resp)/complete) calquée sur canopen.h.
