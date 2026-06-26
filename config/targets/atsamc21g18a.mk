@@ -51,8 +51,14 @@ else ifeq ($(APP),arduino)
 else ifeq ($(APP),canopen)
   APP_SRCS := src/app/canopen/canopen_app.c src/library/canopen/canopen.c
   TARGET_INC += -Isrc/library/canopen
+else ifeq ($(APP),uds)
+  ifneq ($(TRANSPORT),can)
+    $(error APP=uds requires TRANSPORT=can)
+  endif
+  APP_SRCS := src/app/uds/uds_app.c src/library/uds/uds.c src/library/isotp/isotp.c
+  TARGET_INC += -Isrc/library/uds -Isrc/library/isotp
 else
-  $(error Unknown APP '$(APP)' — use blhex, arduino or canopen)
+  $(error Unknown APP '$(APP)' — use blhex, arduino, canopen or uds)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)
