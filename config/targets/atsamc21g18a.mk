@@ -48,8 +48,11 @@ ifeq ($(APP),blhex)
 else ifeq ($(APP),arduino)
   APP_SRCS := src/app/arduino/arduino_app.c src/library/samba/samba.c
   TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else ifeq ($(APP),canopen)
+  APP_SRCS := src/app/canopen/canopen_app.c src/library/canopen/canopen.c
+  TARGET_INC += -Isrc/library/canopen
 else
-  $(error Unknown APP '$(APP)' — use blhex or arduino)
+  $(error Unknown APP '$(APP)' — use blhex, arduino or canopen)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)
