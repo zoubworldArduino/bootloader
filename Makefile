@@ -53,7 +53,7 @@ all: $(HEX) $(BIN) size
 
 # Host unit tests (arch-agnostic core + protocol, mock HAL). No cross toolchain.
 HOST_CC ?= gcc
-HOST_INC := -Isrc/include -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex -Isrc/library/stk500 -Isrc/library/usb -Isrc/library/xmodem -Isrc/library/canopen -Isrc/library/modbus
+HOST_INC := -Isrc/include -Isrc/library/crc -Isrc/library/samba -Isrc/library/hexparse -Isrc/library/blhex -Isrc/library/stk500 -Isrc/library/usb -Isrc/library/xmodem -Isrc/library/canopen -Isrc/library/modbus -Isrc/library/xcp
 test:
 	@mkdir -p build/host
 	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
@@ -103,6 +103,10 @@ test:
 	  src/library/modbus/modbus.c src/core/bl_protocol.c src/library/crc/crc.c \
 	  test/host/mock_hal.c test/host/test_modbus.c -o build/host/test_modbus
 	./build/host/test_modbus
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
+	  src/library/xcp/xcp.c src/core/bl_protocol.c src/library/crc/crc.c \
+	  test/host/mock_hal.c test/host/test_xcp.c -o build/host/test_xcp
+	./build/host/test_xcp
 
 # Host uploaders (3 langs) build helpers.
 .PHONY: host-c host-java
