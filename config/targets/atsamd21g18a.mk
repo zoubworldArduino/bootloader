@@ -39,8 +39,13 @@ else ifeq ($(APP),usb-dfu)
               src/library/usb/usb_device.c src/library/usb/dfu.c \
               src/samd21/driver/usb/driver_usb_samd21.c
   TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
+else ifeq ($(APP),usb-uf2)
+  APP_SRCS := src/app/usb_uf2/usb_uf2_app.c \
+              src/library/usb/usb_device.c src/library/usb/uf2.c src/library/usb/uf2_msc.c \
+              src/samd21/driver/usb/driver_usb_samd21.c
+  TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
 else
-  $(error Unknown APP '$(APP)' — use arduino, blhex or usb-dfu)
+  $(error Unknown APP '$(APP)' — use arduino, blhex, usb-dfu or usb-uf2)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

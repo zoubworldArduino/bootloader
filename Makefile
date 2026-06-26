@@ -86,6 +86,11 @@ test:
 	  src/library/usb/uf2.c src/core/bl_protocol.c src/library/crc/crc.c \
 	  test/host/mock_hal.c test/host/test_uf2.c -o build/host/test_uf2
 	./build/host/test_uf2
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
+	  src/library/usb/uf2.c src/library/usb/uf2_msc.c src/core/bl_protocol.c \
+	  src/library/crc/crc.c test/host/mock_usbd.c test/host/mock_hal.c \
+	  test/host/test_uf2_msc.c -o build/host/test_uf2_msc
+	./build/host/test_uf2_msc
 
 # Host uploaders (3 langs) build helpers.
 .PHONY: host-c host-java

@@ -42,5 +42,7 @@ bool        uf2_complete(void);
 extern const usbd_class_t uf2_msc_class;
 /** Feed a received bulk-OUT sector / drive the MSC bulk-only transport. */
 void        uf2_msc_task(void);
+/** Called by the MCU port on a bulk-IN completion (data-in streaming). */
+void        uf2_msc_on_in(void);
 
 #endif /* LIB_UF2_H */
