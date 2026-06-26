@@ -5,9 +5,11 @@
  * \file dfu.h
  * \brief USB DFU 1.1 (Device Firmware Upgrade) class in DFU mode for the device
  *        stack. Supplies the DFU descriptors and the DFU class state machine
- *        (DNLOAD/GETSTATUS/CLRSTATUS/ABORT/GETSTATE), programming each download
- *        block into the image manager (bl_protocol). `dfu-util -D fw.bin` flashes
- *        the target over USB with no extra host tooling.
+ *        (DETACH/DNLOAD/UPLOAD/GETSTATUS/CLRSTATUS/ABORT/GETSTATE), programming
+ *        each download block into the image manager (bl_protocol) and serving
+ *        UPLOAD blocks read back from the app flash region. `dfu-util -D fw.bin`
+ *        flashes and `dfu-util -U fw.bin` reads back the target over USB with no
+ *        extra host tooling.
  */
 #ifndef LIB_DFU_H
 #define LIB_DFU_H

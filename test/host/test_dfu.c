@@ -70,6 +70,57 @@ int main(void)
     usbd_device_on_setup(&d, &gs);
     CHECK(mock_ep0_in[4] == 7 || mock_ep0_in[4] == 6);     /* dfuMANIFEST(-SYNC) */
 
+    /* U6: UPLOAD round-trip. Seed the app flash region with a known pattern,
+     * then request successive UPLOAD blocks and check the bytes captured in the
+     * EP0 IN buffer match. wValue is the block number, offset = block*size. */
+    bl_addr_t app_size = (hal_memmap()->flash_base + hal_memmap()->flash_size)
+                         - base;
+    for (uint32_t i = 0; i < app_size; i++)
+        mock_flash[base + i] = (uint8_t)(i * 7u + 3u);      /* deterministic */
+
+    usb_setup_t up = { 0xA1, 2 /*UPLOAD*/, 0, 0, 64 };     /* IN | class */
+    mock_usbd_reset_capture();
+    up.wValue = 0;
+    usbd_device_on_setup(&d, &up);
+    CHECK(mock_ep0_in_len == 64);
+    CHECK(memcmp(mock_ep0_in, &mock_flash[base], 64) == 0); /* block 0 matches */
+
+    mock_usbd_reset_capture();
+    up.wValue = 3;                                          /* offset 3*64=192 */
+    usbd_device_on_setup(&d, &up);
+    CHECK(mock_ep0_in_len == 64);
+    CHECK(memcmp(mock_ep0_in, &mock_flash[base + 3*64], 64) == 0);
+
+    /* U7: a block past the end of the app region returns a zero-length packet,
+     * signalling end-of-upload to the host (dfu-util -U stops there). */
+    mock_usbd_reset_capture();
+    up.wValue = (uint16_t)(app_size / 64);                 /* first OOB block */
+    usbd_device_on_setup(&d, &up);
+    CHECK(mock_ep0_in_len == 0);                           /* short/zero block */
+
+    /* U8: a partial final block (region not a multiple of the transfer size).
+     * Our mock app region is 0xE000 = 224*64 exactly, so the last in-range block
+     * is full; verify the boundary block right at the end still reads 64. */
+    mock_usbd_reset_capture();
+    up.wValue = (uint16_t)(app_size / 64 - 1);             /* last in-range block */
+    usbd_device_on_setup(&d, &up);
+    CHECK(mock_ep0_in_len == 64);
+    CHECK(memcmp(mock_ep0_in, &mock_flash[base + (app_size - 64)], 64) == 0);
+
+    /* U9: manifestation state sequence. After a zero-length DNLOAD the device is
+     * in dfuMANIFEST; the first GETSTATUS reports dfuMANIFEST(7), and because the
+     * descriptor is manifestation-tolerant the next GETSTATUS reports dfuIDLE(2)
+     * with no bus reset. */
+    usb_setup_t dnE = { 0x21, 1, 0, 0, 0 };                /* DNLOAD wLength=0 */
+    usbd_device_on_setup(&d, &dnE);
+    CHECK(dfu_complete());
+    mock_usbd_reset_capture();
+    usbd_device_on_setup(&d, &gs);
+    CHECK(mock_ep0_in[4] == 7);                            /* dfuMANIFEST */
+    mock_usbd_reset_capture();
+    usbd_device_on_setup(&d, &gs);
+    CHECK(mock_ep0_in[4] == 2);                            /* back to dfuIDLE */
+
     if (g_fails == 0) printf("ALL TESTS PASSED: %d checks, 0 failures\n", g_tests);
     else { printf("FAILED: %d/%d\n", g_fails, g_tests); return 1; }
     return 0;
