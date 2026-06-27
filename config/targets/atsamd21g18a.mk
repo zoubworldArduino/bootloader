@@ -44,6 +44,11 @@ else ifeq ($(APP),usb-uf2)
               src/library/usb/usb_device.c src/library/usb/uf2.c src/library/usb/uf2_msc.c \
               src/samd21/driver/usb/driver_usb_samd21.c
   TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
+else ifeq ($(APP),usb-hid)
+  APP_SRCS := src/app/usb_hid/usb_hid_app.c \
+              src/library/usb/usb_device.c src/library/usb/hid.c \
+              src/samd21/driver/usb/driver_usb_samd21.c
+  TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
 else ifeq ($(APP),xmodem)
   APP_SRCS := src/app/xmodem/xmodem_app.c src/library/xmodem/xmodem.c src/library/crc/crc.c
   TARGET_INC += -Isrc/library/xmodem -Isrc/library/crc
@@ -57,7 +62,7 @@ else ifeq ($(APP),mcuboot)
   APP_SRCS := src/app/mcuboot/mcuboot_app.c src/library/mcuboot/mcuboot.c
   TARGET_INC += -Isrc/library/mcuboot
 else
-  $(error Unknown APP '$(APP)' — use arduino, blhex, usb-dfu, usb-uf2, xmodem, modbus, xcp or mcuboot)
+  $(error Unknown APP '$(APP)' — use arduino, blhex, usb-dfu, usb-uf2, usb-hid, xmodem, modbus, xcp or mcuboot)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)
