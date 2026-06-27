@@ -431,9 +431,11 @@
       invoking xc32-gcc with the new build line (only `--version` was allowlisted), so
       tabulate the real xc32-size figures after the first run. HW validation pending.
       UPDATE 2026-06-27: xc32 confirmed runnable (`/opt/microchip/xc32/v5.10/bin`, not in
-      PATH — invoked by absolute path). Agent running the FIRST REAL build of the MIPS port
-      via `scripts/build_xc_pic32.sh` to fix any compile errors + fill real .text size. So
-      PIC32MX is NOT toolchain-blocked — it was only permission-gated at authoring time.
+      PATH — invoked by absolute path). FIRST REAL build done via `scripts/build_xc_pic32.sh`:
+      compiled+linked clean on the very first try, ZERO code changes needed — real xc32-size
+      blhex **6612 B** / arduino 6305 B (matches supported-mcus.md #95), valid MIPS32 ELF/HEX
+      (reset @0xbfc00000, KSEG0 program flash), core+lib unchanged. So PIC32MX was never
+      toolchain-blocked — only permission-gated at authoring time; the port was correct.
 - [ ] PIC32MZ EF, PIC32MK MC, PIC32 MT (per-part configs); 80 MHz PLL clock setup; HW verify
 **PIC16 8-bit (needs XC8, separate build path):**
 - [ ] PIC16F13276/13145/17576/17146/18176, PIC16F152xx, PIC16F184xx
