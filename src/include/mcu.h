@@ -76,6 +76,10 @@
 #  include "dspic33ak_regs.h"    /* Microchip dsPIC33A core (NEW gen, distinct from 33CH): 32-bit SFRs, flat 24-bit flash, new UART block; REAL build with XC-DSC v3.31.01 + <xc.h> */
 #elif defined(__PIC32MX__) || defined(__PIC32MX795F512L__) || defined(__32MX795F512L__)
 #  include "pic32mx_regs.h"      /* Microchip PIC32MX795F512L (MIPS32 M4K — new ISA: MIPS32), NVMCON flash, UART1; XC32: <xc.h> */
+#elif defined(__PIC32CK2051SG01100__) || defined(__PIC32CK__)
+#  include "pic32ck_regs.h"      /* Microchip PIC32CK2051SG01100 (Cortex-M33, ARMv8-M mainline, TrustZone); hand-written FLAT header (no DFP), SAME51-gen SERCOM + U2409-style block-erase NVMCTRL */
+#elif defined(__PIC32CZ8110CA80208__) || defined(__PIC32CZ__)
+#  include "pic32cz_regs.h"      /* Microchip PIC32CZ8110CA80208 (Cortex-M33, ARMv8-M mainline, TrustZone); hand-written FLAT header (no DFP), SAME51-gen SERCOM + U2409-style block-erase NVMCTRL; 8 MB flash sibling of PIC32CK */
 #else
 #  error "mcu.h: no part defined (e.g. -D__SAMD20J18__, -D__SAMD21G18A__, or -mmcu=...)"
 #endif

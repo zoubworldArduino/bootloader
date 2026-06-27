@@ -104,9 +104,18 @@ vendor part number, core/ISA, the toolchain that builds it, and the real `blhex`
 | 95 | PIC32MX795F512L | Microchip | MIPS32 (M4K) | XC32 v5.10 (free) | 6612 |
 | 96 | AVR32DU32 | Microchip | AVR Dx (AVRxt, USB) | avr-gcc 15.1.0 | 3748 |
 | 97 | ESP32-S3 | Espressif | Xtensa LX7 | xtensa-esp32s3-elf-gcc 15.2.0 | 2164 |
+| 98 | PIC32CK2051SG01100 | Microchip | Cortex-M33 (ARMv8-M mainline) | arm-none-eabi-gcc 13.2.1 | 3664 |
+| 99 | PIC32CZ8110CA80208 | Microchip | Cortex-M33 (ARMv8-M mainline) | arm-none-eabi-gcc 13.2.1 | 3664 |
 
-**97 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
+**99 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
 PIC18F46K50, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
+
+> PIC32CK / PIC32CZ (1st Cortex-M33 / ARMv8-M mainline ports) build in the normal
+> `make TARGET=… APP=blhex` gcc sweep (core_cm33.h from cmsis/core5). No Microchip
+> DFP was reachable, so each uses a hand-written FLAT device header modelled on the
+> Atmel SAM SERCOM + SAME51-generation U2409 block-erase NVMCTRL + PORT/GCLK/MCLK IP;
+> register base addresses are plausible placeholders pending the official DFP
+> (COMPILE+LINK verified warning-free, not silicon-validated).
 
 > ESP32-S3 (1st Xtensa ISA) builds via `scripts/build_esp32s3.sh` (dedicated xtensa
 > path, outside the gcc `make` sweep — like the AVR32 and Microchip XC ports). Bare

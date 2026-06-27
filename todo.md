@@ -257,11 +257,18 @@
       OSC16M clock, bootzone linker (64K/16K, app @0x2000), self-contained
       `config/targets/atsaml11e16a.mk` (-mcpu=cortex-m23, CMSIS core5/core_cm23). Flat device
       header (no DFP). No root Makefile change. Build blhex 3932 B / arduino 3432 B, warning-free.
-- [~] **PIC32CK (M33, ARMv8-M mainline)** — IN PROGRESS (agent 2026-06-27): full new port
-      from scratch in `src/pic32ck/` (startup, hal, SERCOM/NVMCTRL/PORT, core_cm33 CMSIS,
-      linker, `config/targets/*.mk`); device headers via Microchip pack or minimal
-      `pic32ck_regs.h` UNVERIFIED (at32uc3 precedent). Builds with arm-none-eabi (no new
-      toolchain). Integrate + regenerate supported-mcus.md on return.
+- [x] **PIC32CK2051SG01100 (M33, ARMv8-M mainline)** — DONE (agent 2026-06-27): FIRST
+      Cortex-M33 port, written FROM SCRATCH in `src/pic32ck/` (the dir was empty — startup
+      with full ARMv8-M-mainline fault vector table, hal, flat SERCOM/NVMCTRL/PORT/clock
+      drivers, hand-written `pic32ck_regs.h`, bootzone linker, `config/targets/*.mk`).
+      core_cm33.h from cmsis/core5, -mcpu=cortex-m33. NVMCTRL = SAME51-gen U2409 (8 KB block
+      erase, byte ADDR, CMD in CTRLB). Flat header (no DFP reachable); register base addresses
+      are plausible placeholders pending the official Microchip DFP — COMPILE+LINK verified
+      warning-free, not silicon-validated. Build blhex 3664 B / arduino 3212 B.
+- [x] **PIC32CZ8110CA80208 (M33, ARMv8-M mainline)** — DONE (agent 2026-06-27): M33 sibling
+      of PIC32CK (same flat IP model, 8 MB flash @ 0x0 / 1 MB SRAM). Own `src/pic32cz/` port +
+      `pic32cz_regs.h` + linker + `config/targets/pic32cz8110ca80208.mk`. Build blhex 3664 B /
+      arduino 3212 B, warning-free.
 - [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ siblings
 - [x] **RP2040 (Raspberry Pi Pico, M0+)** — new vendor (Raspberry Pi); EXTERNAL QSPI
       flash run in place (XIP @ 0x10000000). Particulars handled: 256-byte **boot2**

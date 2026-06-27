@@ -53,8 +53,8 @@ Swept every `config/targets/*.mk` with `make TARGET=.. APP=blhex`. Findings:
 
 - [x] **ESP32-S3** (Xtensa) — DONE: compiles + links via scripts/build_esp32s3.sh (see FINISHED LOG).
 - [ ] **ESP32 / ESP32-S2** (Xtensa) — new per-part ports (toolchain present).
-- [ ] **PIC32CK** (M33) — src/pic32ck WRITTEN by earlier agent, **no config/targets .mk yet**
-      (not wired/built). + **PIC32CZ** — src/pic32cz exists, also unwired.
+- [x] **PIC32CK / PIC32CZ** (M33, ARMv8-M mainline) — DONE (full port written from scratch,
+      src/pic32ck & src/pic32cz were empty). See FINISHED LOG.
 - [ ] **RP2350** (Pico 2, M33/Hazard3) — arm-none-eabi available, port to write.
 - [ ] **PIC32CM** PL10/MC (M0+), LS/LE (M23), **PIC32CX SG61** (M4) — arm-none-eabi, to write.
 - [ ] **PIC18 xxK50** (18F24/25/26K50) + **PIC18F46K50** own DFP — XC8 available.
@@ -80,10 +80,16 @@ Swept every `config/targets/*.mk` with `make TARGET=.. APP=blhex`. Findings:
 | 2026-06-27 | **AVR32DU32** (avr-gcc 15.1.0, avr32da32 crt proxy) | AVR Dx | 3748 / 2855 | 83e1290 |
 | 2026-06-27 | **AT32UC3A0512** (avr32-gcc 4.4.7, build_avr32.sh) | AVR32 | 5232 / 4584 | 057cbea |
 | 2026-06-27 | **ESP32-S3** (xtensa-esp32s3-elf-gcc 15.2.0, build_esp32s3.sh) | Xtensa LX7 | 2164 / 1792 | (this commit) |
+| 2026-06-27 | **PIC32CK2051SG01100** (arm-none-eabi-gcc 13.2.1, -mcpu=cortex-m33) — FIRST Cortex-M33 (ARMv8-M mainline) port | Cortex-M33 | 3664 / 3212 | (this commit) |
+| 2026-06-27 | **PIC32CZ8110CA80208** (arm-none-eabi-gcc 13.2.1, -mcpu=cortex-m33) — M33 sibling of PIC32CK, 8 MB/1 MB | Cortex-M33 | 3664 / 3212 | (this commit) |
+
+> PIC32CK/CZ: ports were written FROM SCRATCH (the src/pic32ck & src/pic32cz dirs were empty —
+> only stale `driver/` placeholders). Flat hand-written device header (no Microchip DFP reachable),
+> modelled on the Atmel SAM SERCOM + SAME51-generation U2409 block-erase NVMCTRL + PORT/GCLK/MCLK.
+> Peripheral BASE ADDRESSES are plausible placeholders pending the official DFP; COMPILE+LINK
+> verified warning-free, not silicon-validated. core_cm33.h from cmsis/core5.
 
 ## VERIFIED genuinely NOT done (2026-06-27)
 
-- **PIC32CK** + **PIC32CZ** — `src/pic32ck`, `src/pic32cz` exist but have **NO config/targets
-  .mk** → unwired, never built. (PIC32CK was the earlier agent's WIP; left src only.)
 - **PIC18F46K50** — config present AND referenced by scripts/build_xc_pic18.sh (45K50 covers
   the family); likely buildable — re-check on next XC8 run.
