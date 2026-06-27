@@ -27,6 +27,9 @@ COMMON_SRCS := \
 
 SRCS := $(COMMON_SRCS) $(TARGET_SRCS)
 OBJS := $(sort $(patsubst %.S,$(BUILD)/%.o,$(patsubst %.c,$(BUILD)/%.o,$(SRCS))))
+# Every build directory needed, created once via order-only prerequisites (race-free
+# even under -j and when several targets build concurrently — no in-recipe mkdir race).
+OBJDIRS := $(sort $(dir $(OBJS)) $(dir $(ELF)))
 
 CMSIS_CORE ?= cmsis/core
 INC := -Isrc/include -I$(CMSIS_CORE) $(TARGET_INC) -Isrc/library/crc -Isrc/library/samba
@@ -156,17 +159,20 @@ test-interop: host-c host-java
 	   echo "$$out" | grep -q "$$exp" && echo "  OK: $$u" || { echo "  FAIL: $$u -> $$out"; exit 1; }; \
 	 done; echo "INTEROP OK (python, c, java)"
 
-$(BUILD)/%.o: %.c
-	@mkdir -p $(dir $@)
+$(BUILD)/%.o: %.c | $(OBJDIRS)
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(BUILD)/%.o: %.S
-	@mkdir -p $(dir $@)
+$(BUILD)/%.o: %.S | $(OBJDIRS)
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(ELF): $(OBJS)
-	@mkdir -p $(dir $@)
+$(ELF): $(OBJS) | $(OBJDIRS)
 	$(CC) $(OBJS) $(LDFLAGS) -o $@
+
+# Order-only directory targets: created once, never trigger a rebuild when their
+# mtime changes. Each mkdir -p owns its full path, so concurrent target builds
+# (different build/<target>/ trees) never touch the same directory.
+$(OBJDIRS):
+	@mkdir -p $@
 
 $(HEX): $(ELF)
 	$(OBJCOPY) -O ihex $< $@
@@ -199,4 +205,12 @@ testapp:
 	$(SIZE) $(BUILD)/app_uart.elf
 
 clean:
+	rm -rf $(BUILD)
+
+# Wipe the whole build tree (all targets + host). Kept separate from `clean` so a
+# per-target clean never deletes a build/<other-target>/ tree that a concurrent
+# build is compiling into (the cross-process race that produced spurious
+# "can't create build/.../o: No such file" failures).
+.PHONY: clean-all
+clean-all:
 	rm -rf build
