@@ -320,7 +320,17 @@
       Build-verified representatives: atxmega32d3 (32 KB, 256 B page, no FAR) / atxmega128a3u
       (128 KB, 512 B page, FAR, USB) / atxmega256a3u (256 KB, 512 B page, FAR). `-mrelax`
       keeps the 32/64 KB parts (4 KB BOOT) within budget. HW validation pending.
-- [ ] AT90CAN128
+- [x] **AT90CAN128/64/32** (classic AVR 8-bit, on-chip Atmel CAN) REAL build with
+      avr-gcc. Reuses the atmega328p drivers VERBATIM (startup/hal/usart/gpio + FAR
+      RAMPZ SPM flash from atmega2560 for the 128 KB part, plain SPM for 64/32 KB) via
+      config/targets/avr-classic64-common.mk — a device .mk only sets part/BOOT/FAR.
+      USART blhex .text: 128=3708, 64=3620, 32=3620 B; arduino .text: 128=2796,
+      64=2748, 32=2748 B (0 warning, -Wall -Wextra). NATIVE CAN transport added:
+      src/at90can128/driver/can/driver_can_at90can.c drives the Atmel AVR CAN module
+      (CANGCON/CANGSTA/CANPAGE/CANCDMOB/CANSTMOB/CANMSG MObs, classic CAN 2.0, 11-bit,
+      polled — NOT Bosch M_CAN) behind transport_drv_t; `TRANSPORT=can` builds clean
+      (blhex .text=4016, arduino=3104 B). Bit timing 500 kbit/s @16 MHz; HW validation
+      (real bus/transceiver/sample point) pending.
 - [x] **AVR32DU32** (modern AVR Dx, USB) REAL build with **avr-gcc 15.1.0** — NVMCTRL
       flash (not SPM), modern USART0/PORT; boot region at flash bottom, app above at
       0x1000 (4 KB BOOTSIZE). Vendored avr-libc `ioavr32du32.h`. src/avr_du/. avr-gcc
