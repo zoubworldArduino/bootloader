@@ -24,7 +24,7 @@
  *    GCLK     (peripheral channel clock for SERCOM core),
  *    OSCCTRL  (OSC16M reset oscillator).
  *  Bit encodings and register offsets are identical to the SAML21 family (same IP
- *  generation, verified against src/saml21/cmsis/component/*.h); only the
+ *  generation, verified against the src/saml21/cmsis/component headers); only the
  *  peripheral base addresses (SAML11 memory map) and the SERCOM GCLK peripheral
  *  channel index differ. Build is toolchain-verified (arm-none-eabi-gcc,
  *  -mcpu=cortex-m23). Replace with the official Microchip DFP header when it can be
