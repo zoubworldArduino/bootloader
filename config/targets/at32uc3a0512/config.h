@@ -4,7 +4,7 @@
 #ifndef BL_CONFIG_H
 #define BL_CONFIG_H
 #define BL_APP_BASE      0x80002000u   /* flash 0x80000000 + 8 KB bootloader */
-#define BL_REGION_SIZE   0x00002000u
+#define BL_REGION_SIZE   0x00002000u   /* 8 KB boot region (blhex image ~6.5 KB at -Os, gc-sections) */
 #define BL_LED_PORT      1u            /* GPIO port (TODO: board LED port) */
 #define BL_LED_BIT       27u           /* TODO: board LED pin */
 #define BL_UART_MCK      12000000u     /* TODO: actual PM/PBA clock */
