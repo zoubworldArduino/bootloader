@@ -635,3 +635,16 @@ j_intègre Makefile + config/targets/*.mk (évite les conflits) et commite 1 sli
 
 Toujours non supportés (vides) : uds, isotp, mcuboot, hid. Suite host : 12 suites vertes.
 Pattern réutilisé : lib frame-oriented (init/feed(req->resp)/complete) calquée sur canopen.h.
+
+### 2026-06-27 — suite protocoles + ports MCU
+
+- mcuboot : agent stoppé à 98% budget (#) puis **repris** (SendMessage) → terminé.
+  Boot vérifié SHA-256 (header 0x96f3b83d + TLV 0x10), 10/10, 2420 B. Commit c73de42.
+- usb-hid : dernier protocole placeholder. Firmware via HID Output reports (SET_REPORT),
+  78/78, 2752 B. Commit 1c75611. → **tous les protocoles prévus sont faits**.
+- « que reste-il sur MCU MCHP ? » → réponse : PIC32CK/CZ (M33, vides), SAML11 (M23, partiel),
+  PIC32MX (MIPS, bloqué xc32). Le reste du portefeuille Microchip est buildé (95 cibles).
+- « implement SAML11 et PIC32CK dans 2 agents quand tu peux, et met à jour les md » :
+  2 agents lancés (ports MCU complets, gabarit samc21/same51 ; M23 / M33). todo.md mis à jour
+  (USB stack CDC/MSC/HID/DFU + xmodem/canopen/dfu/modbus/xcp/uds/mcuboot = done ; SAML11/PIC32CK [~]).
+  supported-mcus.md à régénérer (scripts/gen_supported_mcus.sh) au retour des agents.

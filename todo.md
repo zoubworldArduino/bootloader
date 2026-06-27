@@ -57,7 +57,7 @@
       master + hardware LINCMD break/sync/PID header per frame burst; bytes carried as the
       LIN response stream. blhex+LIN builds 3692 B; driver .text 470 B. Classic checksum
       not inserted (protocol carries its own CRC); on-bus LIN-slave interop pending (TODO).
-- [ ] CAN-FD, USB device stack (CDC/MSC/HID/DFU)
+- [x] USB device stack (CDC/MSC/HID/DFU) — done, see Personalities below. [ ] CAN-FD
 - [ ] Autoprobe across candidate pin-mux sets (Q3); multi-protocol on multiple pins (Q8)
 - [ ] `config/transports/*.h` defaults; per-target `config.h` protocol+pin list
 
@@ -72,13 +72,23 @@
       enumeration core (`usb_device.c`) on the `usbd.h` controller contract, **CDC-ACM**
       class (`cdc_acm.c`, virtual serial → `transport_drv_t`, runs samba/stk500/blhex
       over USB) and **DFU 1.1** class (`dfu.c`, `dfu-util -D` flashing via the image
-      manager). Host-tested: test_usb 12 + test_cdc 10 + test_dfu 12 checks. Personality
-      `src/app/usb_dfu/` (`usb-dfu`). Needs a per-MCU USB device-controller driver
-      (`src/<cpu>/driver/usb`) to build on a target — the stack is HW-agnostic & ready.
-- [ ] per-MCU USB controller drivers (SAMD21 USB_DEVICE, AVR Dx/AT90USB, nRF52840 USBD,
-      RA4M1, …); `uf2` (USB-MSC), `hid` (USB-HID)
-- [ ] `xmodem` (X/Y/Z), `mcuboot` (SMP)
-- [ ] CAN/serial: `uds` (ISO-TP+UDS), `canopen`, `modbus`, `xcp` — ref openblt
+      manager), **UF2** (`uf2.c`+`uf2_msc.c`, USB-MSC drag-and-drop; `usb-uf2`, 4008 B,
+      host 8/8) and **HID** (`hid.c`, firmware via HID Output reports; `usb-hid`, 2752 B,
+      host 78/78). DFU also does UPLOAD (`dfu-util -U`) + manifestation + DETACH (22/22).
+      Host-tested: test_usb 12 + test_cdc 10 + test_dfu 22 + test_uf2_msc 8 + test_hid 78.
+      Built on SAMD21 via `src/samd21/driver/usb/driver_usb_samd21.c`. Apps: usb-dfu,
+      usb-uf2, usb-hid (all build on atsamd21g18a).
+- [ ] per-MCU USB controller drivers beyond SAMD21 (AVR Dx/AT90USB, nRF52840 USBD, RA4M1, …)
+- [x] **`xmodem`** — XMODEM/CRC-16 receive engine over the transport contract; personality
+      `src/app/xmodem/` (`APP=xmodem`, SAMD21 USART, 3048 B). Host-tested 8/8.
+- [x] **`mcuboot`** — MCUboot image verification (header magic 0x96f3b83d + SHA-256 TLV,
+      compact embedded SHA-256) = verified boot; `APP=mcuboot` (SAMD21, 2420 B). Host 10/10.
+      Integrity only (asymmetric signature TLVs not checked). [ ] SMP/serial-recovery upload.
+- [x] CAN/serial personalities all done (ref openblt): **`uds`** (ISO-TP ISO 15765-2 +
+      UDS ISO 14229: 0x10/11/27/34/36/37/3E, real NRCs; `APP=uds TRANSPORT=can` on SAMC21,
+      3936 B; host ISO-TP 27/27 + UDS 25/25), **`canopen`** (CiA 302 SDO download 0x1F50/1,
+      SAMC21 CAN, 3008 B, 25/25), **`modbus`** (RTU slave FC 0x10/06/03, SAMD21, 3256 B,
+      30/30), **`xcp`** (slave PGM sequence, SAMD21, 3100 B, 34/34).
 - [x] **`blhex`** lib — Intel-HEX base + ext records (IDENTIFY/ERASE/IMAGE_CRC/GO),
       whole-image CRC-32 (`src/library/blhex/` + `hexparse`), host-tested 7/7 (#30)
 - [x] `blhex` as a selectable app personality (`src/app/blhex/`); `make APP=blhex` builds
@@ -242,11 +252,16 @@
       and transport binding ALL VERBATIM — only the flash size (2 MB vs 1 MB, via the new
       `BL_FLASH_SIZE` config macro), the CMSIS device header (MK66F18.h, BSD-3) and the
       linker MEMORY length differ. Builds 3724 B (blhex) / 3248 B (arduino), warning-free.
-- [~] **SAML11E16A** (M23, TrustZone) — PARTIAL/WIP in `src/saml11/`: startup, NVMCTRL
-      U2802 (flat-style) + PORT drivers, vendored CMSIS regs. Missing: .mk, SERCOM USART,
-      hal, app_transport, linker → not yet buildable (agent cut by session limit). M23
-      adds a new ARM core (ARMv8-M baseline). Finish next.
-- [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ (M33)
+- [~] **SAML11E16A** (M23, TrustZone, ARMv8-M baseline) — IN PROGRESS (agent 2026-06-27):
+      had startup, NVMCTRL U2802 + PORT drivers, vendored CMSIS; agent is adding SERCOM USART,
+      hal, app_transport, linker, `config/targets/atsaml11e16a.mk` → target `make
+      TARGET=atsaml11e16a APP=blhex`. Integrate + regenerate supported-mcus.md on return.
+- [~] **PIC32CK (M33, ARMv8-M mainline)** — IN PROGRESS (agent 2026-06-27): full new port
+      from scratch in `src/pic32ck/` (startup, hal, SERCOM/NVMCTRL/PORT, core_cm33 CMSIS,
+      linker, `config/targets/*.mk`); device headers via Microchip pack or minimal
+      `pic32ck_regs.h` UNVERIFIED (at32uc3 precedent). Builds with arm-none-eabi (no new
+      toolchain). Integrate + regenerate supported-mcus.md on return.
+- [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ siblings
 - [x] **RP2040 (Raspberry Pi Pico, M0+)** — new vendor (Raspberry Pi); EXTERNAL QSPI
       flash run in place (XIP @ 0x10000000). Particulars handled: 256-byte **boot2**
       stage at the flash origin (bootrom checks a CRC32 in its last 4 bytes, then jumps
