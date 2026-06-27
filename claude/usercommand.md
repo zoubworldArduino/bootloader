@@ -648,3 +648,11 @@ Pattern réutilisé : lib frame-oriented (init/feed(req->resp)/complete) calqué
   2 agents lancés (ports MCU complets, gabarit samc21/same51 ; M23 / M33). todo.md mis à jour
   (USB stack CDC/MSC/HID/DFU + xmodem/canopen/dfu/modbus/xcp/uds/mcuboot = done ; SAML11/PIC32CK [~]).
   supported-mcus.md à régénérer (scripts/gen_supported_mcus.sh) au retour des agents.
+
+- "analyse le path pour trouver xc32" : xc32 PAS dans PATH mais installe sous
+  /opt/microchip/xc32/v5.10/bin/xc32-gcc (v5.10). Repo l'invoque par chemin absolu
+  (scripts/build_xc_pic32.sh). => PIC32MX non bloque (correction de l'affirmation precedente).
+- SAML11 termine (agent) : M23, blhex 3932 B / arduino 3432 B, commit b3af4d2.
+- "tu lanceras un agent pour PIC32MX" : port ecrit mais JAMAIS compile (sous-agent gate
+  permission a l'epoque). Agent lance pour le 1er build reel via build_xc_pic32.sh + taille reelle.
+- PIC32CK (M33) toujours en cours (agent). md mis a jour (todo: SAML11 [x], PIC32MX note).

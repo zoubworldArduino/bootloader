@@ -252,10 +252,11 @@
       and transport binding ALL VERBATIM — only the flash size (2 MB vs 1 MB, via the new
       `BL_FLASH_SIZE` config macro), the CMSIS device header (MK66F18.h, BSD-3) and the
       linker MEMORY length differ. Builds 3724 B (blhex) / 3248 B (arduino), warning-free.
-- [~] **SAML11E16A** (M23, TrustZone, ARMv8-M baseline) — IN PROGRESS (agent 2026-06-27):
-      had startup, NVMCTRL U2802 + PORT drivers, vendored CMSIS; agent is adding SERCOM USART,
-      hal, app_transport, linker, `config/targets/atsaml11e16a.mk` → target `make
-      TARGET=atsaml11e16a APP=blhex`. Integrate + regenerate supported-mcus.md on return.
+- [x] **SAML11E16A** (M23, TrustZone, ARMv8-M baseline) — DONE 2026-06-27 (commit b3af4d2):
+      added HAL (NVMCTRL U2802 flash, M23 VTOR jump), SERCOM0 USART driver + app_transport,
+      OSC16M clock, bootzone linker (64K/16K, app @0x2000), self-contained
+      `config/targets/atsaml11e16a.mk` (-mcpu=cortex-m23, CMSIS core5/core_cm23). Flat device
+      header (no DFP). No root Makefile change. Build blhex 3932 B / arduino 3432 B, warning-free.
 - [~] **PIC32CK (M33, ARMv8-M mainline)** — IN PROGRESS (agent 2026-06-27): full new port
       from scratch in `src/pic32ck/` (startup, hal, SERCOM/NVMCTRL/PORT, core_cm33 CMSIS,
       linker, `config/targets/*.mk`); device headers via Microchip pack or minimal
@@ -429,6 +430,10 @@
       compile must be launched by the parent — this sub-agent was permission-gated from
       invoking xc32-gcc with the new build line (only `--version` was allowlisted), so
       tabulate the real xc32-size figures after the first run. HW validation pending.
+      UPDATE 2026-06-27: xc32 confirmed runnable (`/opt/microchip/xc32/v5.10/bin`, not in
+      PATH — invoked by absolute path). Agent running the FIRST REAL build of the MIPS port
+      via `scripts/build_xc_pic32.sh` to fix any compile errors + fill real .text size. So
+      PIC32MX is NOT toolchain-blocked — it was only permission-gated at authoring time.
 - [ ] PIC32MZ EF, PIC32MK MC, PIC32 MT (per-part configs); 80 MHz PLL clock setup; HW verify
 **PIC16 8-bit (needs XC8, separate build path):**
 - [ ] PIC16F13276/13145/17576/17146/18176, PIC16F152xx, PIC16F184xx
