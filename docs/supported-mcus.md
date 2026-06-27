@@ -102,6 +102,11 @@ vendor part number, core/ISA, the toolchain that builds it, and the real `blhex`
 | 93 | dsPIC33AK64MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | built |
 | 94 | dsPIC33AK32MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | built |
 | 95 | PIC32MX795F512L | Microchip | MIPS32 (M4K) | XC32 v5.10 (free) | 6612 |
+| 96 | AVR32DU32 | Microchip | AVR Dx (AVRxt, USB) | avr-gcc 15.1.0 | 3748 |
 
-**95 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
-AVR32DU32, PIC18F46K50, ESP32-S3, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
+**96 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
+PIC18F46K50, ESP32-S3, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
+
+> AVR32DU32: avr-gcc 15.1.0 ships no DU-family crt; linked against the crt-available
+> proxy `-mmcu=avr32da32` (same 32 KB flash / 4 KB SRAM, same Dx avrxmega3 + NVMCTRL IP),
+> with `-D__AVR32DU32__` selecting the port. blhex fits the 4 KB boot region.

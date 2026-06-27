@@ -321,10 +321,15 @@
       (128 KB, 512 B page, FAR, USB) / atxmega256a3u (256 KB, 512 B page, FAR). `-mrelax`
       keeps the 32/64 KB parts (4 KB BOOT) within budget. HW validation pending.
 - [ ] AT90CAN128
-- [~] **AVR32DU32** (modern AVR Dx, USB) WRITTEN — NVMCTRL flash (not SPM), modern
-      USART0/PORT; boot region at flash bottom (app above). Objects COMPILE clean under
-      `-mmcu=avrxmega3` (registers validated); full link needs avr-gcc ≥12 with device
-      crt (7.3.0 links empty). Vendored avr-libc `ioavr32du32.h`. src/avr_du/.
+- [x] **AVR32DU32** (modern AVR Dx, USB) REAL build with **avr-gcc 15.1.0** — NVMCTRL
+      flash (not SPM), modern USART0/PORT; boot region at flash bottom, app above at
+      0x1000 (4 KB BOOTSIZE). Vendored avr-libc `ioavr32du32.h`. src/avr_du/. avr-gcc
+      knows `-mmcu=avr32du32` (defines `__AVR_AVR32DU32__`) but ships NO DU-family crt,
+      and generic `-mmcu=avrxmega3` has no crt either (links empty ~16 B) → built against
+      the crt-available proxy **`-mmcu=avr32da32`** (same 32 KB flash / 4 KB SRAM, same Dx
+      avrxmega3 core + NVMCTRL IP), with `-D__AVR32DU32__` selecting the port. Sizes:
+      blhex text 3748 B (bss 244) / arduino text 2855 B (bss 134); 0 warning -Wall -Wextra;
+      blhex fits the 4 KB boot region (348 B spare). HW validation pending.
 - [x] **avrxmega3 48p-1 group (13 devices)** REAL build with **avr-gcc 15.1.0** — modern
       AVR, NVMCTRL self-program (not SPM). One family port src/avr_mega0/ (hal_avrxmega3.c
       + 2 flash IP variants) REUSING the avr_du USART/startup/app-transport drivers
@@ -337,8 +342,13 @@
       2955; all 13 link blhex 0 warning. HW validation pending.
 - [ ] AVR Dx/Ex: remaining packages (DD/EA/EB, other pin groups); finish AVR32DU32 link
 **AVR32 (AT32UC3 — needs avr32-gcc):**
-- [~] **AT32UC3A0512** port WRITTEN (src/at32uc3: startup/EVBA, FLASHC, USART, GPIO, hal;
-      4th ISA). ⚠️ NOT compiled — needs avr32-gcc + AVR32 ASF headers (UNVERIFIED regs).
+- [x] **AT32UC3A0512** REAL build with **avr32-gcc 4.4.7** (Atmel AVR32 GNU toolchain
+      3.4.2) via `scripts/build_avr32.sh` (4th ISA; `-mpart=uc3a0512`, NOT in the gcc
+      sweep). Compiles + links + .hex clean (-Wall -Wextra, warning-free), text=5232 B
+      (blhex), 4584 B (arduino). crt0/EVBA + device .ld auto-selected by -mpart; FLASHC/
+      USART/GPIO regs cross-checked against the UC3A datasheet (no address fixes needed).
+      ⚠️ Still HW-UNVERIFIED (no board): PM clock tree (BL_UART_MCK), USART pin peripheral
+      mux, board LED port/pin, and FLASHC page-buffer clear remain TODO.
 - [ ] AT32UC3 A1/A4/B/C/L (per-part configs); verify on real toolchain
 **PIC18 8-bit (Microchip — XC8, separate build path):**
 - [x] **PIC18F45K50** REAL build with **XC8 v3.10** (free) + local **PIC18F-K_DFP**
