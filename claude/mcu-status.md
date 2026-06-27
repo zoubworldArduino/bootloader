@@ -51,7 +51,7 @@ Swept every `config/targets/*.mk` with `make TARGET=.. APP=blhex`. Findings:
 
 ## QUEUED next (start one after another as agents free up)
 
-- [ ] **ESP32-S3** (Xtensa) — written src/esp32s3 + config, never compiled → now has xtensa 15.2.0.
+- [x] **ESP32-S3** (Xtensa) — DONE: compiles + links via scripts/build_esp32s3.sh (see FINISHED LOG).
 - [ ] **ESP32 / ESP32-S2** (Xtensa) — new per-part ports (toolchain present).
 - [ ] **PIC32CK** (M33) — src/pic32ck WRITTEN by earlier agent, **no config/targets .mk yet**
       (not wired/built). + **PIC32CZ** — src/pic32cz exists, also unwired.
@@ -79,12 +79,11 @@ Swept every `config/targets/*.mk` with `make TARGET=.. APP=blhex`. Findings:
 | 2026-06-27 | **AT90CAN128/64/32** + native CAN driver | AVR 8-bit | 3708/3620/3620 · CAN 4016 | 676db12 |
 | 2026-06-27 | **AVR32DU32** (avr-gcc 15.1.0, avr32da32 crt proxy) | AVR Dx | 3748 / 2855 | 83e1290 |
 | 2026-06-27 | **AT32UC3A0512** (avr32-gcc 4.4.7, build_avr32.sh) | AVR32 | 5232 / 4584 | 057cbea |
+| 2026-06-27 | **ESP32-S3** (xtensa-esp32s3-elf-gcc 15.2.0, build_esp32s3.sh) | Xtensa LX7 | 2164 / 1792 | (this commit) |
 
 ## VERIFIED genuinely NOT done (2026-06-27)
 
 - **PIC32CK** + **PIC32CZ** — `src/pic32ck`, `src/pic32cz` exist but have **NO config/targets
   .mk** → unwired, never built. (PIC32CK was the earlier agent's WIP; left src only.)
-- **ESP32-S3** — `src/esp32s3` + config exist but **no build script** → not buildable yet,
-  even though xtensa-esp32s3-elf-gcc 15.2.0 is now present. Needs a build_esp32s3 path.
 - **PIC18F46K50** — config present AND referenced by scripts/build_xc_pic18.sh (45K50 covers
   the family); likely buildable — re-check on next XC8 run.

@@ -460,13 +460,18 @@
 **PIC16 8-bit (needs XC8, separate build path):**
 - [ ] PIC16F13276/13145/17576/17146/18176, PIC16F152xx, PIC16F184xx
 **Xtensa (needs xtensa-esp32s3-elf-gcc + ESP-IDF):**
-- [~] **ESP32-S3** (Xtensa LX7 dual-core, USB) port WRITTEN — 7th ISA (1st Xtensa),
+- [x] **ESP32-S3** (Xtensa LX7 dual-core, USB) port — 7th ISA (1st Xtensa),
       3rd Espressif part. EXTERNAL XIP SPI flash like the ESP32-C3 (read via cache
       window real; erase/write = documented stub via ROM SPIFlash, cache-off/IRAM,
       behind -DBL_ESP32S3_HAVE_ROM_FLASH). Xtensa _start (windowed-ABI reset,
       call0 into C, leans on ROM VECBASE; APP core parked), UART0 reused from C3,
-      hal/transport contracts + shared core unchanged. ⚠️ NOT compiled — needs
-      xtensa-esp32s3-elf-gcc + ESP-IDF (both absent; UNVERIFIED regs). src/esp32s3/.
+      hal/transport contracts + shared core unchanged. ✅ NOW COMPILES + LINKS a real
+      .elf with xtensa-esp32s3-elf-gcc 15.2.0 via scripts/build_esp32s3.sh (NOT in
+      the gcc make sweep — dedicated path like build_avr32.sh). blhex .text 2164 B,
+      arduino .text 1792 B, warning-free (-Wall -Wextra), IRAM/DRAM map sane. Link
+      fix: Xtensa l32r reads literals at a NEGATIVE offset, so the linker now places
+      .init.literal ahead of _start; -lgcc resolves __bswapsi2 under -nostdlib.
+      Regs compiled as-written (still TRM-sourced, not silicon-verified). src/esp32s3/.
 - [ ] ESP32-S3: full Xtensa vector table at VECBASE; real ROM flash path; verify on HW
 - [ ] other Xtensa: ESP32, ESP32-S2 (per-part regs/cores)
 > Driver layer must abstract: VTOR vs no-VTOR, AVR SPM, NVMCTRL/EEFC/FPEC/FTFE,

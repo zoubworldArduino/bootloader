@@ -28,8 +28,14 @@ SECTIONS {
   .text : {
     . = ALIGN(4);
     _sfixed = .;
+    /* Xtensa l32r reads its literal at a NEGATIVE offset, so every literal pool
+     * MUST be placed before the code that uses it. The hand-written _start
+     * (.section .init) emits its symbol-address literals into .init.literal, so
+     * collect that pool ahead of KEEP(*(.init)). C objects built with
+     * -mtext-section-literals carry their literals interleaved inside .text.*. */
+    *(.init.literal)
     KEEP(*(.init))
-    *(.literal .literal.*)        /* Xtensa literal pools                     */
+    *(.literal .literal.*)        /* any remaining out-of-line literal pools   */
     *(.text .text.*)
     *(.rodata .rodata.*)
     . = ALIGN(4);

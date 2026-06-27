@@ -110,7 +110,14 @@ done
 bash scripts/build_xc_pic32.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MX795F512L" "MIPS32 (M4K)" "XC32 v5.10 (free)" "6612"
 
+# Espressif Xtensa LX7 port — dedicated xtensa script, outside the gcc make sweep.
+XTENSA=/home/pierre/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin
+if bash scripts/build_esp32s3.sh blhex >/dev/null 2>&1; then
+  add_xc "ESP32-S3" "Xtensa LX7" "xtensa-esp32s3-elf-gcc 15.2.0" \
+    "$($XTENSA/xtensa-esp32s3-elf-size build/esp32s3/bootloader_blhex.elf 2>/dev/null | tail -1 | awk '{print $1}')"
+fi
+
 echo >> "$OUT"
 echo "**$n buildable targets.** Written but not yet buildable (toolchain/DFP missing):" >> "$OUT"
-echo "AVR32DU32, PIC18F46K50, ESP32-S3, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064." >> "$OUT"
+echo "PIC18F46K50, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064." >> "$OUT"
 echo "wrote $OUT — $n targets"
