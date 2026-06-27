@@ -53,8 +53,11 @@ else ifeq ($(APP),modbus)
 else ifeq ($(APP),xcp)
   APP_SRCS := src/app/xcp/xcp_app.c src/library/xcp/xcp.c
   TARGET_INC += -Isrc/library/xcp
+else ifeq ($(APP),mcuboot)
+  APP_SRCS := src/app/mcuboot/mcuboot_app.c src/library/mcuboot/mcuboot.c
+  TARGET_INC += -Isrc/library/mcuboot
 else
-  $(error Unknown APP '$(APP)' — use arduino, blhex, usb-dfu, usb-uf2, xmodem, modbus or xcp)
+  $(error Unknown APP '$(APP)' — use arduino, blhex, usb-dfu, usb-uf2, xmodem, modbus, xcp or mcuboot)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)
