@@ -105,9 +105,14 @@ done
 add_xc() { n=$((n+1)); echo "| $n | $1 | Microchip | $2 | $3 | $4 |" >> "$OUT"; }
 bash scripts/build_xc_pic18.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC18F45K50" "PIC18 8-bit" "XC8 v3.10 (free)" "$(grep -h '' build/pic18f45k50/*.hex >/dev/null 2>&1; echo '6898 (prog)')"
-for p in PIC16F18446 PIC16F13145 PIC16F17146 PIC16F18176 PIC16F15244; do
+for p in PIC16F18446 PIC16F13145 PIC16F17146 PIC16F18176 PIC16F15244 PIC16F19176 \
+         PIC16F1459 PIC16LF19176 PIC16F1619 PIC16F1719; do
   bash scripts/build_xc_pic16.sh blhex "$p" >/dev/null 2>&1 && \
-    add_xc "$p" "PIC16F1 enhanced mid-range" "XC8 v3.10 (free)" "3837 (prog words)"
+    add_xc "$p" "PIC16F1 enhanced mid-range" "XC8 v3.10 (free)" "~3838 (prog words)"
+done
+for d in 33CH512MP505 33CH128MP506 33CH128MP508; do
+  bash scripts/build_xc_dspic.sh blhex "$d" >/dev/null 2>&1 && \
+    add_xc "dsPIC$d" "dsPIC 16-bit DSC" "XC16 v2.10 (free)" "4218 (prog)"
 done
 bash scripts/build_xc_dspic.sh blhex >/dev/null 2>&1 && \
   add_xc "dsPIC33CH512MP508" "dsPIC 16-bit DSC" "XC16 v2.10 (free)" "4218 (prog)"
@@ -119,8 +124,12 @@ bash scripts/build_xc_pic32.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MX795F512L" "MIPS32 (M4K)" "XC32 v5.10 (free)" "6612"
 bash scripts/build_xc_pic32mz.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MZ2048EFH100" "MIPS32 microAptiv" "XC32 v5.10 (free)" "8612 (prog)"
+bash scripts/build_xc_pic32mz.sh blhex 32MZ2064DAH169 >/dev/null 2>&1 && \
+  add_xc "PIC32MZ2064DAH169" "MIPS32 microAptiv (DA)" "XC32 v5.10 (free)" "8612 (prog)"
 bash scripts/build_xc_pic32mk.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MK1024MCF064" "MIPS32 microAptiv" "XC32 v5.10 (free)" "7240 (prog)"
+bash scripts/build_xc_pic32mk.sh blhex 32MK1024GPK064 >/dev/null 2>&1 && \
+  add_xc "PIC32MK1024GPK064" "MIPS32 microAptiv (GP)" "XC32 v5.10 (free)" "7332 (prog)"
 
 # Espressif Xtensa LX7 port — dedicated xtensa script, outside the gcc make sweep.
 XTENSA=/home/pierre/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin
