@@ -57,6 +57,8 @@
 #  include "avr32du32.h"         /* modern AVR Dx (AVRxt, USB); shim predates avr-libc */
 #elif defined(__AVR__)
 #  include <avr/io.h>            /* 8-bit AVR (different ISA: Harvard, no VTOR) */
+#elif defined(__ESP32__)
+#  include "esp32_regs.h"        /* Espressif Xtensa LX6 dual-core (original ESP32), external XIP SPI flash (NOT RISC-V) */
 #elif defined(__ESP32C3__)
 #  include "esp32c3_regs.h"      /* Espressif RISC-V RV32IMC, external XIP SPI flash */
 #elif defined(__ESP32S3__)

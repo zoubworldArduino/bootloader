@@ -108,8 +108,9 @@ vendor part number, core/ISA, the toolchain that builds it, and the real `blhex`
 | 99 | PIC32CZ8110CA80208 | Microchip | Cortex-M33 (ARMv8-M mainline) | arm-none-eabi-gcc 13.2.1 | 3664 |
 | 100 | PIC32CM1216MC00048 | Microchip | Cortex-M0+ (ARMv6-M) | arm-none-eabi-gcc 13.2.1 | 3512 |
 | 101 | PIC32CM5164LS00048 | Microchip | Cortex-M23 (ARMv8-M baseline) | arm-none-eabi-gcc 13.2.1 | 3932 |
+| 102 | ESP32 | Espressif | Xtensa LX6 | xtensa-esp32-elf-gcc 15.2.0 | 2160 |
 
-**101 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
+**102 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
 PIC18F46K50, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
 
 > PIC32CK / PIC32CZ (1st Cortex-M33 / ARMv8-M mainline ports) build in the normal
@@ -127,6 +128,15 @@ PIC18F46K50, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
 > NVMCTRL with plausible placeholder register base addresses (COMPILE+LINK verified
 > warning-free, not silicon-validated). Build in the normal `make TARGET=… APP=blhex`
 > gcc sweep.
+
+> ESP32 (original, Xtensa LX6 single-PRO-core in the bootloader) builds directly with
+> `make TARGET=esp32` — the target `.mk` embeds the absolute `xtensa-esp32-elf-` CROSS
+> prefix, so it runs outside the default-PATH gcc sweep. Bare metal: our own `_start`
+> leaning on the ROM-installed VECBASE; flash read is REAL (XIP memory-mapped), while
+> the SPI-flash erase/write path is an honest stub unless `-DBL_ESP32_HAVE_ROM_FLASH`
+> (needs esp-idf `esp32.rom.ld` for the `esp_rom_spiflash_*` symbols). Register bases
+> are clean-room TRM placeholders (COMPILE+LINK verified warning-free, not silicon-
+> validated). The 64 KB `.bss` is the NOLOAD stack region, not real RAM use.
 
 > ESP32-S3 (1st Xtensa ISA) builds via `scripts/build_esp32s3.sh` (dedicated xtensa
 > path, outside the gcc `make` sweep — like the AVR32 and Microchip XC ports). Bare

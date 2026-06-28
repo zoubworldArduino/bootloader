@@ -92,7 +92,7 @@ n=0
 for mk in $(ls config/targets/*.mk | grep -vE 'common' | sort); do
   t=$(basename "$mk" .mk)
   # skip the written-only / XC-script targets handled below
-  case "$t" in esp32s3|avr32du32|pic18f46k50|dspic33ch|dspic33ak|pic32mx795|pic18f45k50) continue;; esac
+  case "$t" in esp32|esp32s3|avr32du32|pic18f46k50|dspic33ch|dspic33ak|pic32mx795|pic18f45k50) continue;; esac
   res=$(build_gcc "$t")
   [ -z "$res" ] && continue
   n=$((n+1))
@@ -118,6 +118,11 @@ XTENSA=/home/pierre/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-e
 if bash scripts/build_esp32s3.sh blhex >/dev/null 2>&1; then
   add_xc "ESP32-S3" "Xtensa LX7" "xtensa-esp32s3-elf-gcc 15.2.0" \
     "$($XTENSA/xtensa-esp32s3-elf-size build/esp32s3/bootloader_blhex.elf 2>/dev/null | tail -1 | awk '{print $1}')"
+fi
+# Espressif Xtensa LX6 (original ESP32) — target .mk embeds the absolute CROSS prefix.
+if make TARGET=esp32 APP=blhex >/dev/null 2>&1; then
+  add_xc "ESP32" "Xtensa LX6" "xtensa-esp32-elf-gcc 15.2.0" \
+    "$($XTENSA/xtensa-esp32-elf-size build/esp32/bootloader_blhex.elf 2>/dev/null | tail -1 | awk '{print $1}')"
 fi
 
 echo >> "$OUT"
