@@ -18,7 +18,7 @@ run() { # <label> <cmd...>
 }
 
 run "PIC18F45K50 (XC8)"          bash scripts/build_xc_pic18.sh blhex
-for p in PIC16F18446 PIC16F13145 PIC16F17146 PIC16F18176 PIC16F15244; do
+for p in PIC16F18446 PIC16F13145 PIC16F17146 PIC16F18176 PIC16F15244 PIC16F19176; do
   run "$p (XC8)"                 bash scripts/build_xc_pic16.sh blhex "$p"
 done
 run "dsPIC33CH512MP508 (XC16)"   bash scripts/build_xc_dspic.sh blhex
