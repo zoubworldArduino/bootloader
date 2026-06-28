@@ -17,3 +17,7 @@ extern/
 
 # agent worktrees (git worktree dirs, never commit)
 .claude/worktrees/
+
+# install/: machine-specific toolchain symlinks (keep only the README)
+/install/*
+!/install/README.md

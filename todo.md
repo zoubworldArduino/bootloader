@@ -48,6 +48,21 @@ verify the XC sweep, commit one slice/family.
 - [ ] **6. PIC24F/H/E** — FJ GA/GB/DA, HJ GP, EP GP → new `src/pic24` (XC16, dsPIC33-like flow)
 - [ ] **7. PIC16 TQFP-64** (LAST) — 19195/96/97 (+LF), 1946/1947, 1938/1939, 18875/76/77 (reuse `src/pic16`; 193x/194x use APFCON not full PPS)
 
+### Build system / toolchain autodetection (Pierre 2026-06-28)
+- [ ] Add an **autoconf / automake / CMake** layer that **auto-detects the installed
+      compiler suites** and feeds them to `make` (replace the hand-maintained absolute
+      paths in `config/targets/*.mk` + `scripts/build_xc_*.sh`). Probe order: PATH →
+      `./install/<tool>/bin` → `/opt` → `$HOME` known roots. Emit a `config.mk` (or CMake
+      toolchain files) the Makefile includes; degrade gracefully when a suite is absent
+      (skip those targets, like `build_core.sh` already does).
+- [~] **`./install/`** — single directory gathering, as symlinks, BOTH the toolchain
+      **installer archives** (in the VirtualBox share `/shared/`: arm-gnu, avr8 ×2,
+      `MPLABX-v6.30`, `xc32-v5.10`, xc8 ×2, xc-dsc ×2, crosstool-source — ~3.5 GB) AND the
+      already-**installed** suite roots (`/opt/{arm,avr8,microchip}`, `$HOME` arm-gnu/avr8/
+      avr32/.espressif/esp-idf, `/usr`). Built by `scripts/link_toolchains.sh` (idempotent).
+      Feeds the autodetection above + a reproducible reinstall. Symlinks are machine-specific
+      → gitignored; the script + `install/README.md` inventory are tracked.
+
 ### Finish the SAMD20 slice
 - [ ] SAM-BA **binary S/R** bulk transfer (real upload), not just word writes
 - [ ] Build BL in **app area** (boot2nd) + a **basic UART test app** `test/app_uart/` (#36)
