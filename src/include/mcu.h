@@ -80,8 +80,12 @@
 #  include "pic32mx_regs.h"      /* Microchip PIC32MX795F512L (MIPS32 M4K — new ISA: MIPS32), NVMCON flash, UART1; XC32: <xc.h> */
 #elif defined(__PIC32CM1216MC00048__) || defined(__PIC32CM_MC__)
 #  include "pic32cm_mc_regs.h"   /* Microchip PIC32CM1216MC00048 (Cortex-M0+, ARMv6-M, motor-control); hand-written FLAT header (no DFP), SAMC21-gen SERCOM + U2207-style row-erase NVMCTRL; shared src/pic32cm flat drivers */
+#elif defined(__PIC32CM6408PL10032__) || defined(__PIC32CM_PL__)
+#  include "pic32cm_mc_regs.h"   /* Microchip PIC32CM6408PL10032 (Cortex-M0+, ARMv6-M, PL10 general-purpose); same SAMC21-gen IP as the MC sibling — reuses pic32cm_mc_regs.h + shared src/pic32cm flat drivers (64 KB flash / 8 KB SRAM) */
 #elif defined(__PIC32CM5164LS00048__) || defined(__PIC32CM_LS__)
 #  include "pic32cm_ls_regs.h"   /* Microchip PIC32CM5164LS00048 (Cortex-M23, ARMv8-M baseline, TrustZone); hand-written FLAT header (no DFP), SAML-gen SERCOM + U2802-style row-erase NVMCTRL; shared src/pic32cm flat drivers */
+#elif defined(__PIC32CM1216LE00048__) || defined(__PIC32CM_LE__)
+#  include "pic32cm_ls_regs.h"   /* Microchip PIC32CM1216LE00048 (Cortex-M23, ARMv8-M baseline, TrustZone); same SAML-gen IP as the LS sibling — reuses pic32cm_ls_regs.h + shared src/pic32cm flat drivers (128 KB flash / 16 KB SRAM, 48-pin) */
 #elif defined(__PIC32CK2051SG01100__) || defined(__PIC32CK__)
 #  include "pic32ck_regs.h"      /* Microchip PIC32CK2051SG01100 (Cortex-M33, ARMv8-M mainline, TrustZone); hand-written FLAT header (no DFP), SAME51-gen SERCOM + U2409-style block-erase NVMCTRL */
 #elif defined(__PIC32CZ8110CA80208__) || defined(__PIC32CZ__)
