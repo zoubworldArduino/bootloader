@@ -71,7 +71,7 @@
 #  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain. 45K50 = DFP-present sibling of 46K50, identical IP; header is part-agnostic under <xc.h> */
 #elif defined(__PIC16F18446__) || defined(__PIC16F13145__) || defined(__PIC16F17146__) || \
       defined(__PIC16F18176__) || defined(__PIC16F15244__) || defined(__PIC16F19176__) || \
-      defined(__PIC16F1459__)
+      defined(__PIC16F1459__) || defined(__PIC16LF19176__)
 #  include "pic16f1_regs.h"      /* Microchip PIC16F1xxxx enhanced mid-range (8-bit, 14-bit program word): NVMCON row-erase/LWLO self-program, EUSART1 (RC1STA/TX1STA/SP1BRGL), PPS pin-mux — XC8 toolchain; header is part-agnostic under <xc.h> with a per-part UART-flag/PPS switch */
 #elif defined(__dsPIC33CH__) || defined(__dsPIC33CH512MP508__)
 #  include "dspic33ch_regs.h"    /* Microchip 16-bit DSC (6th ISA family: dsPIC), NVMCON flash; XC16: <xc.h> */

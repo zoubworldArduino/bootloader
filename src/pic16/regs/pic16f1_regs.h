@@ -83,7 +83,7 @@
 #  define PIC16_UART_RCIF    0x10u
 #  define PIC16_UART_TXIF    0x08u
 #  define PIC16_UART_TX1_SRC 0x05u   /* RC6PPS <- TX1 (EDC ppsval) */
-#elif defined(__PIC16F19176__)
+#elif defined(__PIC16F19176__) || defined(__PIC16LF19176__)
 #  define PIC16_UART_PIR     PIR3
 #  define PIC16_UART_RCIF    0x20u
 #  define PIC16_UART_TXIF    0x10u
