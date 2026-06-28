@@ -31,6 +31,23 @@
 
 ## 🔧 IN PROGRESS / NEXT
 
+### Agent pipeline — broad MCU coverage (Pierre 2026-06-28, SERIALIZED: 1 agent at a time)
+Each item = one sub-agent that reuses/extends an existing port; skip+report parts
+< blhex size or with no installed DFP. Trigger the chain when the running PIC18
+K40/K42/Q10/Q43 agent finishes. After integrating each: add `build_xc.sh` run-lines,
+verify the XC sweep, commit one slice/family.
+
+- [~] **PIC18 K40/K42/Q10/Q43** (NVMCON-engine generalization of `src/pic18`) — agent RUNNING
+- [ ] **0. integrate + commit** PIC16F-7-families (done: 1708/1718/1768/18326/18444/18877/19197) + the PIC18 K-series result
+- [ ] **0b. update the .md** — regen `docs/supported-mcus.md` + re-run `scripts/gen_pinout_md.py` (no concurrent XC agent — xclm/build dir contention)
+- [ ] **1. PIC16F big list (~60)** — 1454/1455/1459/1503/1507/1508/1509/1516/1517/1526/1527/15213/15214/15223/15224/15313/15323/15324/15344/15345/15354/15355/1574/1575/1614/1615/1704/1705/1708/1709/1713/1716/1717/1764/1765/1768/1769/1773/1776/1777/18313/18323/18324/18325/18326/18344/18345/18346/18424/18425/18444/18445/18446/18854/18855/18857/18875/18876/18877/19155/19156/19175/19176/19185/19186 (reuse `src/pic16`; skip <4 KW)
+- [ ] **2. PIC32MX 1xx/2xx + PIC32CM** — MX110/120/130/150/170 F0xx-F256B, MX210/220/230/250/270; PIC32CM5164/1216/2532 (only the not-yet-covered variants)
+- [ ] **3. PIC18 high-pin** — K22/K40/K80/K90 (PIC18F65/66/67xx), J10/J50, legacy 6410/6520/6525/6620/6621/6622/6720/6722/8520/8620/8720 (~31; TBLPTR/EECON classic + NVMCON for K40 + J-series flash)
+- [ ] **4. dsPIC33F/E/C** — 33FJ GP/MC706, 33EP MU/GP/MC806/506 (new `src/dspic33f`/`src/dspic33e`), 33CK64MP/MC10x + 33CH64/128MP202 (extend `src/dspic33ch`)
+- [ ] **5. PIC32MM/MX/MZ** — PIC32MM 0064/0128/0256GPM064 (new microMIPS `src/pic32mm`), PIC32MX 3xx-7xx F0xx-F512 (reuse `src/pic32mx`), PIC32MZ 1024 EFG/EFH/EFM064 (reuse `src/pic32mz`)
+- [ ] **6. PIC24F/H/E** — FJ GA/GB/DA, HJ GP, EP GP → new `src/pic24` (XC16, dsPIC33-like flow)
+- [ ] **7. PIC16 TQFP-64** (LAST) — 19195/96/97 (+LF), 1946/1947, 1938/1939, 18875/76/77 (reuse `src/pic16`; 193x/194x use APFCON not full PPS)
+
 ### Finish the SAMD20 slice
 - [ ] SAM-BA **binary S/R** bulk transfer (real upload), not just word writes
 - [ ] Build BL in **app area** (boot2nd) + a **basic UART test app** `test/app_uart/` (#36)
