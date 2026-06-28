@@ -31,7 +31,7 @@ core_of() {
     atsamd20*|atsamd21*|atsamc21*|atsaml21*|atsaml22*|rp2040|pic32cm1216mc*|pic32cm6408pl*) echo cortex-m0plus;;
     atsaml11*|pic32cm5164ls*|pic32cm1216le*)                                                echo cortex-m23;;
     atsam3x*|stm32f1*|efm32*)                                                               echo cortex-m3;;
-    atsame51*|atsame53*|atsame54*|stm32f4*|stm32g4*|mk64*|mk66*|nrf52840|ra4m1|tm4c123*)    echo cortex-m4;;
+    atsame51*|atsame53*|atsame54*|stm32f4*|stm32g4*|mk64*|mk66*|nrf52840|ra4m1|tm4c123*|pic32cx*) echo cortex-m4;;
     samv71*)                                                                                echo cortex-m7;;
     pic32ck*|pic32cz*)                                                                       echo cortex-m33;;
     atmega809|atmega1609|atmega3209|atmega4809|avr*da*|avr*db*|avr32du*)                     echo avrxt;;

@@ -18,11 +18,16 @@ run() { # <label> <cmd...>
 }
 
 run "PIC18F45K50 (XC8)"          bash scripts/build_xc_pic18.sh blhex
+for p in PIC16F18446 PIC16F13145 PIC16F17146 PIC16F18176 PIC16F15244; do
+  run "$p (XC8)"                 bash scripts/build_xc_pic16.sh blhex "$p"
+done
 run "dsPIC33CH512MP508 (XC16)"   bash scripts/build_xc_dspic.sh blhex
 for d in 33AK512MC206 33AK256MC206 33AK512MC205 33AK128MC106 33AK64MC106 33AK32MC106; do
   run "dsPIC$d (XC-DSC)"         bash scripts/build_xc_dspic33ak.sh blhex "$d"
 done
 run "PIC32MX795F512L (XC32)"     bash scripts/build_xc_pic32.sh blhex
+run "PIC32MZ2048EFH100 (XC32)"   bash scripts/build_xc_pic32mz.sh blhex
+run "PIC32MK1024MCF064 (XC32)"   bash scripts/build_xc_pic32mk.sh blhex
 
 echo "  -- XC free-mode: $fail failed"
 exit "$fail"

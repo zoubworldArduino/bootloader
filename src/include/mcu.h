@@ -69,6 +69,9 @@
 #  include "gd32vf103.h"         /* RISC-V RV32IMAC (5th ISA: Bumblebee/Nuclei core) */
 #elif defined(__PIC18F46K50__) || defined(_18F46K50) || defined(__PIC18F45K50__) || defined(_18F45K50)
 #  include "pic18f46k50_regs.h"  /* Microchip PIC18 (8-bit Harvard): table-engine flash, EECON, EUSART — XC8 toolchain. 45K50 = DFP-present sibling of 46K50, identical IP; header is part-agnostic under <xc.h> */
+#elif defined(__PIC16F18446__) || defined(__PIC16F13145__) || defined(__PIC16F17146__) || \
+      defined(__PIC16F18176__) || defined(__PIC16F15244__)
+#  include "pic16f1_regs.h"      /* Microchip PIC16F1xxxx enhanced mid-range (8-bit, 14-bit program word): NVMCON row-erase/LWLO self-program, EUSART1 (RC1STA/TX1STA/SP1BRGL), PPS pin-mux — XC8 toolchain; header is part-agnostic under <xc.h> with a per-part UART-flag/PPS switch */
 #elif defined(__dsPIC33CH__) || defined(__dsPIC33CH512MP508__)
 #  include "dspic33ch_regs.h"    /* Microchip 16-bit DSC (6th ISA family: dsPIC), NVMCON flash; XC16: <xc.h> */
 #elif defined(__dsPIC33AK512MC206__) || defined(__dsPIC33AK512MC506__) || \
@@ -78,6 +81,10 @@
 #  include "dspic33ak_regs.h"    /* Microchip dsPIC33A core (NEW gen, distinct from 33CH): 32-bit SFRs, flat 24-bit flash, new UART block; REAL build with XC-DSC v3.31.01 + <xc.h> */
 #elif defined(__PIC32MX__) || defined(__PIC32MX795F512L__) || defined(__32MX795F512L__)
 #  include "pic32mx_regs.h"      /* Microchip PIC32MX795F512L (MIPS32 M4K — new ISA: MIPS32), NVMCON flash, UART1; XC32: <xc.h> */
+#elif defined(__PIC32MZ__) || defined(__PIC32MZ2048EFH100__) || defined(__32MZ2048EFH100__)
+#  include "pic32mz_regs.h"      /* Microchip PIC32MZ2048EFH100 (MIPS32 microAptiv/M-class), 2 MB NVMCON flash (ROW 2 KB / PAGE 16 KB), PPS-remappable UART1; XC32: <xc.h> */
+#elif defined(__PIC32MK__) || defined(__PIC32MK1024MCF064__) || defined(__32MK1024MCF064__)
+#  include "pic32mk_regs.h"      /* Microchip PIC32MK1024MCF064 (MIPS32 microAptiv/M-class, motor-control), 1 MB NVMCON flash (ROW 512 B / PAGE 4 KB), PPS-remappable UART1; XC32: <xc.h> */
 #elif defined(__PIC32CM1216MC00048__) || defined(__PIC32CM_MC__)
 #  include "pic32cm_mc_regs.h"   /* Microchip PIC32CM1216MC00048 (Cortex-M0+, ARMv6-M, motor-control); hand-written FLAT header (no DFP), SAMC21-gen SERCOM + U2207-style row-erase NVMCTRL; shared src/pic32cm flat drivers */
 #elif defined(__PIC32CM6408PL10032__) || defined(__PIC32CM_PL__)
@@ -90,6 +97,8 @@
 #  include "pic32ck_regs.h"      /* Microchip PIC32CK2051SG01100 (Cortex-M33, ARMv8-M mainline, TrustZone); hand-written FLAT header (no DFP), SAME51-gen SERCOM + U2409-style block-erase NVMCTRL */
 #elif defined(__PIC32CZ8110CA80208__) || defined(__PIC32CZ__)
 #  include "pic32cz_regs.h"      /* Microchip PIC32CZ8110CA80208 (Cortex-M33, ARMv8-M mainline, TrustZone); hand-written FLAT header (no DFP), SAME51-gen SERCOM + U2409-style block-erase NVMCTRL; 8 MB flash sibling of PIC32CK */
+#elif defined(__PIC32CX1025SG61100__) || defined(__PIC32CX1025SG61128__) || defined(__PIC32CX_SG__)
+#  include "pic32cx_sg_regs.h"   /* Microchip PIC32CX-SG61 (PIC32CX1025SG61100 100-pin / SG61128 128-pin; Cortex-M4F, ARMv7E-M); hand-written FLAT header with REAL bases/memory-map from the installed PIC32CX-SG61_DFP, SAME54-gen SERCOM + U2409-style block-erase NVMCTRL; 1 MB flash / 256 KB SRAM; M4F sibling of the PIC32CK/PIC32CZ M33 ports */
 #else
 #  error "mcu.h: no part defined (e.g. -D__SAMD20J18__, -D__SAMD21G18A__, or -mmcu=...)"
 #endif

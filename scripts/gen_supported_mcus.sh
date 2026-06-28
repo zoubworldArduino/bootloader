@@ -32,8 +32,9 @@ classify() {
     atsame51*|atsame53*|atsame54*) echo "Microchip (Atmel)|Cortex-M4F SAME5x";;
     atsam3x*) echo "Microchip (Atmel)|Cortex-M3";;
     samv71*) echo "Microchip (Atmel)|Cortex-M7";;
-    pic32cm*mc*) echo "Microchip|Cortex-M0+ (ARMv6-M)";;
+    pic32cm*mc*|pic32cm*pl*) echo "Microchip|Cortex-M0+ (ARMv6-M)";;
     pic32cm*ls*|pic32cm*le*) echo "Microchip|Cortex-M23 (ARMv8-M baseline)";;
+    pic32cx*) echo "Microchip|Cortex-M4F (PIC32CX-SG)";;
     pic32ck*|pic32cz*) echo "Microchip|Cortex-M33 (ARMv8-M mainline)";;
     stm32f4*) echo "STMicroelectronics|Cortex-M4 (F4)";;
     stm32f1*) echo "STMicroelectronics|Cortex-M3 (F1)";;
@@ -104,6 +105,10 @@ done
 add_xc() { n=$((n+1)); echo "| $n | $1 | Microchip | $2 | $3 | $4 |" >> "$OUT"; }
 bash scripts/build_xc_pic18.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC18F45K50" "PIC18 8-bit" "XC8 v3.10 (free)" "$(grep -h '' build/pic18f45k50/*.hex >/dev/null 2>&1; echo '6898 (prog)')"
+for p in PIC16F18446 PIC16F13145 PIC16F17146 PIC16F18176 PIC16F15244; do
+  bash scripts/build_xc_pic16.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "$p" "PIC16F1 enhanced mid-range" "XC8 v3.10 (free)" "3837 (prog words)"
+done
 bash scripts/build_xc_dspic.sh blhex >/dev/null 2>&1 && \
   add_xc "dsPIC33CH512MP508" "dsPIC 16-bit DSC" "XC16 v2.10 (free)" "4218 (prog)"
 for d in 33AK512MC206 33AK256MC206 33AK512MC205 33AK128MC106 33AK64MC106 33AK32MC106; do
@@ -112,6 +117,10 @@ for d in 33AK512MC206 33AK256MC206 33AK512MC205 33AK128MC106 33AK64MC106 33AK32M
 done
 bash scripts/build_xc_pic32.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MX795F512L" "MIPS32 (M4K)" "XC32 v5.10 (free)" "6612"
+bash scripts/build_xc_pic32mz.sh blhex >/dev/null 2>&1 && \
+  add_xc "PIC32MZ2048EFH100" "MIPS32 microAptiv" "XC32 v5.10 (free)" "8612 (prog)"
+bash scripts/build_xc_pic32mk.sh blhex >/dev/null 2>&1 && \
+  add_xc "PIC32MK1024MCF064" "MIPS32 microAptiv" "XC32 v5.10 (free)" "7240 (prog)"
 
 # Espressif Xtensa LX7 port — dedicated xtensa script, outside the gcc make sweep.
 XTENSA=/home/pierre/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin
