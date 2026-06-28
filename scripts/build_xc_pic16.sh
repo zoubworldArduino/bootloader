@@ -27,9 +27,17 @@ cd "$(dirname "$0")/.."
 
 XC8=/opt/microchip/xc8/v3.10/bin
 CC=$XC8/xc8-cc
-DFP=/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16F1xxxx_DFP/1.29.444/xc8
 APP=${1:-blhex}
 PART=${2:-PIC16F18446}
+
+# Pick the DFP that actually carries this part: the 5-digit PIC16F1xxxx parts live in
+# PIC16F1xxxx_DFP, the older 4-digit PIC16F1 / PIC12F1 parts in PIC12-16F1xxx_DFP.
+PK=/opt/microchip/mplabx/v6.30/packs/Microchip
+DFP_5=$PK/PIC16F1xxxx_DFP/1.29.444
+DFP_4=$PK/PIC12-16F1xxx_DFP/1.8.254
+if   [ -f "$DFP_5/edc/$PART.PIC" ]; then DFP=$DFP_5/xc8
+elif [ -f "$DFP_4/edc/$PART.PIC" ]; then DFP=$DFP_4/xc8
+else echo "no installed DFP carries $PART" >&2; exit 1; fi
 
 # -mcpu takes the bare part number (no "PIC"); the config dir is the lower-case part.
 MCPU=${PART#PIC}

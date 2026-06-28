@@ -88,12 +88,39 @@
 #  define PIC16_UART_RCIF    0x20u
 #  define PIC16_UART_TXIF    0x10u
 #  define PIC16_UART_TX1_SRC 0x0Du   /* RC6PPS <- TX1 (EDC ppsval) */
+#elif defined(__PIC16F1459__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x00u   /* no PPS — fixed EUSART pins (config sets them) */
+#  define PIC16_NVM_PMCON            /* older PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_NO1           /* single-EUSART: SFRs have no "1" suffix (RCREG…) */
 #else
 #  error "pic16f1_regs.h: unknown PIC16F1 part (define -D__PIC16F18446__ etc.)"
 #endif
 
 #if defined(BL_XC8)
 #  include <xc.h>
+/* Older PIC16F1 sub-families name two SFR groups differently; alias them onto the
+ * canonical names the drivers use, so driver_flash_pic16.c / driver_eusart_pic16.c
+ * compile unchanged. (The bit positions are identical across the variants.) */
+#  if defined(PIC16_NVM_PMCON)   /* self-program controller is PMCON1/2 + PMADR/PMDAT */
+#    define NVMADRL  PMADRL
+#    define NVMADRH  PMADRH
+#    define NVMDATL  PMDATL
+#    define NVMDATH  PMDATH
+#    define NVMCON1  PMCON1
+#    define NVMCON2  PMCON2
+#  endif
+#  if defined(PIC16_EUSART_NO1)  /* single-EUSART parts: no "1" suffix on the SFRs */
+#    define RC1REG   RCREG
+#    define TX1REG   TXREG
+#    define RC1STA   RCSTA
+#    define TX1STA   TXSTA
+#    define SP1BRGL  SPBRGL
+#    define SP1BRGH  SPBRGH
+#    define BAUD1CON BAUDCON
+#  endif
 #else  /* ---- minimal placeholder (no XC8): PIC16F18446 SFR address aliases -------- */
 
 #define PIC16_SFR8(addr)   (*(volatile uint8_t *)(uintptr_t)(addr))

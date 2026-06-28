@@ -15,17 +15,25 @@
 #include "config.h"
 #include "driver_eusart_pic16.h"
 
+/* Default pin setup: TX=RC6, RX=RC7 routed through PPS. Parts without a PPS matrix
+ * (older PIC16F1, fixed/APFCON EUSART pins) override BL_UART_PIN_SETUP in their
+ * config.h to drive the correct fixed pins instead. */
+#ifndef BL_UART_PIN_SETUP
+#  define BL_UART_PIN_SETUP() do {                       \
+       ANSELC &= (uint8_t)~((1u << 6) | (1u << 7));      \
+       TRISC  |= (uint8_t)(1u << 7);   /* RX (RC7) in  */\
+       TRISC  &= (uint8_t)~(1u << 6);  /* TX (RC6) out */\
+       RX1PPS  = 0x17u;                /* RC7 -> RX1   */\
+       RC6PPS  = PIC16_UART_TX1_SRC;   /* RC6 <- TX1   */\
+     } while (0)
+#endif
+
 static bl_status_t e_init(const transport_cfg_t *cfg)
 {
     uint32_t baud = cfg->bitrate ? cfg->bitrate : BL_UART_BAUD;
     uint16_t div  = (uint16_t)((BL_UART_FOSC / (4u * baud)) - 1u);   /* BRG16+BRGH */
 
-    /* Make RC6/RC7 digital, set directions; PPS routes the EUSART to them. */
-    ANSELC &= (uint8_t)~((1u << 6) | (1u << 7));
-    TRISC  |= (uint8_t)(1u << 7);            /* RX (RC7) input  */
-    TRISC  &= (uint8_t)~(1u << 6);           /* TX (RC6) output */
-    RX1PPS  = 0x17u;                         /* RC7 -> EUSART RX1 input  */
-    RC6PPS  = PIC16_UART_TX1_SRC;            /* RC6 <- EUSART TX1 output */
+    BL_UART_PIN_SETUP();
 
     BAUD1CON = BAUDCON_BRG16;
     SP1BRGL  = (uint8_t)(div & 0xFFu);
