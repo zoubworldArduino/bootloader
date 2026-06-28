@@ -2,17 +2,27 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
 #
-# Real build of the PIC32MZ2048EFH100 (MIPS32 microAptiv / M-class core) bootloader
-# with Microchip XC32. XC32 has a gcc-like CLI but a Microchip device flow
-# (-mprocessor + -mdfp pulls the device .ld automatically), so this MIPS32 port is NOT
-# in the gcc `make TARGET=` sweep; this is its dedicated build path (same pattern as
+# Real build of a PIC32MZ-family (MIPS32 microAptiv / M-class core) bootloader with
+# Microchip XC32. XC32 has a gcc-like CLI but a Microchip device flow (-mprocessor +
+# -mdfp pulls the device .ld automatically), so this MIPS32 port is NOT in the gcc
+# `make TARGET=` sweep; this is its dedicated build path (same pattern as
 # scripts/build_xc_pic32.sh).
 #
 #   - compiler: XC32 v5.10 in FREE-licence mode (/opt/microchip/xc32/v5.10).
-#   - device pack (DFP): supplies <xc.h>, the p32MZ2048EFH100 startup + linker script.
+#   - device pack (DFP): supplies <xc.h>, the device startup + linker script.
 #   - the device .ld (crt0 + MIPS reset vector at boot flash 0xBFC00000) is chosen
 #     automatically by -mprocessor/-mdfp; no explicit -Wl,--script needed.
-# Usage: scripts/build_xc_pic32mz.sh [APP]   (APP = blhex | arduino, default blhex)
+#
+# All PIC32MZ siblings share the src/pic32mz drivers (NVMCON/NVMKEY flash + PPS UART1);
+# only the regs header geometry (selected in mcu.h via the XC32-predefined part macro),
+# config.h and the DFP differ. Supported PARTs:
+#   32MZ2048EFH100  PIC32MZ-EF (default)  2 MB @0x9D000000, ROW 2K/PAGE 16K
+#   32MZ2064DAH169  PIC32MZ-DA (graphics) 2 MB @0x9D000000, ROW 2K/PAGE 16K
+#   32MZ1025W104132 PIC32MZ-W  (Wi-Fi)    1 MB @0x90000000, ROW 1K/PAGE 4K
+#
+# Usage: scripts/build_xc_pic32mz.sh [APP] [PART]
+#        APP  = blhex | arduino       (default blhex)
+#        PART = 32MZ2048EFH100 | 32MZ2064DAH169 | 32MZ1025W104132 (default EF)
 set -e
 cd "$(dirname "$0")/.."
 
@@ -20,15 +30,22 @@ XC32=/opt/microchip/xc32/v5.10/bin
 CC=$XC32/xc32-gcc
 BIN2HEX=$XC32/xc32-bin2hex
 SIZE=$XC32/xc32-size
-MPROC=32MZ2048EFH100
-DFP=/opt/microchip/mplabx/v6.30/packs/Microchip/PIC32MZ-EF_DFP/1.5.173
+PACKS=/opt/microchip/mplabx/v6.30/packs/Microchip
 APP=${1:-blhex}
-OUT=build/pic32mz2048efh100
+MPROC=${2:-32MZ2048EFH100}
+
+case "$MPROC" in
+  32MZ2048EFH100) DFP=$PACKS/PIC32MZ-EF_DFP/1.5.173;  TGT=pic32mz2048efh100 ;;
+  32MZ2064DAH169) DFP=$PACKS/PIC32MZ-DA_DFP/1.6.239;  TGT=pic32mz2064dah169 ;;
+  32MZ1025W104132) DFP=$PACKS/PIC32MZ-W_DFP/1.11.354; TGT=pic32mz1025w104132 ;;
+  *) echo "Unknown PART '$MPROC' (expected 32MZ2048EFH100|32MZ2064DAH169|32MZ1025W104132)"; exit 1 ;;
+esac
+OUT=build/$TGT
 mkdir -p "$OUT"
 
 INC="-Isrc/include -Isrc/pic32mz/regs -Isrc/pic32mz/driver/nvm -Isrc/pic32mz/driver/uart \
      -Isrc/pic32mz/driver/gpio -Isrc/library/crc -Isrc/library/blhex -Isrc/library/hexparse \
-     -Isrc/library/samba -Iconfig/targets/pic32mz2048efh100"
+     -Isrc/library/samba -Iconfig/targets/$TGT"
 CFLAGS="-mprocessor=$MPROC -mdfp=$DFP -D__PIC32MZ__ -O1 -Wall $INC"
 
 SRCS="src/pic32mz/startup_pic32mz.c src/pic32mz/hal_pic32mz.c \

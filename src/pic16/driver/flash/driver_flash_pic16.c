@@ -49,7 +49,7 @@ bl_status_t pic16_flash_erase(uint32_t addr, uint32_t len)
     uint32_t a = addr & ~((uint32_t)PIC16_ERASE_ROW - 1u);
     for (; a < addr + len; a += PIC16_ERASE_ROW) {
         nvm_set_word_addr(a >> 1);                   /* byte -> word address */
-        NVMCON1 = (uint8_t)(NVMCON1_WREN | NVMCON1_FREE);  /* program-mem row erase */
+        NVMCON1 = (uint8_t)(NVMCON1_WREN | NVMCON1_FREE | NVMCON1_PGD);  /* program-mem row erase */
         nvm_unlock_and_go();
         NVMCON1 &= (uint8_t)~NVMCON1_WREN;
         if (NVMCON1 & NVMCON1_WRERR) return BL_ERR;
@@ -72,9 +72,9 @@ bl_status_t pic16_flash_write(uint32_t addr, const uint8_t *data, uint32_t len)
             /* LWLO=1 stages into a write latch; clear it on the last word so the
              * WR pulse programs the whole 32-word row. */
             if (w < (PIC16_WORDS_PER_ROW - 1u))
-                NVMCON1 = (uint8_t)(NVMCON1_WREN | NVMCON1_LWLO);
+                NVMCON1 = (uint8_t)(NVMCON1_WREN | NVMCON1_LWLO | NVMCON1_PGD);
             else
-                NVMCON1 = (uint8_t)(NVMCON1_WREN);
+                NVMCON1 = (uint8_t)(NVMCON1_WREN | NVMCON1_PGD);
             nvm_unlock_and_go();
         }
         NVMCON1 &= (uint8_t)~NVMCON1_WREN;
@@ -88,8 +88,8 @@ bl_status_t pic16_flash_read(uint32_t addr, uint8_t *data, uint32_t len)
     uint32_t word_addr = addr >> 1;
     for (uint32_t i = 0; i < len; i += 2u) {
         nvm_set_word_addr(word_addr++);
-        NVMCON1 &= (uint8_t)~NVMCON1_NVMREGS;        /* program memory */
-        NVMCON1 |= NVMCON1_RD;                        /* read word into NVMDATH:L */
+        NVMCON1 &= (uint8_t)~NVMCON1_NVMREGS;        /* program memory (not config) */
+        NVMCON1 |= (uint8_t)(NVMCON1_RD | NVMCON1_PGD);   /* read word into NVMDATH:L */
         while (NVMCON1 & NVMCON1_RD) { }              /* RD self-clears (1 cycle) */
         data[i] = NVMDATL;
         if (i + 1u < len) data[i + 1u] = (uint8_t)(NVMDATH & 0x3Fu);

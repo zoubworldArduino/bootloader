@@ -2,17 +2,26 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
 #
-# Real build of the PIC32MK1024MCF064 (MIPS32 microAptiv / M-class, motor-control)
-# bootloader with Microchip XC32. XC32 has a gcc-like CLI but a Microchip device flow
-# (-mprocessor + -mdfp pulls the device .ld automatically), so this MIPS32 port is NOT
-# in the gcc `make TARGET=` sweep; this is its dedicated build path (same pattern as
+# Real build of a PIC32MK-family (MIPS32 microAptiv / M-class core) bootloader with
+# Microchip XC32. XC32 has a gcc-like CLI but a Microchip device flow (-mprocessor +
+# -mdfp pulls the device .ld automatically), so this MIPS32 port is NOT in the gcc
+# `make TARGET=` sweep; this is its dedicated build path (same pattern as
 # scripts/build_xc_pic32.sh).
 #
 #   - compiler: XC32 v5.10 in FREE-licence mode (/opt/microchip/xc32/v5.10).
-#   - device pack (DFP): supplies <xc.h>, the p32MK1024MCF064 startup + linker script.
+#   - device pack (DFP): supplies <xc.h>, the device startup + linker script.
 #   - the device .ld (crt0 + MIPS reset vector at boot flash 0xBFC00000) is chosen
 #     automatically by -mprocessor/-mdfp; no explicit -Wl,--script needed.
-# Usage: scripts/build_xc_pic32mk.sh [APP]   (APP = blhex | arduino, default blhex)
+#
+# The PIC32MK siblings share the src/pic32mk drivers (NVMCON/NVMKEY flash + PPS UART1)
+# and the same 1 MB @0x9D000000 / ROW 512 B / PAGE 4 KB geometry (pic32mk_regs.h); only
+# config.h and the DFP differ. Supported PARTs:
+#   32MK1024MCF064  PIC32MK-MC (motor-control, default)
+#   32MK1024GPK064  PIC32MK-GP (general-purpose)
+#
+# Usage: scripts/build_xc_pic32mk.sh [APP] [PART]
+#        APP  = blhex | arduino                 (default blhex)
+#        PART = 32MK1024MCF064 | 32MK1024GPK064 (default MC)
 set -e
 cd "$(dirname "$0")/.."
 
@@ -20,15 +29,21 @@ XC32=/opt/microchip/xc32/v5.10/bin
 CC=$XC32/xc32-gcc
 BIN2HEX=$XC32/xc32-bin2hex
 SIZE=$XC32/xc32-size
-MPROC=32MK1024MCF064
-DFP=/opt/microchip/mplabx/v6.30/packs/Microchip/PIC32MK-MC_DFP/1.12.263
+PACKS=/opt/microchip/mplabx/v6.30/packs/Microchip
 APP=${1:-blhex}
-OUT=build/pic32mk1024mcf064
+MPROC=${2:-32MK1024MCF064}
+
+case "$MPROC" in
+  32MK1024MCF064) DFP=$PACKS/PIC32MK-MC_DFP/1.12.263; TGT=pic32mk1024mcf064 ;;
+  32MK1024GPK064) DFP=$PACKS/PIC32MK-GP_DFP/1.9.258;  TGT=pic32mk1024gpk064 ;;
+  *) echo "Unknown PART '$MPROC' (expected 32MK1024MCF064|32MK1024GPK064)"; exit 1 ;;
+esac
+OUT=build/$TGT
 mkdir -p "$OUT"
 
 INC="-Isrc/include -Isrc/pic32mk/regs -Isrc/pic32mk/driver/nvm -Isrc/pic32mk/driver/uart \
      -Isrc/pic32mk/driver/gpio -Isrc/library/crc -Isrc/library/blhex -Isrc/library/hexparse \
-     -Isrc/library/samba -Iconfig/targets/pic32mk1024mcf064"
+     -Isrc/library/samba -Iconfig/targets/$TGT"
 CFLAGS="-mprocessor=$MPROC -mdfp=$DFP -D__PIC32MK__ -O1 -Wall $INC"
 
 SRCS="src/pic32mk/startup_pic32mk.c src/pic32mk/hal_pic32mk.c \

@@ -95,8 +95,41 @@
 #  define PIC16_UART_TX1_SRC 0x00u   /* no PPS — fixed EUSART pins (config sets them) */
 #  define PIC16_NVM_PMCON            /* older PIC16F1: self-program via PMCON, not NVMCON */
 #  define PIC16_EUSART_NO1           /* single-EUSART: SFRs have no "1" suffix (RCREG…) */
+#elif defined(__PIC16F1619__) || defined(__PIC16LF1619__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x12u   /* RC6PPS <- TX (EDC ppsval, decimal 18 = 0x12) */
+#  define PIC16_NVM_PMCON            /* self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1719__) || defined(__PIC16LF1719__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x15u   /* RC6PPS <- TX (EDC ppsval 0x15) */
+#  define PIC16_NVM_PMCON            /* self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC12LF1840__) || defined(__PIC12F1840__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x00u   /* no PPS — APFCON-selected fixed pins (config sets) */
+#  define PIC16_NVM_EECON            /* oldest engine: EECON1/2 + EEADR/EEDAT, gated by EEPGD */
+#  define PIC16_EUSART_NO1           /* single-EUSART: SFRs have no "1" suffix (RCREG…) */
 #else
 #  error "pic16f1_regs.h: unknown PIC16F1 part (define -D__PIC16F18446__ etc.)"
+#endif
+
+/* The oldest enhanced-mid-range flash controller (EECON1/2, e.g. PIC12F1840) shares a
+ * data-EEPROM with program flash and gates which one is addressed via EECON1.EEPGD —
+ * it MUST be 1 for self-programming. NVMCON/PMCON parts have no such bit. The flash
+ * driver ORs this mask into every controller-setup write; it is 0 (a no-op) elsewhere. */
+#ifndef NVMCON1_PGD
+#  if defined(PIC16_NVM_EECON)
+#    define NVMCON1_PGD   (1u << 7)   /* EECON1.EEPGD = 1 -> program memory */
+#  else
+#    define NVMCON1_PGD   0u
+#  endif
 #endif
 
 #if defined(BL_XC8)
@@ -112,14 +145,42 @@
 #    define NVMCON1  PMCON1
 #    define NVMCON2  PMCON2
 #  endif
-#  if defined(PIC16_EUSART_NO1)  /* single-EUSART parts: no "1" suffix on the SFRs */
-#    define RC1REG   RCREG
-#    define TX1REG   TXREG
-#    define RC1STA   RCSTA
-#    define TX1STA   TXSTA
-#    define SP1BRGL  SPBRGL
-#    define SP1BRGH  SPBRGH
-#    define BAUD1CON BAUDCON
+#  if defined(PIC16_NVM_EECON)   /* oldest controller is EECON1/2 + EEADR/EEDAT */
+#    define NVMADRL  EEADRL
+#    define NVMADRH  EEADRH
+#    define NVMDATL  EEDATL
+#    define NVMDATH  EEDATH
+#    define NVMCON1  EECON1
+#    define NVMCON2  EECON2
+#  endif
+#  if defined(PIC16_EUSART_NO1)  /* single-EUSART parts: SFRs may lack the "1" suffix.
+       Some (e.g. PIC12F1840) are hybrids — the baud SFRs keep the "1" (SP1BRGL/H) while
+       the rest do not. The #ifndef guards alias only the names the device truly lacks,
+       so a natively-present SFR is never redefined. */
+#    ifndef RC1REG
+#      define RC1REG   RCREG
+#    endif
+#    ifndef TX1REG
+#      define TX1REG   TXREG
+#    endif
+#    ifndef RC1STA
+#      define RC1STA   RCSTA
+#    endif
+#    ifndef TX1STA
+#      define TX1STA   TXSTA
+#    endif
+#    ifndef SP1BRGL
+#      define SP1BRGL  SPBRGL
+#    endif
+#    ifndef SP1BRGH
+#      define SP1BRGH  SPBRGH
+#    endif
+#    ifndef BAUD1CON
+#      define BAUD1CON BAUDCON
+#    endif
+#  endif
+#  if defined(PIC16_EUSART_RXPPS) /* RX PPS input register is named RXPPS, not RX1PPS */
+#    define RX1PPS   RXPPS
 #  endif
 #else  /* ---- minimal placeholder (no XC8): PIC16F18446 SFR address aliases -------- */
 

@@ -1,7 +1,15 @@
 /* SPDX-License-Identifier: Apache-2.0
  * Copyright (c) 2026 zoubata <zoubata@yahoo.fr> */
-/** \file config.h \brief dsPIC33CH512MP508 (16-bit DSC, master core).
- *  UNVERIFIED — no XC16 toolchain here. See src/dspic/README.md.
+/** \file config.h \brief dsPIC33CH master-core family (16-bit DSC).
+ *  Shared by every 33CH MP50x sibling — the master-core IP, drivers and this
+ *  bootloader region are identical; siblings differ only in total flash/RAM + pins.
+ *  DFP-derived master-core geometry (XC16 v2.10 gld / dsPIC33CH-MP_DFP 1.15.378):
+ *    33CH512MP508 : prog 0x000200-0x057F00, RAM 0x1000-0xD000 (48 KB)  [80-pin]
+ *    33CH512MP505 : prog 0x000200-0x057F00, RAM 0x1000-0xD000 (48 KB)  [64-pin] (== MP508 map)
+ *    33CH128MP506 : prog 0x000200-0x015F00, RAM 0x1000-0x5000 (16 KB)  [48-pin]
+ *    33CH128MP508 : prog 0x000200-0x015F00, RAM 0x1000-0x5000 (16 KB)  [80-pin]
+ *  (No 33CH512MP503 exists — the 503 pin-set is 64/128 KB only.)
+ *  REAL builds via scripts/build_xc_dspic.sh blhex <PART>.
  *
  *  Addresses are in the bootloader's *byte* view of program flash (4 bytes per
  *  24-bit instruction word). The bootloader occupies the low region (containing the

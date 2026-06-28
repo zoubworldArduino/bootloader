@@ -2,15 +2,24 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
 #
-# Real build of the dsPIC33CH512MP508 bootloader (master core) with Microchip XC16.
+# Real build of a dsPIC33CH-family bootloader (master core) with Microchip XC16.
 # XC16 has a GCC-incompatible CLI + device linker scripts, so this dsPIC port is NOT
 # in the gcc `make TARGET=` sweep; this is its dedicated build path.
 #
 #   - compiler: XC16 v2.10 in FREE-licence mode (roaming PRO licence disabled, see
-#     toolchains.md). v2.10 bundles the 33CH512MP508 device (no -mdfp needed).
+#     toolchains.md). v2.10 bundles every 33CH device used here (no -mdfp needed).
 #   - the device linker script is passed explicitly (-Wl,--script,<gld>) because the
 #     bare driver invocation otherwise falls back to the generic 30Fxxxx script.
-# Usage: scripts/build_xc_dspic.sh [APP]   (APP = blhex | arduino, default blhex)
+#
+# All dsPIC33CH parts here share the master-core IP (same src/dspic drivers/regs);
+# siblings differ only in PART (-> -mcpu + gld) and total flash/RAM. The bootloader
+# region (config.h: BL_APP_BASE/BL_REGION_SIZE) is family-generic and identical across
+# them, so a single config/targets/dspic33ch holds for all.
+#
+# Usage: scripts/build_xc_dspic.sh [APP] [PART]
+#        APP  = blhex | arduino   (default blhex)
+#        PART = 33CH512MP508 | 33CH512MP505 | 33CH128MP506 | 33CH128MP508 | ...
+#               (default 33CH512MP508; must have a p<PART>.gld bundled in XC16)
 set -e
 cd "$(dirname "$0")/.."
 
@@ -18,16 +27,22 @@ XC16=/opt/microchip/xc16/v2.10/bin
 CC=$XC16/xc16-gcc
 BIN2HEX=$XC16/xc16-bin2hex
 SIZE=$XC16/xc16-size
-MCPU=33CH512MP508
-GLD=/opt/microchip/xc16/v2.10/support/dsPIC33C/gld/p$MCPU.gld
 APP=${1:-blhex}
-OUT=build/dspic33ch
+MCPU=${2:-33CH512MP508}
+GLD=/opt/microchip/xc16/v2.10/support/dsPIC33C/gld/p$MCPU.gld
+OUT=build/dspic33ch/$MCPU
+
+if [ ! -f "$GLD" ]; then
+  echo "ERROR: no device linker script for $MCPU ($GLD)"; exit 1
+fi
 mkdir -p "$OUT"
 
 INC="-Isrc/include -Isrc/dspic/regs -Isrc/dspic/driver/nvm -Isrc/dspic/driver/uart \
      -Isrc/dspic/driver/gpio -Isrc/library/crc -Isrc/library/blhex -Isrc/library/hexparse \
      -Isrc/library/samba -Iconfig/targets/dspic33ch"
-CFLAGS="-mcpu=$MCPU -D__dsPIC33CH__ -O1 -Wall $INC"
+# -D__dsPIC33CH__ keys mcu.h's family branch; -D__dsPIC<PART>__ matches the explicit
+# per-part list there (XC16 also auto-defines it from -mcpu, kept here for clarity).
+CFLAGS="-mcpu=$MCPU -D__dsPIC33CH__ -D__dsPIC${MCPU}__ -O1 -Wall $INC"
 
 SRCS="src/dspic/startup_dspic33ch.c src/dspic/hal_dspic33ch.c \
       src/dspic/app_transport_dspic33ch.c \
