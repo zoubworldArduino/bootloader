@@ -32,6 +32,9 @@ classify() {
     atsame51*|atsame53*|atsame54*) echo "Microchip (Atmel)|Cortex-M4F SAME5x";;
     atsam3x*) echo "Microchip (Atmel)|Cortex-M3";;
     samv71*) echo "Microchip (Atmel)|Cortex-M7";;
+    pic32cm*mc*) echo "Microchip|Cortex-M0+ (ARMv6-M)";;
+    pic32cm*ls*|pic32cm*le*) echo "Microchip|Cortex-M23 (ARMv8-M baseline)";;
+    pic32ck*|pic32cz*) echo "Microchip|Cortex-M33 (ARMv8-M mainline)";;
     stm32f4*) echo "STMicroelectronics|Cortex-M4 (F4)";;
     stm32f1*) echo "STMicroelectronics|Cortex-M3 (F1)";;
     stm32g4*) echo "STMicroelectronics|Cortex-M4F (G4)";;

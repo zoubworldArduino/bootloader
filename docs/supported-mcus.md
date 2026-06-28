@@ -106,8 +106,10 @@ vendor part number, core/ISA, the toolchain that builds it, and the real `blhex`
 | 97 | ESP32-S3 | Espressif | Xtensa LX7 | xtensa-esp32s3-elf-gcc 15.2.0 | 2164 |
 | 98 | PIC32CK2051SG01100 | Microchip | Cortex-M33 (ARMv8-M mainline) | arm-none-eabi-gcc 13.2.1 | 3664 |
 | 99 | PIC32CZ8110CA80208 | Microchip | Cortex-M33 (ARMv8-M mainline) | arm-none-eabi-gcc 13.2.1 | 3664 |
+| 100 | PIC32CM1216MC00048 | Microchip | Cortex-M0+ (ARMv6-M) | arm-none-eabi-gcc 13.2.1 | 3512 |
+| 101 | PIC32CM5164LS00048 | Microchip | Cortex-M23 (ARMv8-M baseline) | arm-none-eabi-gcc 13.2.1 | 3932 |
 
-**99 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
+**101 buildable targets.** Written but not yet buildable (toolchain/DFP missing):
 PIC18F46K50, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
 
 > PIC32CK / PIC32CZ (1st Cortex-M33 / ARMv8-M mainline ports) build in the normal
@@ -116,6 +118,15 @@ PIC18F46K50, dsPIC33AK *MPS* parts, PIC32AK1216/3208/6416GC41064.
 > Atmel SAM SERCOM + SAME51-generation U2409 block-erase NVMCTRL + PORT/GCLK/MCLK IP;
 > register base addresses are plausible placeholders pending the official DFP
 > (COMPILE+LINK verified warning-free, not silicon-validated).
+
+> PIC32CM MC / LS share one FLAT `src/pic32cm` driver set (startup/port/nvmctrl/
+> clock/sercom) over two different cores: **MC = Cortex-M0+ (ARMv6-M)** and **LS =
+> Cortex-M23 (ARMv8-M baseline, TrustZone)** — only the hand-written FLAT device
+> header, target `.mk`, `config.h` and bootzone linker differ per part. No Microchip
+> DFP was reachable; the headers model the SAMC21/SAML-generation SERCOM + row-erase
+> NVMCTRL with plausible placeholder register base addresses (COMPILE+LINK verified
+> warning-free, not silicon-validated). Build in the normal `make TARGET=… APP=blhex`
+> gcc sweep.
 
 > ESP32-S3 (1st Xtensa ISA) builds via `scripts/build_esp32s3.sh` (dedicated xtensa
 > path, outside the gcc `make` sweep — like the AVR32 and Microchip XC ports). Bare
