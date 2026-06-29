@@ -69,6 +69,13 @@ EXPAND_PACKS = [
     "PIC32CX-SG61_DFP", "PIC32CZ-CA80_DFP",
     "dsPIC33AK-MC_DFP", "dsPIC33CH-MP_DFP",
     "PIC32MX_DFP", "PIC32MZ-EF_DFP", "PIC32MK-MC_DFP",
+    # 8-bit PIC + PIC24 — FULL family expansion (every device in the pack), per
+    # Pierre 2026-06-29 ("toutes les pinout des pic12/16/18/24").
+    "PIC10-12Fxxx_DFP", "PIC12-16Cxxx_DFP", "PIC12-16F1xxx_DFP",
+    "PIC16F1xxxx_DFP", "PIC16Fxxx_DFP",
+    "PIC18Cxxx_DFP", "PIC18F-J_DFP", "PIC18F-K_DFP", "PIC18F-Q_DFP", "PIC18Fxxxx_DFP",
+    "PIC24F-DA-GB_DFP", "PIC24F-GA-GB_DFP", "PIC24F-GC_DFP", "PIC24F-GL-GU_DFP",
+    "PIC24F-GP-GU_DFP", "PIC24F-KA-KL-KM_DFP", "PIC24F-MC_DFP",
 ]
 
 # Individual CPNs built by the dedicated XC8/XC16 build scripts (8-bit PIC are
