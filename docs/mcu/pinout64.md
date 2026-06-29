@@ -7,374 +7,374 @@
 
 | group | #CPN | power-pin positions |
 |---|---|---|
-| G1 | 79 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 56:VSS, 57:VDD |
-| G20 | 3 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 45:VSS, 48:VDD, 49:VDD, 52:VSS, 54:VDD, 55:VSS, 56:VSS, 57:VDD |
-| G3 | 32 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 57:VDD |
-| G2 | 45 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS |
-| G22 | 2 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 21:VSS, 26:VDD, 38:VDD, 41:VSS |
+| G7 | 16 | 21:VDD, 22:VSS, 52:VDD, 53:VSS, 63:VSS, 64:VDD |
+| G5 | 20 | 14:VSS, 15:VDD, 24:VSS, 25:VDD, 34:VSS, 35:VDD, 44:VSS, 45:VDD, 52:VSS, 53:VDD, 60:VSS, 61:VDD |
+| G19 | 3 | 12:VDD, 13:VSS, 52:VDD, 62:VSS |
+| G9 | 12 | 9:VSS, 10:VDD, 38:VDD, 41:VSS |
+| G15 | 4 | 9:VSS, 10:VDD, 26:VDD, 38:VDD, 56:VSS |
 | G4 | 24 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VDD, 26:VSS, 40:VSS, 41:VDD, 56:VSS, 57:VDD |
 | G11 | 8 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VDD, 26:VSS, 40:VSS, 41:VDD, 52:VDD, 54:VSS, 55:VDD, 56:VSS, 57:VDD |
+| G2 | 45 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS |
+| G3 | 32 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 57:VDD |
+| G1 | 79 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 56:VSS, 57:VDD |
+| G20 | 3 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 45:VSS, 48:VDD, 49:VDD, 52:VSS, 54:VDD, 55:VSS, 56:VSS, 57:VDD |
+| G22 | 2 | 9:VSS, 10:VDD, 19:VDD, 20:VSS, 21:VSS, 26:VDD, 38:VDD, 41:VSS |
 | G16 | 4 | 8:VSS, 9:VDD, 10:VDD, 25:VDD, 26:VSS, 33:VDD, 40:VDD, 41:VDD, 42:VSS, 43:VSS, 56:VSS, 57:VDD |
-| G15 | 4 | 9:VSS, 10:VDD, 26:VDD, 38:VDD, 56:VSS |
-| G9 | 12 | 9:VSS, 10:VDD, 38:VDD, 41:VSS |
+| G6 | 19 | 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 54:VSS, 55:VDD, 56:VDD |
+| G8 | 13 | 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 53:VDD, 54:VSS, 56:VDD |
+| G14 | 5 | 7:VSS, 8:VDD, 21:VSS, 22:VDD, 23:VSS, 24:VDD, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 51:VSS, 53:VDD, 54:VSS, 55:VDD, 56:VDD |
+| G10 | 12 | 7:VSS, 8:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 35:VSS, 39:VDD, 40:VSS, 54:VDD, 55:VSS, 59:VSS, 60:VDD |
+| G13 | 7 | 6:VDD, 7:VSS, 20:VDD, 21:VSS, 34:VDD, 35:VSS, 56:VDD, 57:VSS |
+| G23 | 1 | 6:VSS, 20:VDD, 21:VSS, 60:VDD |
 | G12 | 8 | 6:VSS, 7:VDD, 19:VSS, 22:VDD, 26:VDD, 27:VSS, 28:VDD, 38:VDD, 39:VSS, 43:VDD, 49:VSS, 50:VDD, 59:VSS, 60:VDD |
 | G21 | 3 | 4:VSS, 5:VDD, 10:VSS, 11:VDD, 18:VSS, 19:VDD, 25:VSS, 26:VDD, 39:VSS, 40:VDD, 47:VSS, 48:VDD, 59:VSS, 60:VDD |
 | G17 | 4 | 4:VSS, 5:VDD, 10:VSS, 11:VDD, 18:VSS, 19:VDD, 25:VSS, 26:VDD, 37:VSS, 38:VDD, 47:VSS, 48:VDD, 53:VDD, 55:VSS, 56:VDD, 57:VSS, 58:VDD |
-| G8 | 13 | 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 53:VDD, 54:VSS, 56:VDD |
-| G6 | 19 | 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 54:VSS, 55:VDD, 56:VDD |
-| G14 | 5 | 7:VSS, 8:VDD, 21:VSS, 22:VDD, 23:VSS, 24:VDD, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 51:VSS, 53:VDD, 54:VSS, 55:VDD, 56:VDD |
-| G13 | 7 | 6:VDD, 7:VSS, 20:VDD, 21:VSS, 34:VDD, 35:VSS, 56:VDD, 57:VSS |
-| G10 | 12 | 7:VSS, 8:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 35:VSS, 39:VDD, 40:VSS, 54:VDD, 55:VSS, 59:VSS, 60:VDD |
-| G23 | 1 | 6:VSS, 20:VDD, 21:VSS, 60:VDD |
 | G18 | 3 | 3:VDD, 4:VDD, 6:VSS, 10:VDD, 13:VDD, 14:VSS, 24:VDD, 31:VSS, 42:VDD, 52:VDD, 58:VDD, 61:VDD, 64:VDD |
-| G5 | 20 | 14:VSS, 15:VDD, 24:VSS, 25:VDD, 34:VSS, 35:VDD, 44:VSS, 45:VDD, 52:VSS, 53:VDD, 60:VSS, 61:VDD |
-| G7 | 16 | 21:VDD, 22:VSS, 52:VDD, 53:VSS, 63:VSS, 64:VDD |
-| G19 | 3 | 12:VDD, 13:VSS, 52:VDD, 62:VSS |
 
-## G1 — 79 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 56:VSS, 57:VDD
+## G7 — 16 CPN · power: 21:VDD, 22:VSS, 52:VDD, 53:VSS, 63:VSS, 64:VDD
 
-| broche | PIC16F1526 | PIC16F1527 | PIC16F1946 | PIC16F1947 | PIC16F946 | PIC16LF1526 | PIC16LF1527 | PIC16LF1946 | PIC16LF1947 | PIC18C601 | PIC18C658 | PIC18F6310 | PIC18F6390 | PIC18F6393 | PIC18F63J11 | PIC18F63J90 | PIC18F6410 | PIC18F6490 | PIC18F6493 | PIC18F64J11 | PIC18F64J90 | PIC18F6520 | PIC18F6525 | PIC18F6527 | PIC18F65J10 | PIC18F65J11 | PIC18F65J15 | PIC18F65J50 | PIC18F65J90 | PIC18F65K22 | PIC18F65K90 | PIC18F6620 | PIC18F6621 | PIC18F6622 | PIC18F6627 | PIC18F6628 | PIC18F66J10 | PIC18F66J11 | PIC18F66J15 | PIC18F66J16 | PIC18F66J50 | PIC18F66J55 | PIC18F66J90 | PIC18F66J93 | PIC18F66K22 | PIC18F66K90 | PIC18F6720 | PIC18F6722 | PIC18F6723 | PIC18F67J10 | PIC18F67J11 | PIC18F67J50 | PIC18F67J90 | PIC18F67J93 | PIC18F67K22 | PIC18F67K90 | PIC18LF6310 | PIC18LF6390 | PIC18LF6393 | PIC18LF6410 | PIC18LF6490 | PIC18LF6493 | PIC18LF6520 | PIC18LF6525 | PIC18LF6527 | PIC18LF6620 | PIC18LF6621 | PIC18LF6622 | PIC18LF6627 | PIC18LF6628 | PIC18LF6720 | PIC18LF6722 | PIC18LF6723 | PIC32MK0256MCJ064 | PIC32MK0512MCF064 | PIC32MK0512MCJ064 | PIC32MK0512MCM064 | PIC32MK1024MCF064 | PIC32MK1024MCM064 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | RE1 | RE1 | RE1 | RE1 | RD6 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | RE1 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | TCK | RA7 | TCK | TCK | RA7 | TCK |
-| 2 | RE0 | RE0 | RE0 | RE0 | RD7 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | RE0 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RPB14 | RB14 | RPB14 | RPB14 | RB14 | RPB14 |
-| 3 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RPB15 | RB15 | RPB15 | RPB15 | RB15 | RPB15 |
-| 4 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | AN19 | RG6 | AN19 | AN19 | RG6 | AN19 |
-| 5 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | AN18 | RG7 | AN18 | AN18 | RG7 | AN18 |
-| 6 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | AN17 | RG8 | AN17 | AN17 | RG8 | AN17 |
-| 7 | RG5 | RG5 | RG5 | RG5 | RG4 | RG5 | RG5 | RG5 | RG5 | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | RG5 | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | RG5 | RG5 | RG5 | MCLR | RG5 | RG5 | MCLRN | MCLR | MCLRN | MCLR | MCLR | MCLR |
-| 8 | RG4 | RG4 | RG4 | RG4 | RG5 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | AN16 | RG9 | AN16 | AN16 | RG9 | AN16 |
-| 9 | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS |
-| 10 | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vddcore | Vddcore | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vdd | Vdd | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | VDDCORE | Vddcore | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | VDDCORE | Vddcore | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD |
-| 11 | RF7 | RF7 | RF7 | RF7 | RF0 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | AN10 | RA12 | AN10 | AN10 | RA12 | AN10 |
-| 12 | RF6 | RF6 | RF6 | RF6 | RF1 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | AN9 | RA11 | AN9 | AN9 | RA11 | AN9 |
-| 13 | RF5 | RF5 | RF5 | RF5 | RF2 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | OA2OUT | RA0 | OA2OUT | OA2OUT | RA0 | OA2OUT |
-| 14 | RF4 | RF4 | RF4 | RF4 | RF3 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | OA2IN+ | RA1 | OA2IN+ | OA2IN+ | RA1 | OA2IN+ |
-| 15 | RF3 | RF3 | RF3 | RF3 | RB0 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | PGD3 | RB0 | PGD3 | PGED3 | RB0 | PGED3 |
-| 16 | RF2 | RF2 | RF2 | RF2 | RB1 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | PGC3 | RB1 | PGC3 | PGEC3 | RB1 | PGEC3 |
-| 17 | RF1 | RF1 | RF1 | RF1 | RB2 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | Vusb | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | Vusb | Vusb | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | Vusb | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | PGC1 | RB2 | PGC1 | PGEC1 | RB2 | PGEC1 |
-| 18 | RF0 | RF0 | RF0 | RF0 | RB3 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | ENVREG | ENVREG | RF0 | RF0 | RF0 | ENVREG | ENVREG | RF0 | RF0 | RF0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | RF0 | RF0 | RF0 | RF0 | RF0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | RF0 | RF0 | RF0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | PGD1 | RB3 | PGD1 | PGED1 | RB3 | PGED1 |
-| 19 | AVdd | AVdd | AVdd | AVdd | Vdd | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | AVDD | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | Avdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | Avdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVDD | AVdd | Avdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVDD | AVdd | AVDD | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | Avdd | AVdd | Avdd | Avdd | AVdd | AVdd | AVdd | Avdd | AVdd | AVdd | AVdd | AVDD | AVdd | AVDD | AVDD | AVDD |
-| 20 | AVss | AVss | AVss | AVss | Vss | AVss | AVss | AVss | AVss | AVss | Avss | AVSS | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | Avss | Avss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | Avss | Avss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVSS | AVss | Avss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVSS | AVss | AVSS | AVss | AVss | AVss | AVss | AVss | Avss | Avss | AVss | Avss | Avss | AVss | AVss | AVss | Avss | AVss | AVss | Avss | AVSS | Avss | AVSS | AVSS | AVSS |
-| 21 | RA3 | RA3 | RA3 | RA3 | RB4 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | OA3OUT | RC0 | OA3OUT | OA3OUT | RC0 | OA3OUT |
-| 22 | RA2 | RA2 | RA2 | RA2 | RB5 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | OA3IN- | RC1 | OA3IN- | OA3IN- | RC1 | OA3IN- |
-| 23 | RA1 | RA1 | RA1 | RA1 | RB6 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | OA3IN+ | RC2 | OA3IN+ | OA3IN+ | RC2 | OA3IN+ |
-| 24 | RA0 | RA0 | RA0 | RA0 | RB7 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | AN11 | RC11 | AN11 | AN11 | RC11 | AN11 |
-| 25 | Vss | Vss | Vss | Vss | AVss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | VSS | VSS |
-| 26 | Vdd | Vdd | Vdd | Vdd | AVdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | VDD |
-| 27 | RA5 | RA5 | RA5 | RA5 | RA0 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | AN12 | RE12 | AN12 | AN12 | RE12 | AN12 |
-| 28 | RA4 | RA4 | RA4 | RA4 | RA1 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | AN13 | RE13 | AN13 | AN13 | RE13 | AN13 |
-| 29 | RC1 | RC1 | RC1 | RC1 | RA2 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | AN14 | RE14 | AN14 | AN14 | RE14 | AN14 |
-| 30 | RC0 | RC0 | RC0 | RC0 | RA3 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | AN15 | RE15 | AN15 | AN15 | RE15 | AN15 |
-| 31 | RC6 | RC6 | RC6 | RC6 | RA4 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | TDI | RA8 | TDI | TDI | RA8 | TDI |
-| 32 | RC7 | RC7 | RC7 | RC7 | RA5 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | FLT15 | RB4 | FLT15 | FLT15 | RB4 | FLT15 |
-| 33 | RC2 | RC2 | RC2 | RC2 | RE0 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | OA5IN+ | RA4 | OA5IN+ | OA5IN+ | RA4 | OA5IN+ |
-| 34 | RC3 | RC3 | RC3 | RC3 | RE1 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | AN40 | VBUS | AN40 | VBUS | VBUS | VBUS |
-| 35 | RC4 | RC4 | RC4 | RC4 | RE2 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | AN41 | VUSB3V3 | AN41 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
-| 36 | RC5 | RC5 | RC5 | RC5 | RE3 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | AN46 | D- | AN46 | D- | D- | D- |
-| 37 | RB7 | RB7 | RB7 | RB7 | RE4 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | AN47 | D+ | AN47 | D+ | D+ | D+ |
-| 38 | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | VDD |
-| 39 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSCI | RC12 | OSCI | OSCI | RC12 | OSCI |
-| 40 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSCO | RC15 | OSCO | OSCO | RC15 | OSCO |
-| 41 | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | VSS | VSS |
-| 42 | RB6 | RB6 | RB6 | RB6 | RE5 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 |
-| 43 | RB5 | RB5 | RB5 | RB5 | RE6 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | PGD2 | RB5 | PGD2 | PGED2 | RB5 | PGED2 |
-| 44 | RB4 | RB4 | RB4 | RB4 | RE7 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | PGC2 | RB6 | PGC2 | PGEC2 | RB6 | PGEC2 |
-| 45 | RB3 | RB3 | RB3 | RB3 | RF4 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | DAC2 | RC10 | DAC2 | DAC2 | RC10 | DAC2 |
-| 46 | RB2 | RB2 | RB2 | RB2 | RF5 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | OA5OUT | RB7 | OA5OUT | OA5OUT | RB7 | OA5OUT |
-| 47 | RB1 | RB1 | RB1 | RB1 | RF6 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | SOSCI | RC13 | SOSCI | SOSCI | RC13 | SOSCI |
-| 48 | RB0 | RB0 | RB0 | RB0 | RF7 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | SOSCO | RB8 | SOSCO | SOSCO | RB8 | SOSCO |
-| 49 | RD7 | RD7 | RD7 | RD7 | RC0 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | TMS | RB9 | TMS | TMS | RB9 | TMS |
-| 50 | RD6 | RD6 | RD6 | RD6 | RC1 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | TRCLK | RC6 | TRCLK | TRCLK | RC6 | TRCLK |
-| 51 | RD5 | RD5 | RD5 | RD5 | RC2 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | TRD0 | RC7 | TRD0 | TRD0 | RC7 | TRD0 |
-| 52 | RD4 | RD4 | RD4 | RD4 | RC3 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | TRD1 | RC8 | TRD1 | TRD1 | RC8 | TRD1 |
-| 53 | RD3 | RD3 | RD3 | RD3 | RD0 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | TRD2 | RD5 | TRD2 | TRD2 | RD5 | TRD2 |
-| 54 | RD2 | RD2 | RD2 | RD2 | RD1 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | TRD3 | RD6 | TRD3 | TRD3 | RD6 | TRD3 |
-| 55 | RD1 | RD1 | RD1 | RD1 | RD2 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RPC9 | RC9 | RPC9 | RPC9 | RC9 | RPC9 |
-| 56 | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | VSS | VSS |
-| 57 | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD |
-| 58 | RD0 | RD0 | RD0 | RD0 | RD3 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RPF0 | RF0 | RPF0 | RPF0 | RF0 | RPF0 |
-| 59 | RE7 | RE7 | RE7 | RE7 | RC4 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RPF1 | RF1 | RPF1 | RPF1 | RF1 | RPF1 |
-| 60 | RE6 | RE6 | RE6 | RE6 | RC5 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RPB10 | RB10 | RPB10 | RPB10 | RB10 | RPB10 |
-| 61 | RE5 | RE5 | RE5 | RE5 | RC6 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RPB11 | RB11 | RPB11 | RPB11 | RB11 | RPB11 |
-| 62 | RE4 | RE4 | RE4 | RE4 | RC7 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RPB12 | RB12 | RPB12 | RPB12 | RB12 | RPB12 |
-| 63 | RE3 | RE3 | RE3 | RE3 | RD4 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | COM0 | COM0 | RE3 | RE3 | RE3 | COM0 | COM0 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | COM0 | COM0 | RE3 | COM0 | COM0 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RPB13 | RB13 | RPB13 | RPB13 | RB13 | RPB13 |
-| 64 | RE2 | RE2 | RE2 | RE2 | RD5 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | LCDBIAS3 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | TDO | RA10 | TDO | TDO | RA10 | TDO |
+| broche | AT90CAN128 | AT90CAN32 | AT90CAN64 | ATmega128 | ATmega1281 | ATmega128A | ATmega2561 | ATmega329 | ATmega329A | ATmega329P | ATmega329PA | ATmega64 | ATmega649 | ATmega649A | ATmega649P | ATmega64A |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | NC | NC | NC | PEN | PG5 | PEN | PG5 | LCDCAP | LCDCAP | LCDCAP | LCDCAP | PEN | LCDCAP | LCDCAP | LCDCAP | PEN |
+| 2 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 |
+| 3 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 |
+| 4 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 |
+| 5 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 |
+| 6 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 |
+| 7 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 |
+| 8 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 |
+| 9 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 |
+| 10 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 |
+| 11 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 |
+| 12 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 |
+| 13 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 |
+| 14 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 |
+| 15 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 |
+| 16 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 |
+| 17 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 |
+| 18 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 |
+| 19 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 |
+| 20 | RESET | RESET | RESET | RESET | RESET | RESET | RESET | PG5 | PG5 | PG5 | PG5 | RESET | PG5 | PG5 | PG5 | RESET |
+| 21 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 22 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 23 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 |
+| 24 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 |
+| 25 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 |
+| 26 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 |
+| 27 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 |
+| 28 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 |
+| 29 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 |
+| 30 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 |
+| 31 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 |
+| 32 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 |
+| 33 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 |
+| 34 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 |
+| 35 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 |
+| 36 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 |
+| 37 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 |
+| 38 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 |
+| 39 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 |
+| 40 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 |
+| 41 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 |
+| 42 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 |
+| 43 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 |
+| 44 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 |
+| 45 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 |
+| 46 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 |
+| 47 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 |
+| 48 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 |
+| 49 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 |
+| 50 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 |
+| 51 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 |
+| 52 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 53 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 54 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 |
+| 55 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 |
+| 56 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 |
+| 57 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 |
+| 58 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 |
+| 59 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 |
+| 60 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 |
+| 61 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 |
+| 62 | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF |
+| 63 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 64 | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC |
 
-## G20 — 3 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 45:VSS, 48:VDD, 49:VDD, 52:VSS, 54:VDD, 55:VSS, 56:VSS, 57:VDD
+## G5 — 20 CPN · power: 14:VSS, 15:VDD, 24:VSS, 25:VDD, 34:VSS, 35:VDD, 44:VSS, 45:VDD, 52:VSS, 53:VDD, 60:VSS, 61:VDD
 
-| broche | PIC18F66J60 | PIC18F66J65 | PIC18F67J60 |
+| broche | ATxmega128A3 | ATxmega128A3U | ATxmega128C3 | ATxmega128D3 | ATxmega192A3 | ATxmega192A3U | ATxmega192D3 | ATxmega256A3 | ATxmega256A3B | ATxmega256A3U | ATxmega256C3 | ATxmega256D3 | ATxmega32C3 | ATxmega32D3 | ATxmega384C3 | ATxmega384D3 | ATxmega64A3 | ATxmega64A3U | ATxmega64C3 | ATxmega64D3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 |
+| 2 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 |
+| 3 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 |
+| 4 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 |
+| 5 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 |
+| 6 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 |
+| 7 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 |
+| 8 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 |
+| 9 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 |
+| 10 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 |
+| 11 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 |
+| 12 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 |
+| 13 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 |
+| 14 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 15 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 16 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 |
+| 17 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 |
+| 18 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 |
+| 19 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 |
+| 20 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 |
+| 21 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 |
+| 22 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 |
+| 23 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 |
+| 24 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 25 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 26 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 |
+| 27 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 |
+| 28 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 |
+| 29 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 |
+| 30 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 |
+| 31 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 |
+| 32 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 |
+| 33 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 |
+| 34 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 35 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 36 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 |
+| 37 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 |
+| 38 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 |
+| 39 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 |
+| 40 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 |
+| 41 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 |
+| 42 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 |
+| 43 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 |
+| 44 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 45 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 46 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 |
+| 47 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 |
+| 48 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 |
+| 49 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 |
+| 50 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 |
+| 51 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 |
+| 52 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 53 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
+| 54 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 |
+| 55 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 |
+| 56 | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI |
+| 57 | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET |
+| 58 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 |
+| 59 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 |
+| 60 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
+| 61 | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC |
+| 62 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 |
+| 63 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 |
+| 64 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 |
+
+## G19 — 3 CPN · power: 12:VDD, 13:VSS, 52:VDD, 62:VSS
+
+| broche | PIC16C925 | PIC16C926 | PIC16CR926 |
 |---|---|---|---|
-| 1 | RE1 | RE1 | RE1 |
-| 2 | RE0 | RE0 | RE0 |
-| 3 | RB0 | RB0 | RB0 |
-| 4 | RB1 | RB1 | RB1 |
-| 5 | RB2 | RB2 | RB2 |
-| 6 | RB3 | RB3 | RB3 |
-| 7 | MCLR | MCLR | MCLR |
-| 8 | RG4 | RG4 | RG4 |
-| 9 | Vss | Vss | Vss |
-| 10 | Vddcore | Vddcore | Vddcore |
-| 11 | RF7 | RF7 | RF7 |
-| 12 | RF6 | RF6 | RF6 |
-| 13 | RF5 | RF5 | RF5 |
-| 14 | RF4 | RF4 | RF4 |
-| 15 | RF3 | RF3 | RF3 |
-| 16 | RF2 | RF2 | RF2 |
-| 17 | RF1 | RF1 | RF1 |
-| 18 | ENVREG | ENVREG | ENVREG |
-| 19 | AVdd | AVdd | AVdd |
-| 20 | AVss | AVss | AVss |
-| 21 | RA3 | RA3 | RA3 |
-| 22 | RA2 | RA2 | RA2 |
-| 23 | RA1 | RA1 | RA1 |
-| 24 | RA0 | RA0 | RA0 |
-| 25 | Vss | Vss | Vss |
-| 26 | Vdd | Vdd | Vdd |
-| 27 | RA5 | RA5 | RA5 |
-| 28 | RA4 | RA4 | RA4 |
-| 29 | RC1 | RC1 | RC1 |
-| 30 | RC0 | RC0 | RC0 |
-| 31 | RC6 | RC6 | RC6 |
-| 32 | RC7 | RC7 | RC7 |
-| 33 | RC2 | RC2 | RC2 |
-| 34 | RC3 | RC3 | RC3 |
-| 35 | RC4 | RC4 | RC4 |
-| 36 | RC5 | RC5 | RC5 |
-| 37 | RB7 | RB7 | RB7 |
-| 38 | Vdd | Vdd | Vdd |
-| 39 | OSC1 | OSC1 | OSC1 |
-| 40 | OSC2 | OSC2 | OSC2 |
-| 41 | Vss | Vss | Vss |
-| 42 | RB6 | RB6 | RB6 |
-| 43 | RB5 | RB5 | RB5 |
-| 44 | RB4 | RB4 | RB4 |
-| 45 | Vssrx | Vssrx | Vssrx |
-| 46 | TPIN- | TPIN- | TPIN- |
-| 47 | TPIN+ | TPIN+ | TPIN+ |
-| 48 | Vddrx | Vddrx | Vddrx |
-| 49 | Vddtx | Vddtx | Vddtx |
-| 50 | TPOUT- | TPOUT- | TPOUT- |
-| 51 | TPOUT+ | TPOUT+ | TPOUT+ |
-| 52 | Vsstx | Vsstx | Vsstx |
-| 53 | RBIAS | RBIAS | RBIAS |
-| 54 | Vddpll | Vddpll | Vddpll |
-| 55 | Vsspll | Vsspll | Vsspll |
-| 56 | Vss | Vss | Vss |
-| 57 | Vdd | Vdd | Vdd |
-| 58 | RD2 | RD2 | RD2 |
-| 59 | RD1 | RD1 | RD1 |
-| 60 | RD0 | RD0 | RD0 |
-| 61 | RE5 | RE5 | RE5 |
-| 62 | RE4 | RE4 | RE4 |
-| 63 | RE3 | RE3 | RE3 |
-| 64 | RE2 | RE2 | RE2 |
+| 1 | RA4 | RA4 | RA4 |
+| 2 | RA5 | RA5 | RA5 |
+| 3 | RB1 | RB1 | RB1 |
+| 4 | RB0 | RB0 | RB0 |
+| 5 | RC3 | RC3 | RC3 |
+| 6 | RC4 | RC4 | RC4 |
+| 7 | RC5 | RC5 | RC5 |
+| 8 | C1 | C1 | C1 |
+| 9 | C2 | C2 | NC |
+| 10 | VLCD2 | VLCD2 | VLCD2 |
+| 11 | VLCD3 | VLCD3 | VLCD3 |
+| 12 | VDD | VDD | Vdd |
+| 13 | VSS | VSS | Vss |
+| 14 | OSC1 | OSC1 | OSC1 |
+| 15 | OSC2 | OSC2 | OSC2 |
+| 16 | RC0 | RC0 | RC0 |
+| 17 | RC1 | RC1 | RC1 |
+| 18 | RC2 | RC2 | RC2 |
+| 19 | VLCD1 | VLCD1 | VLCD1 |
+| 20 | VLCDADJ | VLCDADJ | NC |
+| 21 | RD0 | RD0 | SEG00 |
+| 22 | RD1 | RD1 | SEG01 |
+| 23 | RD2 | RD2 | SEG02 |
+| 24 | RD3 | RD3 | SEG03 |
+| 25 | RD4 | RD4 | SEG04 |
+| 26 | RE0 | RE0 | SEG05 |
+| 27 | RE1 | RE1 | SEG06 |
+| 28 | RE2 | RE2 | SEG07 |
+| 29 | RE3 | RE3 | SEG08 |
+| 30 | RE4 | RE4 | SEG09 |
+| 31 | RE5 | RE5 | SEG10 |
+| 32 | RE6 | RE6 | SEG11 |
+| 33 | RF0 | RF0 | SEG12 |
+| 34 | RF1 | RF1 | SEG13 |
+| 35 | RF2 | RF2 | SEG14 |
+| 36 | RF3 | RF3 | SEG15 |
+| 37 | RF4 | RF4 | SEG16 |
+| 38 | RF5 | RF5 | SEG17 |
+| 39 | RF6 | RF6 | SEG18 |
+| 40 | RF7 | RF7 | SEG19 |
+| 41 | RG0 | RG0 | SEG20 |
+| 42 | RG1 | RG1 | SEG21 |
+| 43 | RG2 | RG2 | SEG22 |
+| 44 | RG3 | RG3 | SEG23 |
+| 45 | RG4 | RG4 | SEG24 |
+| 46 | RG5 | RG5 | SEG25 |
+| 47 | RG6 | RG6 | SEG26 |
+| 48 | RD5 | RD5 | COM3 |
+| 49 | RD6 | RD6 | COM2 |
+| 50 | RD7 | RD7 | COM1 |
+| 51 | COM0 | COM0 | COM0 |
+| 52 | VDD | VDD | Vdd |
+| 53 | RB6 | RB6 | RB6 |
+| 54 | RB7 | RB7 | RB7 |
+| 55 | RB5 | RB5 | RB5 |
+| 56 | RB4 | RB4 | RB4 |
+| 57 | MCLR | MCLR | MCLR |
+| 58 | RB3 | RB3 | RB3 |
+| 59 | RB2 | RB2 | RB2 |
+| 60 | RA0 | RA0 | RA0 |
+| 61 | RA1 | RA1 | RA1 |
+| 62 | VSS | VSS | Vss |
+| 63 | RA2 | RA2 | RA2 |
+| 64 | RA3 | RA3 | RA3 |
 
-## G3 — 32 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 57:VDD
+## G9 — 12 CPN · power: 9:VSS, 10:VDD, 38:VDD, 41:VSS
 
-| broche | PIC32MX120F064H | PIC32MX130F128H | PIC32MX150F256H | PIC32MX170F512H | PIC32MX230F128H | PIC32MX250F256H | PIC32MX270F512H | PIC32MX330F064H | PIC32MX350F128H | PIC32MX350F256H | PIC32MX370F512H | PIC32MX430F064H | PIC32MX450F128H | PIC32MX450F256H | PIC32MX470F512H | PIC32MX530F128H | PIC32MX534F064H | PIC32MX550F256H | PIC32MX564F064H | PIC32MX564F128H | PIC32MX570F512H | PIC32MX575F256H | PIC32MX575F512H | PIC32MX664F064H | PIC32MX664F128H | PIC32MX675F256H | PIC32MX675F512H | PIC32MX695F512H | PIC32MX764F128H | PIC32MX775F256H | PIC32MX775F512H | PIC32MX795F512H |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 |
-| 2 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 |
-| 3 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 |
-| 4 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 |
-| 5 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 |
-| 6 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 |
-| 7 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR |
-| 8 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 |
-| 9 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 10 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 11 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 |
-| 12 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 |
-| 13 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 |
-| 14 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 |
-| 15 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 |
-| 16 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 |
-| 17 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 |
-| 18 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 |
-| 19 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
-| 20 | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
-| 21 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 |
-| 22 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 |
-| 23 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 |
-| 24 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 |
-| 25 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 26 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 27 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 |
-| 28 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 |
-| 29 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 |
-| 30 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 |
-| 31 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 |
-| 32 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 |
-| 33 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 |
-| 34 | RF2 | RF2 | RF2 | RF2 | VBUS | VBUS | VBUS | RF2 | RF2 | RF2 | RF2 | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS |
-| 35 | RF6 | RF6 | RF6 | RF6 | VUSB3V3 | VUSB3V3 | VUSB3V3 | RF6 | RF6 | RF6 | RF6 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
-| 36 | RG3 | RG3 | RG3 | RG3 | D- | D- | D- | RG3 | RG3 | RG3 | RG3 | D- | D- | D- | D- | D- | RG3 | D- | RG3 | RG3 | D- | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 |
-| 37 | RG2 | RG2 | RG2 | RG2 | D+ | D+ | D+ | RG2 | RG2 | RG2 | RG2 | D+ | D+ | D+ | D+ | D+ | RG2 | D+ | RG2 | RG2 | D+ | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 |
-| 38 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 39 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 |
-| 40 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 |
-| 41 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 42 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 |
-| 43 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 |
-| 44 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 |
-| 45 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 |
-| 46 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 |
-| 47 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 |
-| 48 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 |
-| 49 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 |
-| 50 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 |
-| 51 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 |
-| 52 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 |
-| 53 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 |
-| 54 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 |
-| 55 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 |
-| 56 | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP |
-| 57 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 58 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 |
-| 59 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 |
-| 60 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 |
-| 61 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 |
-| 62 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 |
-| 63 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 |
-| 64 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 |
+| broche | PIC16F19195 | PIC16F19196 | PIC16F19197 | PIC16LF19195 | PIC16LF19196 | PIC16LF19197 | PIC18F65K40 | PIC18F66K40 | PIC18F67K40 | PIC18LF65K40 | PIC18LF66K40 | PIC18LF67K40 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | VLCD2 | VLCD2 | VLCD2 | VLCD2 | VLCD2 | VLCD2 | ANE1 | ANE1 | ANE1 | ANE1 | ANE1 | ANE1 |
+| 2 | VLCD1 | VLCD1 | VLCD1 | VLCD1 | VLCD1 | VLCD1 | ANE0 | ANE0 | ANE0 | ANE0 | ANE0 | ANE0 |
+| 3 | SEG42 | SEG42 | SEG42 | SEG42 | SEG42 | SEG42 | ANG0 | ANG0 | ANG0 | ANG0 | ANG0 | ANG0 |
+| 4 | SEG43 | SEG43 | SEG43 | SEG43 | SEG43 | SEG43 | ANG1 | ANG1 | ANG1 | ANG1 | ANG1 | ANG1 |
+| 5 | SEG44 | SEG44 | SEG44 | SEG44 | SEG44 | SEG44 | ANG2 | ANG2 | ANG2 | ANG2 | ANG2 | ANG2 |
+| 6 | SEG45 | SEG45 | SEG45 | SEG45 | SEG45 | SEG45 | ANG3 | ANG3 | ANG3 | ANG3 | ANG3 | ANG3 |
+| 7 | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP |
+| 8 | SEG26 | SEG26 | SEG26 | SEG26 | SEG26 | SEG26 | ANG4 | ANG4 | ANG4 | ANG4 | ANG4 | ANG4 |
+| 9 | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
+| 10 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
+| 11 | SEG25 | SEG25 | SEG25 | SEG25 | SEG25 | SEG25 | ANF7 | ANF7 | ANF7 | ANF7 | ANF7 | ANF7 |
+| 12 | SEG24 | SEG24 | SEG24 | SEG24 | SEG24 | SEG24 | ANF6 | ANF6 | ANF6 | ANF6 | ANF6 | ANF6 |
+| 13 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 |
+| 14 | SEG22 | SEG22 | SEG22 | SEG22 | SEG22 | SEG22 | ANF4 | ANF4 | ANF4 | ANF4 | ANF4 | ANF4 |
+| 15 | SEG21 | SEG21 | SEG21 | SEG21 | SEG21 | SEG21 | ANF3 | ANF3 | ANF3 | ANF3 | ANF3 | ANF3 |
+| 16 | SEG20 | SEG20 | SEG20 | SEG20 | SEG20 | SEG20 | ANF2 | ANF2 | ANF2 | ANF2 | ANF2 | ANF2 |
+| 17 | SEG19 | SEG19 | SEG19 | SEG19 | SEG19 | SEG19 | ANF1 | ANF1 | ANF1 | ANF1 | ANF1 | ANF1 |
+| 18 | SEG41 | SEG41 | SEG41 | SEG41 | SEG41 | SEG41 | ANF0 | ANF0 | ANF0 | ANF0 | ANF0 | ANF0 |
+| 19 | COM7 | COM7 | COM7 | COM7 | COM7 | COM7 | ANG7 | ANG7 | ANG7 | ANG7 | ANG7 | ANG7 |
+| 20 | COM6 | COM6 | COM6 | COM6 | COM6 | COM6 | ANG6 | ANG6 | ANG6 | ANG6 | ANG6 | ANG6 |
+| 21 | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ |
+| 22 | SEG34 | SEG34 | SEG34 | SEG34 | SEG34 | SEG34 | VREF- | VREF- | VREF- | VREF- | VREF- | VREF- |
+| 23 | SEG18 | SEG18 | SEG18 | SEG18 | SEG18 | SEG18 | ANA1 | ANA1 | ANA1 | ANA1 | ANA1 | ANA1 |
+| 24 | SEG33 | SEG33 | SEG33 | SEG33 | SEG33 | SEG33 | ANA0 | ANA0 | ANA0 | ANA0 | ANA0 | ANA0 |
+| 25 | COM5 | COM5 | COM5 | COM5 | COM5 | COM5 | RH1 | RH1 | RH1 | RH1 | RH1 | RH1 |
+| 26 | COM4 | COM4 | COM4 | COM4 | COM4 | COM4 | RH0 | RH0 | RH0 | RH0 | RH0 | RH0 |
+| 27 | VBAT | VBAT | VBAT | VBAT | VBAT | VBAT | ANA5 | ANA5 | ANA5 | ANA5 | ANA5 | ANA5 |
+| 28 | SEG14 | SEG14 | SEG14 | SEG14 | SEG14 | SEG14 | ANA4 | ANA4 | ANA4 | ANA4 | ANA4 | ANA4 |
+| 29 | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI |
+| 30 | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO |
+| 31 | SEG27 | SEG27 | SEG27 | SEG27 | SEG27 | SEG27 | IOCC6 | IOCC6 | IOCC6 | IOCC6 | IOCC6 | IOCC6 |
+| 32 | SEG28 | SEG28 | SEG28 | SEG28 | SEG28 | SEG28 | IOCC7 | IOCC7 | IOCC7 | IOCC7 | IOCC7 | IOCC7 |
+| 33 | SEG13 | SEG13 | SEG13 | SEG13 | SEG13 | SEG13 | IOCC2 | IOCC2 | IOCC2 | IOCC2 | IOCC2 | IOCC2 |
+| 34 | SEG17 | SEG17 | SEG17 | SEG17 | SEG17 | SEG17 | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C |
+| 35 | SEG16 | SEG16 | SEG16 | SEG16 | SEG16 | SEG16 | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C |
+| 36 | SEG12 | SEG12 | SEG12 | SEG12 | SEG12 | SEG12 | IOCC5 | IOCC5 | IOCC5 | IOCC5 | IOCC5 | IOCC5 |
+| 37 | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT |
+| 38 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 39 | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN |
+| 40 | CLKOUT | CLKOUT | CLKOUT | CLKOUT | CLKOUT | CLKOUT | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 |
+| 41 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 42 | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK |
+| 43 | SEG29 | SEG29 | SEG29 | SEG29 | SEG29 | SEG29 | ANB5 | ANB5 | ANB5 | ANB5 | ANB5 | ANB5 |
+| 44 | SEG11 | SEG11 | SEG11 | SEG11 | SEG11 | SEG11 | ANB4 | ANB4 | ANB4 | ANB4 | ANB4 | ANB4 |
+| 45 | SEG10 | SEG10 | SEG10 | SEG10 | SEG10 | SEG10 | ANB3 | ANB3 | ANB3 | ANB3 | ANB3 | ANB3 |
+| 46 | SEG9 | SEG9 | SEG9 | SEG9 | SEG9 | SEG9 | ANB2 | ANB2 | ANB2 | ANB2 | ANB2 | ANB2 |
+| 47 | SEG8 | SEG8 | SEG8 | SEG8 | SEG8 | SEG8 | ANB1 | ANB1 | ANB1 | ANB1 | ANB1 | ANB1 |
+| 48 | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD |
+| 49 | SEG7 | SEG7 | SEG7 | SEG7 | SEG7 | SEG7 | AND7 | AND7 | AND7 | AND7 | AND7 | AND7 |
+| 50 | SEG6 | SEG6 | SEG6 | SEG6 | SEG6 | SEG6 | AND6 | AND6 | AND6 | AND6 | AND6 | AND6 |
+| 51 | SEG5 | SEG5 | SEG5 | SEG5 | SEG5 | SEG5 | AND5 | AND5 | AND5 | AND5 | AND5 | AND5 |
+| 52 | SEG4 | SEG4 | SEG4 | SEG4 | SEG4 | SEG4 | AND4 | AND4 | AND4 | AND4 | AND4 | AND4 |
+| 53 | SEG3 | SEG3 | SEG3 | SEG3 | SEG3 | SEG3 | AND3 | AND3 | AND3 | AND3 | AND3 | AND3 |
+| 54 | SEG2 | SEG2 | SEG2 | SEG2 | SEG2 | SEG2 | AND2 | AND2 | AND2 | AND2 | AND2 | AND2 |
+| 55 | SEG1 | SEG1 | SEG1 | SEG1 | SEG1 | SEG1 | AND1 | AND1 | AND1 | AND1 | AND1 | AND1 |
+| 56 | SEG47 | SEG47 | SEG47 | SEG47 | SEG47 | SEG47 | RH3 | RH3 | RH3 | RH3 | RH3 | RH3 |
+| 57 | SEG46 | SEG46 | SEG46 | SEG46 | SEG46 | SEG46 | RH2 | RH2 | RH2 | RH2 | RH2 | RH2 |
+| 58 | SEG0 | SEG0 | SEG0 | SEG0 | SEG0 | SEG0 | AND0 | AND0 | AND0 | AND0 | AND0 | AND0 |
+| 59 | SEG31 | SEG31 | SEG31 | SEG31 | SEG31 | SEG31 | ANE7 | ANE7 | ANE7 | ANE7 | ANE7 | ANE7 |
+| 60 | COM3 | COM3 | COM3 | COM3 | COM3 | COM3 | ANE6 | ANE6 | ANE6 | ANE6 | ANE6 | ANE6 |
+| 61 | COM2 | COM2 | COM2 | COM2 | COM2 | COM2 | ANE5 | ANE5 | ANE5 | ANE5 | ANE5 | ANE5 |
+| 62 | COM1 | COM1 | COM1 | COM1 | COM1 | COM1 | ANE4 | ANE4 | ANE4 | ANE4 | ANE4 | ANE4 |
+| 63 | COM0 | COM0 | COM0 | COM0 | COM0 | COM0 | ANE3 | ANE3 | ANE3 | ANE3 | ANE3 | ANE3 |
+| 64 | VLCD3 | VLCD3 | VLCD3 | VLCD3 | VLCD3 | VLCD3 | ANE2 | ANE2 | ANE2 | ANE2 | ANE2 | ANE2 |
 
-## G2 — 45 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS
+## G15 — 4 CPN · power: 9:VSS, 10:VDD, 26:VDD, 38:VDD, 56:VSS
 
-| broche | PIC24FJ1024GA606 | PIC24FJ1024GB606 | PIC24FJ128DA106 | PIC24FJ128DA206 | PIC24FJ128GA006 | PIC24FJ128GA106 | PIC24FJ128GA306 | PIC24FJ128GA606 | PIC24FJ128GB106 | PIC24FJ128GB206 | PIC24FJ128GB606 | PIC24FJ128GL306 | PIC24FJ128GL406 | PIC24FJ128GU406 | PIC24FJ192GA106 | PIC24FJ192GB106 | PIC24FJ256DA106 | PIC24FJ256DA206 | PIC24FJ256GA106 | PIC24FJ256GA606 | PIC24FJ256GB106 | PIC24FJ256GB206 | PIC24FJ256GB606 | PIC24FJ256GL406 | PIC24FJ256GU406 | PIC24FJ512GA606 | PIC24FJ512GB606 | PIC24FJ512GL406 | PIC24FJ512GU406 | PIC24FJ64GA006 | PIC24FJ64GA106 | PIC24FJ64GA306 | PIC24FJ64GB106 | PIC24FJ64GL306 | PIC24FJ96GA006 | PIC32MX320F032H | PIC32MX320F064H | PIC32MX320F128H | PIC32MX340F128H | PIC32MX340F256H | PIC32MX340F512H | PIC32MX420F032H | PIC32MX440F128H | PIC32MX440F256H | PIC32MX440F512H |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | IC4 | IC4 | VSYNC | VSYNC | PMD5 | CN63 | PMD5 | IC4 | PMD5 | PMD5 | IC4 | LCDBIAS2 | LCDBIAS2 | LCDBIAS2 | CN63 | PMD5 | VSYNC | VSYNC | CN63 | IC4 | PMD5 | PMD5 | IC4 | LCDBIAS2 | LCDBIAS2 | IC4 | IC4 | LCDBIAS2 | LCDBIAS2 | PMD5 | CN63 | PMD5 | PMD5 | LCDBIAS2 | PMD5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 |
-| 2 | SCL3 | SCL3 | GD12 | GD12 | PMD6 | SCL3 | PMD6 | SCL3 | SCL3 | SCL3 | SCL3 | LCDBIAS1 | LCDBIAS1 | LCDBIAS1 | SCL3 | SCL3 | GD12 | GD12 | SCL3 | SCL3 | SCL3 | SCL3 | SCL3 | LCDBIAS1 | LCDBIAS1 | SCL3 | SCL3 | LCDBIAS1 | LCDBIAS1 | PMD6 | SCL3 | PMD6 | SCL3 | LCDBIAS1 | PMD6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 |
-| 3 | SDA3 | SDA3 | GD13 | GD13 | PMD7 | SDA3 | PMD7 | SDA3 | SDA3 | SDA3 | SDA3 | LCDBIAS0 | LCDBIAS0 | LCDBIAS0 | SDA3 | SDA3 | GD13 | GD13 | SDA3 | SDA3 | SDA3 | SDA3 | SDA3 | LCDBIAS0 | LCDBIAS0 | SDA3 | SDA3 | LCDBIAS0 | LCDBIAS0 | PMD7 | SDA3 | PMD7 | SDA3 | LCDBIAS0 | PMD7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 |
-| 4 | C1IND | C1IND | C1IND | C1IND | PMA5 | PMA5 | C1IND | C1IND | C1IND | C1IND | C1IND | SEG0 | SEG0 | SEG0 | PMA5 | C1IND | C1IND | C1IND | PMA5 | C1IND | C1IND | C1IND | C1IND | SEG0 | SEG0 | C1IND | C1IND | SEG0 | SEG0 | PMA5 | PMA5 | C1IND | C1IND | SEG0 | PMA5 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 |
-| 5 | C1INC | C1INC | C1INC | C1INC | PMA4 | C1INC | VLCAP1 | C1INC | C1INC | C1INC | C1INC | VLCAP1 | VLCAP1 | VLCAP1 | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | VLCAP1 | VLCAP1 | C1INC | C1INC | VLCAP1 | VLCAP1 | PMA4 | C1INC | VLCAP1 | C1INC | VLCAP1 | PMA4 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 |
-| 6 | C2IND | C2IND | C2IND | C2IND | PMA3 | C2IND | VLCAP2 | C2IND | C2IND | C2IND | C2IND | VLCAP2 | VLCAP2 | VLCAP2 | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | VLCAP2 | VLCAP2 | C2IND | C2IND | VLCAP2 | VLCAP2 | PMA3 | C2IND | VLCAP2 | C2IND | VLCAP2 | PMA3 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 |
-| 7 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR |
-| 8 | C1INC | C1INC | C2INC | C2INC | PMA2 | C2INC | C2INC | C1INC | RP27 | C2INC | C1INC | SEG1 | SEG1 | SEG1 | C2INC | RP27 | C2INC | C2INC | C2INC | C1INC | RP27 | C2INC | C1INC | SEG1 | SEG1 | C1INC | C1INC | SEG1 | SEG1 | PMA2 | C2INC | C2INC | RP27 | SEG1 | PMA2 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 |
-| 9 | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | Vss | VSS | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 10 | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 11 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | C1IN+ | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | C1IN+ | PGEC3 | PGEC3 | PGEC3 | PGC3 | C1IN+ | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 |
-| 12 | PGED3 | PGED3 | PGED3 | PGED3 | C1IN- | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGD3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | C1IN- | PGED3 | PGED3 | PGED3 | PGD3 | C1IN- | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 |
-| 13 | AN3 | AN3 | AN3 | AN3 | C2IN+ | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | SEG4 | SEG4 | SEG4 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | SEG4 | SEG4 | AN3 | AN3 | SEG4 | SEG4 | C2IN+ | AN3 | AN3 | AN3 | SEG4 | C2IN+ | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 |
-| 14 | AN2 | AN2 | AN2 | AN2 | C2IN- | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | SEG5 | SEG5 | SEG5 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | SEG5 | SEG5 | AN2 | AN2 | SEG5 | SEG5 | C2IN- | AN2 | AN2 | AN2 | SEG5 | C2IN- | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 |
-| 15 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGC1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 |
-| 16 | PGED1 | PGED1 | PGED1 | PGED1 | PGD1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGD1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGD1 | PGED1 | PGED1 | PGED1 | PGD1 | PGD1 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 |
-| 17 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGC2 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 |
-| 18 | PGED2 | PGED2 | PGED2 | PGED2 | PGD2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGD2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGD2 | PGED2 | PGED2 | PGED2 | PGD2 | PGD2 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 |
-| 19 | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVdd | AVdd | AVDD | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVdd | AVDD | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVdd | AVdd | AVdd | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
-| 20 | AVss | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVss | AVss | AVSS | AVss | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVSS | AVss | AVss | AVss | AVSS | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVss | AVss | AVss | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
-| 21 | AN8 | AN8 | AN8 | AN8 | U2CTS | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | COM7 | COM7 | COM7 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | COM7 | COM7 | AN8 | AN8 | COM7 | COM7 | U2CTS | AN8 | AN8 | AN8 | COM7 | U2CTS | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 |
-| 22 | AN9 | AN9 | AN9 | AN9 | PMA7 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | COM6 | COM6 | COM6 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | COM6 | COM6 | AN9 | AN9 | COM6 | COM6 | PMA7 | AN9 | AN9 | AN9 | COM6 | PMA7 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 |
-| 23 | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 |
-| 24 | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 |
-| 25 | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | Vss | VSS | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 26 | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 27 | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 |
-| 28 | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 |
-| 29 | AN14 | AN14 | AN14 | AN14 | PMA1 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | SEG8 | SEG8 | SEG8 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | SEG8 | SEG8 | AN14 | AN14 | SEG8 | SEG8 | PMA1 | AN14 | AN14 | AN14 | SEG8 | PMA1 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 |
-| 30 | AN15 | AN15 | AN15 | AN15 | PMA0 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | SEG9 | SEG9 | SEG9 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | SEG9 | SEG9 | AN15 | AN15 | SEG9 | SEG9 | PMA0 | AN15 | AN15 | AN15 | SEG9 | PMA0 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 |
-| 31 | RP10 | RP10 | SDA2 | SDA2 | PMA9 | SDA2 | RP10 | RP10 | SDA2 | SDA2 | RP10 | SEG10 | SEG10 | SEG10 | SDA2 | SDA2 | SDA2 | SDA2 | SDA2 | RP10 | SDA2 | SDA2 | RP10 | SEG10 | SEG10 | RP10 | RP10 | SEG10 | SEG10 | PMA9 | SDA2 | RP10 | SDA2 | SEG10 | PMA9 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 |
-| 32 | RP17 | RP17 | SCL2 | SCL2 | PMA8 | SCL2 | PMA8 | RP17 | SCL2 | SCL2 | RP17 | SEG11 | SEG11 | SEG11 | SCL2 | SCL2 | SCL2 | SCL2 | SCL2 | RP17 | SCL2 | SCL2 | RP17 | SEG11 | SEG11 | RP17 | RP17 | SEG11 | SEG11 | PMA8 | SCL2 | PMA8 | SCL2 | SEG11 | PMA8 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 |
-| 33 | RP16 | RP16 | RP16 | RP16 | U1TX | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | SEG12 | SEG12 | SEG12 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | SEG12 | SEG12 | RP16 | RP16 | SEG12 | SEG12 | U1TX | RP16 | RP16 | RP16 | SEG12 | U1TX | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 |
-| 34 | RP30 | Vbus | VBUS | VBUS | U1RX | RP30 | RP30 | RP30 | Vbus | VBUS | Vbus | SEG40 | SEG41 | VBUS | RP30 | Vbus | VBUS | VBUS | RP30 | RP30 | Vbus | VBUS | Vbus | SEG41 | VBUS | RP30 | Vbus | SEG41 | VBUS | U1RX | RP30 | RP30 | Vbus | SEG40 | U1RX | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | VBUS | VBUS | VBUS | VBUS |
-| 35 | INT0 | Vusb3v3 | VUSB | VUSB | U1RTS | ASCK1 | INT0 | INT0 | Vusb | VUSB | Vusb3v3 | RP5 | INT0 | VUSB3V3 | ASCK1 | Vusb | VUSB | VUSB | ASCK1 | INT0 | Vusb | VUSB | Vusb3v3 | INT0 | VUSB3V3 | INT0 | Vusb3v3 | INT0 | VUSB3V3 | U1RTS | ASCK1 | INT0 | Vusb | RP5 | U1RTS | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
-| 36 | SDA1 | D- | D- | D- | SDA1 | SDA1 | SEG47 | SDA1 | D- | D- | D- | SEG47 | SEG47 | D- | SDA1 | D- | D- | D- | SDA1 | SDA1 | D- | D- | D- | SEG47 | D- | SDA1 | D- | SEG47 | D- | SDA1 | SDA1 | SEG47 | D- | SEG47 | SDA1 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 |
-| 37 | SCL1 | D+ | D+ | D+ | SCL1 | SCL1 | SEG28 | SCL1 | D+ | D+ | D+ | SEG28 | SEG28 | D+ | SCL1 | D+ | D+ | D+ | SCL1 | SCL1 | D+ | D+ | D+ | SEG28 | D+ | SCL1 | D+ | SEG28 | D+ | SCL1 | SCL1 | SEG28 | D+ | SEG28 | SCL1 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 |
-| 38 | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 39 | OSCI | OSCI | OSCI | OSCI | OSC1 | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSC1 | OSC1 | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSC1 | OSC1 | OSCI | OSCI | OSC1 | OSC1 | OSC1 | OSCI | OSCI | OSCI | OSCI | OSC1 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 |
-| 40 | OSCO | OSCO | OSCO | OSCO | OSC2 | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSC2 | OSC2 | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSC2 | OSC2 | OSCO | OSCO | OSC2 | OSC2 | OSC2 | OSCO | OSCO | OSCO | OSCO | OSC2 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 |
-| 41 | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | Vss | VSS | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 42 | CLC4OUT | CLC4OUT | RTCC | RTCC | IC1 | RTCC | RP2 | CLC4OUT | RTCC | RTCC | CLC4OUT | SEG13 | SEG13 | SEG13 | RTCC | RTCC | RTCC | RTCC | RTCC | CLC4OUT | RTCC | RTCC | CLC4OUT | SEG13 | SEG13 | CLC4OUT | CLC4OUT | SEG13 | SEG13 | IC1 | RTCC | RP2 | RTCC | SEG13 | IC1 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 |
-| 43 | RP4 | RP4 | DPLN | DPLN | IC2 | RP4 | RP4 | RP4 | DPLN | DPLN | RP4 | SEG14 | SEG14 | SEG14 | RP4 | DPLN | DPLN | DPLN | RP4 | RP4 | DPLN | DPLN | RP4 | SEG14 | SEG14 | RP4 | RP4 | SEG14 | SEG14 | IC2 | RP4 | RP4 | DPLN | SEG14 | IC2 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 |
-| 44 | RP3 | RP3 | SCL1 | SCL1 | IC3 | RP3 | RP3 | RP3 | SCL1 | SCL1 | RP3 | SEG15 | SEG15 | SEG15 | RP3 | SCL1 | SCL1 | SCL1 | RP3 | RP3 | SCL1 | SCL1 | RP3 | SEG15 | SEG15 | RP3 | RP3 | SEG15 | SEG15 | IC3 | RP3 | RP3 | SCL1 | SEG15 | IC3 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 |
-| 45 | RP12 | RP12 | RP12 | RP12 | IC4 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | SEG16 | SEG16 | SEG16 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | SEG16 | SEG16 | RP12 | RP12 | SEG16 | SEG16 | IC4 | RP12 | RP12 | RP12 | SEG16 | IC4 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 |
-| 46 | CLC3OUT | CLC3OUT | DMH | DMH | OC1 | RP11 | RP11 | CLC3OUT | DMH | DMH | CLC3OUT | SEG17 | SEG17 | SEG17 | RP11 | DMH | DMH | DMH | RP11 | CLC3OUT | DMH | DMH | CLC3OUT | SEG17 | SEG17 | CLC3OUT | CLC3OUT | SEG17 | SEG17 | OC1 | RP11 | RP11 | DMH | SEG17 | OC1 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 |
-| 47 | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 |
-| 48 | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 |
-| 49 | RP24 | RP24 | VCPCON | VCPCON | OC2 | RP24 | RP24 | RP24 | Vcpcon | VCPCON | RP24 | SEG20 | SEG20 | SEG20 | RP24 | Vcpcon | VCPCON | VCPCON | RP24 | RP24 | Vcpcon | VCPCON | RP24 | SEG20 | SEG20 | RP24 | RP24 | SEG20 | SEG20 | OC2 | RP24 | RP24 | Vcpcon | SEG20 | OC2 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 |
-| 50 | RP23 | RP23 | DPH | DPH | OC3 | RP23 | RP23 | RP23 | DPH | DPH | RP23 | SEG21 | SEG21 | SEG21 | RP23 | DPH | DPH | DPH | RP23 | RP23 | DPH | DPH | RP23 | SEG21 | SEG21 | RP23 | RP23 | SEG21 | SEG21 | OC3 | RP23 | RP23 | DPH | SEG21 | OC3 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 |
-| 51 | RP22 | RP22 | RP22 | RP22 | PMBE | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | SEG22 | SEG22 | SEG22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | SEG22 | SEG22 | RP22 | RP22 | SEG22 | SEG22 | PMBE | RP22 | RP22 | RP22 | SEG22 | PMBE | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 |
-| 52 | RP25 | RP25 | RP25 | RP25 | PMWR | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | SEG23 | SEG23 | SEG23 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | SEG23 | SEG23 | RP25 | RP25 | SEG23 | SEG23 | PMWR | RP25 | RP25 | RP25 | SEG23 | PMWR | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 |
-| 53 | RP20 | RP20 | RP20 | RP20 | PMRD | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | SEG24 | SEG24 | SEG24 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | SEG24 | SEG24 | RP20 | RP20 | SEG24 | SEG24 | PMRD | RP20 | RP20 | RP20 | SEG24 | PMRD | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 |
-| 54 | C3INB | C3INB | C3INB | C3INB | CN15 | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | SEG25 | SEG25 | SEG25 | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | SEG25 | SEG25 | C3INB | C3INB | SEG25 | SEG25 | CN15 | C3INB | C3INB | C3INB | SEG25 | CN15 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 |
-| 55 | C3INA | C3INA | C3INA | C3INA | CN16 | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | SEG26 | SEG26 | SEG26 | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | SEG26 | SEG26 | C3INA | C3INA | SEG26 | SEG26 | CN16 | C3INA | C3INA | C3INA | SEG26 | CN16 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 |
-| 56 | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | Vcap | Vcap | VCAP | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | Vcap | VCAP | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | Vcap | Vcap | Vcap | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE |
-| 57 | NC | NC | ENVREG | ENVREG | ENVREG | ENVREG | VBAT | NC | ENVREG | ENVREG | NC | AN16 | RH0 | RH0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | NC | ENVREG | ENVREG | NC | RH0 | RH0 | NC | NC | RH0 | RH0 | ENVREG | ENVREG | VBAT | ENVREG | AN16 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG |
-| 58 | U5CTS | U5CTS | GD10 | GD10 | RF0 | CN68 | SEG27 | U5CTS | Vbusst | VBUSST | U5CTS | SEG27 | SEG27 | SEG27 | CN68 | Vbusst | GD10 | GD10 | CN68 | U5CTS | Vbusst | VBUSST | U5CTS | SEG27 | SEG27 | U5CTS | U5CTS | SEG27 | SEG27 | RF0 | CN68 | SEG27 | Vbusst | SEG27 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 |
-| 59 | IOCF1 | IOCF1 | GD11 | GD11 | RF1 | CN69 | COM4 | IOCF1 | Vcmpst2 | VCMPST2 | IOCF1 | COM4 | COM4 | COM4 | CN69 | Vcmpst2 | GD11 | GD11 | CN69 | IOCF1 | Vcmpst2 | VCMPST2 | IOCF1 | COM4 | COM4 | IOCF1 | IOCF1 | COM4 | COM4 | RF1 | CN69 | COM4 | Vcmpst2 | COM4 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 |
-| 60 | PMD0 | PMD0 | GD0 | GD0 | PMD0 | CN58 | COM3 | PMD0 | PMD0 | PMD0 | PMD0 | COM3 | COM3 | COM3 | CN58 | PMD0 | GD0 | GD0 | CN58 | PMD0 | PMD0 | PMD0 | PMD0 | COM3 | COM3 | PMD0 | PMD0 | COM3 | COM3 | PMD0 | CN58 | COM3 | PMD0 | COM3 | PMD0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 |
-| 61 | PMD1 | PMD1 | GD1 | GD1 | PMD1 | CN59 | COM2 | PMD1 | PMD1 | PMD1 | PMD1 | COM2 | COM2 | COM2 | CN59 | PMD1 | GD1 | GD1 | CN59 | PMD1 | PMD1 | PMD1 | PMD1 | COM2 | COM2 | PMD1 | PMD1 | COM2 | COM2 | PMD1 | CN59 | COM2 | PMD1 | COM2 | PMD1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 |
-| 62 | PMD2 | PMD2 | GD2 | GD2 | PMD2 | CN60 | COM1 | PMD2 | PMD2 | PMD2 | PMD2 | COM1 | COM1 | COM1 | CN60 | PMD2 | GD2 | GD2 | CN60 | PMD2 | PMD2 | PMD2 | PMD2 | COM1 | COM1 | PMD2 | PMD2 | COM1 | COM1 | PMD2 | CN60 | COM1 | PMD2 | COM1 | PMD2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 |
-| 63 | CTED9 | CTED9 | GD3 | GD3 | PMD3 | CN61 | COM0 | CTED9 | PMD3 | PMD3 | CTED9 | COM0 | COM0 | COM0 | CN61 | PMD3 | GD3 | GD3 | CN61 | CTED9 | PMD3 | PMD3 | CTED9 | COM0 | COM0 | CTED9 | CTED9 | COM0 | COM0 | PMD3 | CN61 | COM0 | PMD3 | COM0 | PMD3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 |
-| 64 | LVDIN | LVDIN | HSYNC | HSYNC | PMD4 | CN62 | LVDIN | LVDIN | PMD4 | PMD4 | LVDIN | SEG63 | SEG63 | SEG63 | CN62 | PMD4 | HSYNC | HSYNC | CN62 | LVDIN | PMD4 | PMD4 | LVDIN | SEG63 | SEG63 | LVDIN | LVDIN | SEG63 | SEG63 | PMD4 | CN62 | LVDIN | PMD4 | SEG63 | PMD4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 |
-
-## G22 — 2 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 21:VSS, 26:VDD, 38:VDD, 41:VSS
-
-| broche | PIC24FJ128GC006 | PIC24FJ64GC006 |
-|---|---|---|
-| 1 | CTED4 | CTED4 |
-| 2 | PMD6 | PMD6 |
-| 3 | PMD7 | PMD7 |
-| 4 | BGBUF2 | BGBUF2 |
-| 5 | VLCAP1 | VLCAP1 |
-| 6 | VLCAP2 | VLCAP2 |
-| 7 | MCLR | MCLR |
-| 8 | AN49 | AN49 |
-| 9 | VSS | VSS |
-| 10 | VDD | VDD |
-| 11 | PGEC3 | PGEC3 |
-| 12 | PGED3 | PGED3 |
-| 13 | AN3 | AN3 |
-| 14 | AN2 | AN2 |
-| 15 | PGEC1 | PGEC1 |
-| 16 | PGED1 | PGED1 |
-| 17 | PGEC2 | PGEC2 |
-| 18 | PGED2 | PGED2 |
-| 19 | AVDD | AVDD |
-| 20 | AVSS | AVSS |
-| 21 | SVSS | SVSS |
-| 22 | CH0+ | CH0+ |
-| 23 | CH0- | CH0- |
-| 24 | CH1+ | CH1+ |
-| 25 | CH1- | CH1- |
-| 26 | SVDD | SVDD |
-| 27 | TCK | TCK |
-| 28 | TDI | TDI |
-| 29 | TDO | TDO |
-| 30 | AN15 | AN15 |
-| 31 | AN11 | AN11 |
-| 32 | CVREF | CVREF |
-| 33 | AN30 | AN30 |
-| 34 | VBUS | VBUS |
-| 35 | VUSB3V3 | VUSB3V3 |
-| 36 | D- | D- |
-| 37 | D+ | D+ |
-| 38 | VDD | VDD |
-| 39 | OSCI | OSCI |
-| 40 | OSCO | OSCO |
-| 41 | VSS | VSS |
-| 42 | AN40 | AN40 |
-| 43 | AN24 | AN24 |
-| 44 | AN41 | AN41 |
-| 45 | TMS | TMS |
-| 46 | AN43 | AN43 |
-| 47 | SOSCI | SOSCI |
-| 48 | SOSCO | SOSCO |
-| 49 | SEG20 | SEG20 |
-| 50 | AN25 | AN25 |
-| 51 | AN44 | AN44 |
-| 52 | AN47 | AN47 |
-| 53 | AN48 | AN48 |
-| 54 | AN34 | AN34 |
-| 55 | AN20 | AN20 |
-| 56 | VCAP | VCAP |
-| 57 | VBAT | VBAT |
-| 58 | COM7 | COM7 |
-| 59 | COM4 | COM4 |
-| 60 | COM3 | COM3 |
-| 61 | COM2 | COM2 |
-| 62 | COM1 | COM1 |
-| 63 | COM0 | COM0 |
-| 64 | HLVDIN | HLVDIN |
+| broche | PIC18F65J94 | PIC18F66J94 | PIC18F66J99 | PIC18F67J94 |
+|---|---|---|---|---|
+| 1 | RE1 | RE1 | RE1 | RE1 |
+| 2 | RE0 | RE0 | RE0 | RE0 |
+| 3 | RG0 | RG0 | RG0 | RG0 |
+| 4 | RG1 | RG1 | RG1 | RG1 |
+| 5 | RG2 | RG2 | RG2 | RG2 |
+| 6 | RG3 | RG3 | RG3 | RG3 |
+| 7 | MCLR | MCLR | MCLR | MCLR |
+| 8 | RG4 | RG4 | RG4 | RG4 |
+| 9 | Vss | Vss | Vss | Vss |
+| 10 | Vddcore | Vddcore | Vddcore | Vddcore |
+| 11 | RF7 | RF7 | RF7 | RF7 |
+| 12 | RF6 | RF6 | RF6 | RF6 |
+| 13 | RF5 | RF5 | RF5 | RF5 |
+| 14 | RF4 | RF4 | RF4 | RF4 |
+| 15 | RF3 | RF3 | RF3 | RF3 |
+| 16 | RF2 | RF2 | RF2 | RF2 |
+| 17 | Vusb | Vusb | Vusb | Vusb |
+| 18 | Vbat | Vbat | Vbat | Vbat |
+| 19 | CVREF+ | CVREF+ | CVREF+ | CVREF+ |
+| 20 | CVREF- | CVREF- | CVREF- | CVREF- |
+| 21 | RA3 | RA3 | RA3 | RA3 |
+| 22 | RA2 | RA2 | RA2 | RA2 |
+| 23 | RA1 | RA1 | RA1 | RA1 |
+| 24 | RA0 | RA0 | RA0 | RA0 |
+| 25 | VSEL1 | VSEL1 | VSEL1 | VSEL1 |
+| 26 | Vdd | Vdd | Vdd | Vdd |
+| 27 | RA5 | RA5 | RA5 | RA5 |
+| 28 | RA4 | RA4 | RA4 | RA4 |
+| 29 | RC1 | RC1 | RC1 | RC1 |
+| 30 | RC0 | RC0 | RC0 | RC0 |
+| 31 | RC6 | RC6 | RC6 | RC6 |
+| 32 | RC7 | RC7 | RC7 | RC7 |
+| 33 | RC2 | RC2 | RC2 | RC2 |
+| 34 | RC3 | RC3 | RC3 | RC3 |
+| 35 | RC4 | RC4 | RC4 | RC4 |
+| 36 | RC5 | RC5 | RC5 | RC5 |
+| 37 | RB7 | RB7 | RB7 | RB7 |
+| 38 | Vdd | Vdd | Vdd | Vdd |
+| 39 | RA7 | RA7 | RA7 | RA7 |
+| 40 | RA6 | RA6 | RA6 | RA6 |
+| 41 | VSEL3b | VSEL3b | VSEL3b | VSEL3b |
+| 42 | RB6 | RB6 | RB6 | RB6 |
+| 43 | RB5 | RB5 | RB5 | RB5 |
+| 44 | RB4 | RB4 | RB4 | RB4 |
+| 45 | RB3 | RB3 | RB3 | RB3 |
+| 46 | RB2 | RB2 | RB2 | RB2 |
+| 47 | RB1 | RB1 | RB1 | RB1 |
+| 48 | RB0 | RB0 | RB0 | RB0 |
+| 49 | RD7 | RD7 | RD7 | RD7 |
+| 50 | RD6 | RD6 | RD6 | RD6 |
+| 51 | RD5 | RD5 | RD5 | RD5 |
+| 52 | RD4 | RD4 | RD4 | RD4 |
+| 53 | RD3 | RD3 | RD3 | RD3 |
+| 54 | RD2 | RD2 | RD2 | RD2 |
+| 55 | RD1 | RD1 | RD1 | RD1 |
+| 56 | Vss | Vss | Vss | Vss |
+| 57 | VSEL0 | VSEL0 | VSEL0 | VSEL0 |
+| 58 | RD0 | RD0 | RD0 | RD0 |
+| 59 | RE7 | RE7 | RE7 | RE7 |
+| 60 | RE6 | RE6 | RE6 | RE6 |
+| 61 | RE5 | RE5 | RE5 | RE5 |
+| 62 | RE4 | RE4 | RE4 | RE4 |
+| 63 | RE3 | RE3 | RE3 | RE3 |
+| 64 | RE2 | RE2 | RE2 | RE2 |
 
 ## G4 — 24 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VDD, 26:VSS, 40:VSS, 41:VDD, 56:VSS, 57:VDD
 
@@ -514,6 +514,351 @@
 | 63 | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI |
 | 64 | RP45 | RP45 | RP45 | RP45 | RP45 | RP45 | RP45 | RP45 |
 
+## G2 — 45 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS
+
+| broche | PIC24FJ1024GA606 | PIC24FJ1024GB606 | PIC24FJ128DA106 | PIC24FJ128DA206 | PIC24FJ128GA006 | PIC24FJ128GA106 | PIC24FJ128GA306 | PIC24FJ128GA606 | PIC24FJ128GB106 | PIC24FJ128GB206 | PIC24FJ128GB606 | PIC24FJ128GL306 | PIC24FJ128GL406 | PIC24FJ128GU406 | PIC24FJ192GA106 | PIC24FJ192GB106 | PIC24FJ256DA106 | PIC24FJ256DA206 | PIC24FJ256GA106 | PIC24FJ256GA606 | PIC24FJ256GB106 | PIC24FJ256GB206 | PIC24FJ256GB606 | PIC24FJ256GL406 | PIC24FJ256GU406 | PIC24FJ512GA606 | PIC24FJ512GB606 | PIC24FJ512GL406 | PIC24FJ512GU406 | PIC24FJ64GA006 | PIC24FJ64GA106 | PIC24FJ64GA306 | PIC24FJ64GB106 | PIC24FJ64GL306 | PIC24FJ96GA006 | PIC32MX320F032H | PIC32MX320F064H | PIC32MX320F128H | PIC32MX340F128H | PIC32MX340F256H | PIC32MX340F512H | PIC32MX420F032H | PIC32MX440F128H | PIC32MX440F256H | PIC32MX440F512H |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | IC4 | IC4 | VSYNC | VSYNC | PMD5 | CN63 | PMD5 | IC4 | PMD5 | PMD5 | IC4 | LCDBIAS2 | LCDBIAS2 | LCDBIAS2 | CN63 | PMD5 | VSYNC | VSYNC | CN63 | IC4 | PMD5 | PMD5 | IC4 | LCDBIAS2 | LCDBIAS2 | IC4 | IC4 | LCDBIAS2 | LCDBIAS2 | PMD5 | CN63 | PMD5 | PMD5 | LCDBIAS2 | PMD5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 |
+| 2 | SCL3 | SCL3 | GD12 | GD12 | PMD6 | SCL3 | PMD6 | SCL3 | SCL3 | SCL3 | SCL3 | LCDBIAS1 | LCDBIAS1 | LCDBIAS1 | SCL3 | SCL3 | GD12 | GD12 | SCL3 | SCL3 | SCL3 | SCL3 | SCL3 | LCDBIAS1 | LCDBIAS1 | SCL3 | SCL3 | LCDBIAS1 | LCDBIAS1 | PMD6 | SCL3 | PMD6 | SCL3 | LCDBIAS1 | PMD6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 |
+| 3 | SDA3 | SDA3 | GD13 | GD13 | PMD7 | SDA3 | PMD7 | SDA3 | SDA3 | SDA3 | SDA3 | LCDBIAS0 | LCDBIAS0 | LCDBIAS0 | SDA3 | SDA3 | GD13 | GD13 | SDA3 | SDA3 | SDA3 | SDA3 | SDA3 | LCDBIAS0 | LCDBIAS0 | SDA3 | SDA3 | LCDBIAS0 | LCDBIAS0 | PMD7 | SDA3 | PMD7 | SDA3 | LCDBIAS0 | PMD7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 |
+| 4 | C1IND | C1IND | C1IND | C1IND | PMA5 | PMA5 | C1IND | C1IND | C1IND | C1IND | C1IND | SEG0 | SEG0 | SEG0 | PMA5 | C1IND | C1IND | C1IND | PMA5 | C1IND | C1IND | C1IND | C1IND | SEG0 | SEG0 | C1IND | C1IND | SEG0 | SEG0 | PMA5 | PMA5 | C1IND | C1IND | SEG0 | PMA5 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 |
+| 5 | C1INC | C1INC | C1INC | C1INC | PMA4 | C1INC | VLCAP1 | C1INC | C1INC | C1INC | C1INC | VLCAP1 | VLCAP1 | VLCAP1 | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | C1INC | VLCAP1 | VLCAP1 | C1INC | C1INC | VLCAP1 | VLCAP1 | PMA4 | C1INC | VLCAP1 | C1INC | VLCAP1 | PMA4 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 |
+| 6 | C2IND | C2IND | C2IND | C2IND | PMA3 | C2IND | VLCAP2 | C2IND | C2IND | C2IND | C2IND | VLCAP2 | VLCAP2 | VLCAP2 | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | C2IND | VLCAP2 | VLCAP2 | C2IND | C2IND | VLCAP2 | VLCAP2 | PMA3 | C2IND | VLCAP2 | C2IND | VLCAP2 | PMA3 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 |
+| 7 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR |
+| 8 | C1INC | C1INC | C2INC | C2INC | PMA2 | C2INC | C2INC | C1INC | RP27 | C2INC | C1INC | SEG1 | SEG1 | SEG1 | C2INC | RP27 | C2INC | C2INC | C2INC | C1INC | RP27 | C2INC | C1INC | SEG1 | SEG1 | C1INC | C1INC | SEG1 | SEG1 | PMA2 | C2INC | C2INC | RP27 | SEG1 | PMA2 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 |
+| 9 | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | Vss | VSS | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 10 | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 11 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | C1IN+ | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | PGEC3 | C1IN+ | PGEC3 | PGEC3 | PGEC3 | PGC3 | C1IN+ | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 |
+| 12 | PGED3 | PGED3 | PGED3 | PGED3 | C1IN- | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGD3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | PGED3 | C1IN- | PGED3 | PGED3 | PGED3 | PGD3 | C1IN- | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 |
+| 13 | AN3 | AN3 | AN3 | AN3 | C2IN+ | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | SEG4 | SEG4 | SEG4 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | AN3 | SEG4 | SEG4 | AN3 | AN3 | SEG4 | SEG4 | C2IN+ | AN3 | AN3 | AN3 | SEG4 | C2IN+ | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 |
+| 14 | AN2 | AN2 | AN2 | AN2 | C2IN- | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | SEG5 | SEG5 | SEG5 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | AN2 | SEG5 | SEG5 | AN2 | AN2 | SEG5 | SEG5 | C2IN- | AN2 | AN2 | AN2 | SEG5 | C2IN- | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 |
+| 15 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGEC1 | PGEC1 | PGEC1 | PGC1 | PGC1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 |
+| 16 | PGED1 | PGED1 | PGED1 | PGED1 | PGD1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGD1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGED1 | PGD1 | PGED1 | PGED1 | PGED1 | PGD1 | PGD1 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 |
+| 17 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGEC2 | PGEC2 | PGEC2 | PGC2 | PGC2 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 |
+| 18 | PGED2 | PGED2 | PGED2 | PGED2 | PGD2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGD2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGED2 | PGD2 | PGED2 | PGED2 | PGED2 | PGD2 | PGD2 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 |
+| 19 | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVdd | AVdd | AVDD | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVdd | AVDD | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVDD | AVdd | AVdd | AVDD | AVdd | AVdd | AVdd | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
+| 20 | AVss | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVss | AVss | AVSS | AVss | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVSS | AVss | AVss | AVss | AVSS | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVSS | AVss | AVss | AVSS | AVss | AVss | AVss | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
+| 21 | AN8 | AN8 | AN8 | AN8 | U2CTS | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | COM7 | COM7 | COM7 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | AN8 | COM7 | COM7 | AN8 | AN8 | COM7 | COM7 | U2CTS | AN8 | AN8 | AN8 | COM7 | U2CTS | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 |
+| 22 | AN9 | AN9 | AN9 | AN9 | PMA7 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | COM6 | COM6 | COM6 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | AN9 | COM6 | COM6 | AN9 | AN9 | COM6 | COM6 | PMA7 | AN9 | AN9 | AN9 | COM6 | PMA7 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 |
+| 23 | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | TMS | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 |
+| 24 | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | TDO | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 |
+| 25 | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | Vss | VSS | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 26 | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 27 | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | TCK | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 |
+| 28 | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | TDI | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 |
+| 29 | AN14 | AN14 | AN14 | AN14 | PMA1 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | SEG8 | SEG8 | SEG8 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | AN14 | SEG8 | SEG8 | AN14 | AN14 | SEG8 | SEG8 | PMA1 | AN14 | AN14 | AN14 | SEG8 | PMA1 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 |
+| 30 | AN15 | AN15 | AN15 | AN15 | PMA0 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | SEG9 | SEG9 | SEG9 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | AN15 | SEG9 | SEG9 | AN15 | AN15 | SEG9 | SEG9 | PMA0 | AN15 | AN15 | AN15 | SEG9 | PMA0 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 |
+| 31 | RP10 | RP10 | SDA2 | SDA2 | PMA9 | SDA2 | RP10 | RP10 | SDA2 | SDA2 | RP10 | SEG10 | SEG10 | SEG10 | SDA2 | SDA2 | SDA2 | SDA2 | SDA2 | RP10 | SDA2 | SDA2 | RP10 | SEG10 | SEG10 | RP10 | RP10 | SEG10 | SEG10 | PMA9 | SDA2 | RP10 | SDA2 | SEG10 | PMA9 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 |
+| 32 | RP17 | RP17 | SCL2 | SCL2 | PMA8 | SCL2 | PMA8 | RP17 | SCL2 | SCL2 | RP17 | SEG11 | SEG11 | SEG11 | SCL2 | SCL2 | SCL2 | SCL2 | SCL2 | RP17 | SCL2 | SCL2 | RP17 | SEG11 | SEG11 | RP17 | RP17 | SEG11 | SEG11 | PMA8 | SCL2 | PMA8 | SCL2 | SEG11 | PMA8 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 |
+| 33 | RP16 | RP16 | RP16 | RP16 | U1TX | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | SEG12 | SEG12 | SEG12 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | RP16 | SEG12 | SEG12 | RP16 | RP16 | SEG12 | SEG12 | U1TX | RP16 | RP16 | RP16 | SEG12 | U1TX | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 |
+| 34 | RP30 | Vbus | VBUS | VBUS | U1RX | RP30 | RP30 | RP30 | Vbus | VBUS | Vbus | SEG40 | SEG41 | VBUS | RP30 | Vbus | VBUS | VBUS | RP30 | RP30 | Vbus | VBUS | Vbus | SEG41 | VBUS | RP30 | Vbus | SEG41 | VBUS | U1RX | RP30 | RP30 | Vbus | SEG40 | U1RX | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | VBUS | VBUS | VBUS | VBUS |
+| 35 | INT0 | Vusb3v3 | VUSB | VUSB | U1RTS | ASCK1 | INT0 | INT0 | Vusb | VUSB | Vusb3v3 | RP5 | INT0 | VUSB3V3 | ASCK1 | Vusb | VUSB | VUSB | ASCK1 | INT0 | Vusb | VUSB | Vusb3v3 | INT0 | VUSB3V3 | INT0 | Vusb3v3 | INT0 | VUSB3V3 | U1RTS | ASCK1 | INT0 | Vusb | RP5 | U1RTS | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
+| 36 | SDA1 | D- | D- | D- | SDA1 | SDA1 | SEG47 | SDA1 | D- | D- | D- | SEG47 | SEG47 | D- | SDA1 | D- | D- | D- | SDA1 | SDA1 | D- | D- | D- | SEG47 | D- | SDA1 | D- | SEG47 | D- | SDA1 | SDA1 | SEG47 | D- | SEG47 | SDA1 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 |
+| 37 | SCL1 | D+ | D+ | D+ | SCL1 | SCL1 | SEG28 | SCL1 | D+ | D+ | D+ | SEG28 | SEG28 | D+ | SCL1 | D+ | D+ | D+ | SCL1 | SCL1 | D+ | D+ | D+ | SEG28 | D+ | SCL1 | D+ | SEG28 | D+ | SCL1 | SCL1 | SEG28 | D+ | SEG28 | SCL1 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 |
+| 38 | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | Vdd | Vdd | VDD | VDD | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 39 | OSCI | OSCI | OSCI | OSCI | OSC1 | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSC1 | OSC1 | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSCI | OSC1 | OSC1 | OSCI | OSCI | OSC1 | OSC1 | OSC1 | OSCI | OSCI | OSCI | OSCI | OSC1 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 |
+| 40 | OSCO | OSCO | OSCO | OSCO | OSC2 | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSC2 | OSC2 | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSCO | OSC2 | OSC2 | OSCO | OSCO | OSC2 | OSC2 | OSC2 | OSCO | OSCO | OSCO | OSCO | OSC2 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 |
+| 41 | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | Vss | VSS | Vss | VSS | VSS | Vss | Vss | VSS | VSS | Vss | Vss | VSS | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 42 | CLC4OUT | CLC4OUT | RTCC | RTCC | IC1 | RTCC | RP2 | CLC4OUT | RTCC | RTCC | CLC4OUT | SEG13 | SEG13 | SEG13 | RTCC | RTCC | RTCC | RTCC | RTCC | CLC4OUT | RTCC | RTCC | CLC4OUT | SEG13 | SEG13 | CLC4OUT | CLC4OUT | SEG13 | SEG13 | IC1 | RTCC | RP2 | RTCC | SEG13 | IC1 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 |
+| 43 | RP4 | RP4 | DPLN | DPLN | IC2 | RP4 | RP4 | RP4 | DPLN | DPLN | RP4 | SEG14 | SEG14 | SEG14 | RP4 | DPLN | DPLN | DPLN | RP4 | RP4 | DPLN | DPLN | RP4 | SEG14 | SEG14 | RP4 | RP4 | SEG14 | SEG14 | IC2 | RP4 | RP4 | DPLN | SEG14 | IC2 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 |
+| 44 | RP3 | RP3 | SCL1 | SCL1 | IC3 | RP3 | RP3 | RP3 | SCL1 | SCL1 | RP3 | SEG15 | SEG15 | SEG15 | RP3 | SCL1 | SCL1 | SCL1 | RP3 | RP3 | SCL1 | SCL1 | RP3 | SEG15 | SEG15 | RP3 | RP3 | SEG15 | SEG15 | IC3 | RP3 | RP3 | SCL1 | SEG15 | IC3 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 |
+| 45 | RP12 | RP12 | RP12 | RP12 | IC4 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | SEG16 | SEG16 | SEG16 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | RP12 | SEG16 | SEG16 | RP12 | RP12 | SEG16 | SEG16 | IC4 | RP12 | RP12 | RP12 | SEG16 | IC4 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 |
+| 46 | CLC3OUT | CLC3OUT | DMH | DMH | OC1 | RP11 | RP11 | CLC3OUT | DMH | DMH | CLC3OUT | SEG17 | SEG17 | SEG17 | RP11 | DMH | DMH | DMH | RP11 | CLC3OUT | DMH | DMH | CLC3OUT | SEG17 | SEG17 | CLC3OUT | CLC3OUT | SEG17 | SEG17 | OC1 | RP11 | RP11 | DMH | SEG17 | OC1 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 |
+| 47 | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 |
+| 48 | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 |
+| 49 | RP24 | RP24 | VCPCON | VCPCON | OC2 | RP24 | RP24 | RP24 | Vcpcon | VCPCON | RP24 | SEG20 | SEG20 | SEG20 | RP24 | Vcpcon | VCPCON | VCPCON | RP24 | RP24 | Vcpcon | VCPCON | RP24 | SEG20 | SEG20 | RP24 | RP24 | SEG20 | SEG20 | OC2 | RP24 | RP24 | Vcpcon | SEG20 | OC2 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 |
+| 50 | RP23 | RP23 | DPH | DPH | OC3 | RP23 | RP23 | RP23 | DPH | DPH | RP23 | SEG21 | SEG21 | SEG21 | RP23 | DPH | DPH | DPH | RP23 | RP23 | DPH | DPH | RP23 | SEG21 | SEG21 | RP23 | RP23 | SEG21 | SEG21 | OC3 | RP23 | RP23 | DPH | SEG21 | OC3 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 |
+| 51 | RP22 | RP22 | RP22 | RP22 | PMBE | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | SEG22 | SEG22 | SEG22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | RP22 | SEG22 | SEG22 | RP22 | RP22 | SEG22 | SEG22 | PMBE | RP22 | RP22 | RP22 | SEG22 | PMBE | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 |
+| 52 | RP25 | RP25 | RP25 | RP25 | PMWR | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | SEG23 | SEG23 | SEG23 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | RP25 | SEG23 | SEG23 | RP25 | RP25 | SEG23 | SEG23 | PMWR | RP25 | RP25 | RP25 | SEG23 | PMWR | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 |
+| 53 | RP20 | RP20 | RP20 | RP20 | PMRD | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | SEG24 | SEG24 | SEG24 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | RP20 | SEG24 | SEG24 | RP20 | RP20 | SEG24 | SEG24 | PMRD | RP20 | RP20 | RP20 | SEG24 | PMRD | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 |
+| 54 | C3INB | C3INB | C3INB | C3INB | CN15 | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | SEG25 | SEG25 | SEG25 | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | C3INB | SEG25 | SEG25 | C3INB | C3INB | SEG25 | SEG25 | CN15 | C3INB | C3INB | C3INB | SEG25 | CN15 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 |
+| 55 | C3INA | C3INA | C3INA | C3INA | CN16 | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | SEG26 | SEG26 | SEG26 | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | C3INA | SEG26 | SEG26 | C3INA | C3INA | SEG26 | SEG26 | CN16 | C3INA | C3INA | C3INA | SEG26 | CN16 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 |
+| 56 | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | Vcap | Vcap | VCAP | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | Vcap | VCAP | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | VCAP | Vcap | Vcap | VCAP | Vcap | Vcap | Vcap | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE | VCORE |
+| 57 | NC | NC | ENVREG | ENVREG | ENVREG | ENVREG | VBAT | NC | ENVREG | ENVREG | NC | AN16 | RH0 | RH0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | NC | ENVREG | ENVREG | NC | RH0 | RH0 | NC | NC | RH0 | RH0 | ENVREG | ENVREG | VBAT | ENVREG | AN16 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG |
+| 58 | U5CTS | U5CTS | GD10 | GD10 | RF0 | CN68 | SEG27 | U5CTS | Vbusst | VBUSST | U5CTS | SEG27 | SEG27 | SEG27 | CN68 | Vbusst | GD10 | GD10 | CN68 | U5CTS | Vbusst | VBUSST | U5CTS | SEG27 | SEG27 | U5CTS | U5CTS | SEG27 | SEG27 | RF0 | CN68 | SEG27 | Vbusst | SEG27 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 |
+| 59 | IOCF1 | IOCF1 | GD11 | GD11 | RF1 | CN69 | COM4 | IOCF1 | Vcmpst2 | VCMPST2 | IOCF1 | COM4 | COM4 | COM4 | CN69 | Vcmpst2 | GD11 | GD11 | CN69 | IOCF1 | Vcmpst2 | VCMPST2 | IOCF1 | COM4 | COM4 | IOCF1 | IOCF1 | COM4 | COM4 | RF1 | CN69 | COM4 | Vcmpst2 | COM4 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 |
+| 60 | PMD0 | PMD0 | GD0 | GD0 | PMD0 | CN58 | COM3 | PMD0 | PMD0 | PMD0 | PMD0 | COM3 | COM3 | COM3 | CN58 | PMD0 | GD0 | GD0 | CN58 | PMD0 | PMD0 | PMD0 | PMD0 | COM3 | COM3 | PMD0 | PMD0 | COM3 | COM3 | PMD0 | CN58 | COM3 | PMD0 | COM3 | PMD0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 |
+| 61 | PMD1 | PMD1 | GD1 | GD1 | PMD1 | CN59 | COM2 | PMD1 | PMD1 | PMD1 | PMD1 | COM2 | COM2 | COM2 | CN59 | PMD1 | GD1 | GD1 | CN59 | PMD1 | PMD1 | PMD1 | PMD1 | COM2 | COM2 | PMD1 | PMD1 | COM2 | COM2 | PMD1 | CN59 | COM2 | PMD1 | COM2 | PMD1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 |
+| 62 | PMD2 | PMD2 | GD2 | GD2 | PMD2 | CN60 | COM1 | PMD2 | PMD2 | PMD2 | PMD2 | COM1 | COM1 | COM1 | CN60 | PMD2 | GD2 | GD2 | CN60 | PMD2 | PMD2 | PMD2 | PMD2 | COM1 | COM1 | PMD2 | PMD2 | COM1 | COM1 | PMD2 | CN60 | COM1 | PMD2 | COM1 | PMD2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 |
+| 63 | CTED9 | CTED9 | GD3 | GD3 | PMD3 | CN61 | COM0 | CTED9 | PMD3 | PMD3 | CTED9 | COM0 | COM0 | COM0 | CN61 | PMD3 | GD3 | GD3 | CN61 | CTED9 | PMD3 | PMD3 | CTED9 | COM0 | COM0 | CTED9 | CTED9 | COM0 | COM0 | PMD3 | CN61 | COM0 | PMD3 | COM0 | PMD3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 |
+| 64 | LVDIN | LVDIN | HSYNC | HSYNC | PMD4 | CN62 | LVDIN | LVDIN | PMD4 | PMD4 | LVDIN | SEG63 | SEG63 | SEG63 | CN62 | PMD4 | HSYNC | HSYNC | CN62 | LVDIN | PMD4 | PMD4 | LVDIN | SEG63 | SEG63 | LVDIN | LVDIN | SEG63 | SEG63 | PMD4 | CN62 | LVDIN | PMD4 | SEG63 | PMD4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 |
+
+## G3 — 32 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 57:VDD
+
+| broche | PIC32MX120F064H | PIC32MX130F128H | PIC32MX150F256H | PIC32MX170F512H | PIC32MX230F128H | PIC32MX250F256H | PIC32MX270F512H | PIC32MX330F064H | PIC32MX350F128H | PIC32MX350F256H | PIC32MX370F512H | PIC32MX430F064H | PIC32MX450F128H | PIC32MX450F256H | PIC32MX470F512H | PIC32MX530F128H | PIC32MX534F064H | PIC32MX550F256H | PIC32MX564F064H | PIC32MX564F128H | PIC32MX570F512H | PIC32MX575F256H | PIC32MX575F512H | PIC32MX664F064H | PIC32MX664F128H | PIC32MX675F256H | PIC32MX675F512H | PIC32MX695F512H | PIC32MX764F128H | PIC32MX775F256H | PIC32MX775F512H | PIC32MX795F512H |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 |
+| 2 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 |
+| 3 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 |
+| 4 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 |
+| 5 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 |
+| 6 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 |
+| 7 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR |
+| 8 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 |
+| 9 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 10 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 11 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 |
+| 12 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 |
+| 13 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 |
+| 14 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 |
+| 15 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 |
+| 16 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 |
+| 17 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 |
+| 18 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 |
+| 19 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
+| 20 | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
+| 21 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 |
+| 22 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 |
+| 23 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 |
+| 24 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 |
+| 25 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 26 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 27 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 |
+| 28 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 |
+| 29 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 |
+| 30 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 |
+| 31 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 |
+| 32 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 |
+| 33 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 |
+| 34 | RF2 | RF2 | RF2 | RF2 | VBUS | VBUS | VBUS | RF2 | RF2 | RF2 | RF2 | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS |
+| 35 | RF6 | RF6 | RF6 | RF6 | VUSB3V3 | VUSB3V3 | VUSB3V3 | RF6 | RF6 | RF6 | RF6 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
+| 36 | RG3 | RG3 | RG3 | RG3 | D- | D- | D- | RG3 | RG3 | RG3 | RG3 | D- | D- | D- | D- | D- | RG3 | D- | RG3 | RG3 | D- | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 |
+| 37 | RG2 | RG2 | RG2 | RG2 | D+ | D+ | D+ | RG2 | RG2 | RG2 | RG2 | D+ | D+ | D+ | D+ | D+ | RG2 | D+ | RG2 | RG2 | D+ | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 |
+| 38 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 39 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 |
+| 40 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 |
+| 41 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 42 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 |
+| 43 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 |
+| 44 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 |
+| 45 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 |
+| 46 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 |
+| 47 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 |
+| 48 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 |
+| 49 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 |
+| 50 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 |
+| 51 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 |
+| 52 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 |
+| 53 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 |
+| 54 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 |
+| 55 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 |
+| 56 | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP | VCAP |
+| 57 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 58 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 |
+| 59 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 |
+| 60 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 |
+| 61 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 |
+| 62 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 |
+| 63 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 |
+| 64 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 |
+
+## G1 — 79 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 56:VSS, 57:VDD
+
+| broche | PIC16F1526 | PIC16F1527 | PIC16F1946 | PIC16F1947 | PIC16F946 | PIC16LF1526 | PIC16LF1527 | PIC16LF1946 | PIC16LF1947 | PIC18C601 | PIC18C658 | PIC18F6310 | PIC18F6390 | PIC18F6393 | PIC18F63J11 | PIC18F63J90 | PIC18F6410 | PIC18F6490 | PIC18F6493 | PIC18F64J11 | PIC18F64J90 | PIC18F6520 | PIC18F6525 | PIC18F6527 | PIC18F65J10 | PIC18F65J11 | PIC18F65J15 | PIC18F65J50 | PIC18F65J90 | PIC18F65K22 | PIC18F65K90 | PIC18F6620 | PIC18F6621 | PIC18F6622 | PIC18F6627 | PIC18F6628 | PIC18F66J10 | PIC18F66J11 | PIC18F66J15 | PIC18F66J16 | PIC18F66J50 | PIC18F66J55 | PIC18F66J90 | PIC18F66J93 | PIC18F66K22 | PIC18F66K90 | PIC18F6720 | PIC18F6722 | PIC18F6723 | PIC18F67J10 | PIC18F67J11 | PIC18F67J50 | PIC18F67J90 | PIC18F67J93 | PIC18F67K22 | PIC18F67K90 | PIC18LF6310 | PIC18LF6390 | PIC18LF6393 | PIC18LF6410 | PIC18LF6490 | PIC18LF6493 | PIC18LF6520 | PIC18LF6525 | PIC18LF6527 | PIC18LF6620 | PIC18LF6621 | PIC18LF6622 | PIC18LF6627 | PIC18LF6628 | PIC18LF6720 | PIC18LF6722 | PIC18LF6723 | PIC32MK0256MCJ064 | PIC32MK0512MCF064 | PIC32MK0512MCJ064 | PIC32MK0512MCM064 | PIC32MK1024MCF064 | PIC32MK1024MCM064 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | RE1 | RE1 | RE1 | RE1 | RD6 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | RE1 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | LCDBIAS2 | LCDBIAS2 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | TCK | RA7 | TCK | TCK | RA7 | TCK |
+| 2 | RE0 | RE0 | RE0 | RE0 | RD7 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | RE0 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | LCDBIAS1 | LCDBIAS1 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RPB14 | RB14 | RPB14 | RPB14 | RB14 | RPB14 |
+| 3 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RG0 | RPB15 | RB15 | RPB15 | RPB15 | RB15 | RPB15 |
+| 4 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | RG1 | AN19 | RG6 | AN19 | AN19 | RG6 | AN19 |
+| 5 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | RG2 | AN18 | RG7 | AN18 | AN18 | RG7 | AN18 |
+| 6 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | RG3 | AN17 | RG8 | AN17 | AN17 | RG8 | AN17 |
+| 7 | RG5 | RG5 | RG5 | RG5 | RG4 | RG5 | RG5 | RG5 | RG5 | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | RG5 | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | RG5 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | RG5 | MCLR | MCLR | MCLR | MCLR | RG5 | MCLR | MCLR | RG5 | RG5 | RG5 | MCLR | RG5 | RG5 | MCLRN | MCLR | MCLRN | MCLR | MCLR | MCLR |
+| 8 | RG4 | RG4 | RG4 | RG4 | RG5 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | RG4 | AN16 | RG9 | AN16 | AN16 | RG9 | AN16 |
+| 9 | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | VSS | VSS | VSS | VSS | VSS |
+| 10 | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vddcore | Vddcore | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vdd | Vdd | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | VDDCORE | Vddcore | Vdd | Vdd | Vdd | Vddcore | Vddcore | Vddcore | Vddcore | Vddcore | VDDCORE | Vddcore | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD |
+| 11 | RF7 | RF7 | RF7 | RF7 | RF0 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | RF7 | AN10 | RA12 | AN10 | AN10 | RA12 | AN10 |
+| 12 | RF6 | RF6 | RF6 | RF6 | RF1 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | RF6 | AN9 | RA11 | AN9 | AN9 | RA11 | AN9 |
+| 13 | RF5 | RF5 | RF5 | RF5 | RF2 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | OA2OUT | RA0 | OA2OUT | OA2OUT | RA0 | OA2OUT |
+| 14 | RF4 | RF4 | RF4 | RF4 | RF3 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | OA2IN+ | RA1 | OA2IN+ | OA2IN+ | RA1 | OA2IN+ |
+| 15 | RF3 | RF3 | RF3 | RF3 | RB0 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | PGD3 | RB0 | PGD3 | PGED3 | RB0 | PGED3 |
+| 16 | RF2 | RF2 | RF2 | RF2 | RB1 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | RF2 | PGC3 | RB1 | PGC3 | PGEC3 | RB1 | PGEC3 |
+| 17 | RF1 | RF1 | RF1 | RF1 | RB2 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | Vusb | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | Vusb | Vusb | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | Vusb | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | PGC1 | RB2 | PGC1 | PGEC1 | RB2 | PGEC1 |
+| 18 | RF0 | RF0 | RF0 | RF0 | RB3 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | ENVREG | ENVREG | RF0 | RF0 | RF0 | ENVREG | ENVREG | RF0 | RF0 | RF0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | RF0 | RF0 | RF0 | RF0 | RF0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | RF0 | RF0 | RF0 | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | ENVREG | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | PGD1 | RB3 | PGD1 | PGED1 | RB3 | PGED1 |
+| 19 | AVdd | AVdd | AVdd | AVdd | Vdd | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | AVDD | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | Avdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | Avdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVDD | AVdd | Avdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVdd | AVDD | AVdd | AVDD | AVdd | AVdd | AVdd | AVdd | AVdd | Avdd | Avdd | AVdd | Avdd | Avdd | AVdd | AVdd | AVdd | Avdd | AVdd | AVdd | AVdd | AVDD | AVdd | AVDD | AVDD | AVDD |
+| 20 | AVss | AVss | AVss | AVss | Vss | AVss | AVss | AVss | AVss | AVss | Avss | AVSS | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | Avss | Avss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | Avss | Avss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVSS | AVss | Avss | AVss | AVss | AVss | AVss | AVss | AVss | AVss | AVSS | AVss | AVSS | AVss | AVss | AVss | AVss | AVss | Avss | Avss | AVss | Avss | Avss | AVss | AVss | AVss | Avss | AVss | AVss | Avss | AVSS | Avss | AVSS | AVSS | AVSS |
+| 21 | RA3 | RA3 | RA3 | RA3 | RB4 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | RA3 | OA3OUT | RC0 | OA3OUT | OA3OUT | RC0 | OA3OUT |
+| 22 | RA2 | RA2 | RA2 | RA2 | RB5 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | RA2 | OA3IN- | RC1 | OA3IN- | OA3IN- | RC1 | OA3IN- |
+| 23 | RA1 | RA1 | RA1 | RA1 | RB6 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | RA1 | OA3IN+ | RC2 | OA3IN+ | OA3IN+ | RC2 | OA3IN+ |
+| 24 | RA0 | RA0 | RA0 | RA0 | RB7 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | RA0 | AN11 | RC11 | AN11 | AN11 | RC11 | AN11 |
+| 25 | Vss | Vss | Vss | Vss | AVss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | VSS | VSS |
+| 26 | Vdd | Vdd | Vdd | Vdd | AVdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | VDD |
+| 27 | RA5 | RA5 | RA5 | RA5 | RA0 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | RA5 | AN12 | RE12 | AN12 | AN12 | RE12 | AN12 |
+| 28 | RA4 | RA4 | RA4 | RA4 | RA1 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | RA4 | AN13 | RE13 | AN13 | AN13 | RE13 | AN13 |
+| 29 | RC1 | RC1 | RC1 | RC1 | RA2 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | RC1 | AN14 | RE14 | AN14 | AN14 | RE14 | AN14 |
+| 30 | RC0 | RC0 | RC0 | RC0 | RA3 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | RC0 | AN15 | RE15 | AN15 | AN15 | RE15 | AN15 |
+| 31 | RC6 | RC6 | RC6 | RC6 | RA4 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | RC6 | TDI | RA8 | TDI | TDI | RA8 | TDI |
+| 32 | RC7 | RC7 | RC7 | RC7 | RA5 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | RC7 | FLT15 | RB4 | FLT15 | FLT15 | RB4 | FLT15 |
+| 33 | RC2 | RC2 | RC2 | RC2 | RE0 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | RC2 | OA5IN+ | RA4 | OA5IN+ | OA5IN+ | RA4 | OA5IN+ |
+| 34 | RC3 | RC3 | RC3 | RC3 | RE1 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | RC3 | AN40 | VBUS | AN40 | VBUS | VBUS | VBUS |
+| 35 | RC4 | RC4 | RC4 | RC4 | RE2 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | RC4 | AN41 | VUSB3V3 | AN41 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
+| 36 | RC5 | RC5 | RC5 | RC5 | RE3 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | RC5 | AN46 | D- | AN46 | D- | D- | D- |
+| 37 | RB7 | RB7 | RB7 | RB7 | RE4 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | AN47 | D+ | AN47 | D+ | D+ | D+ |
+| 38 | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | VDD | VDD |
+| 39 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | RA7 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSC1 | OSCI | RC12 | OSCI | OSCI | RC12 | OSCI |
+| 40 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | RA6 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSCO | RC15 | OSCO | OSCO | RC15 | OSCO |
+| 41 | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | VSS | VSS |
+| 42 | RB6 | RB6 | RB6 | RB6 | RE5 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RD8 | RD8 | RD8 | RD8 | RD8 | RD8 |
+| 43 | RB5 | RB5 | RB5 | RB5 | RE6 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | PGD2 | RB5 | PGD2 | PGED2 | RB5 | PGED2 |
+| 44 | RB4 | RB4 | RB4 | RB4 | RE7 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | PGC2 | RB6 | PGC2 | PGEC2 | RB6 | PGEC2 |
+| 45 | RB3 | RB3 | RB3 | RB3 | RF4 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | DAC2 | RC10 | DAC2 | DAC2 | RC10 | DAC2 |
+| 46 | RB2 | RB2 | RB2 | RB2 | RF5 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | OA5OUT | RB7 | OA5OUT | OA5OUT | RB7 | OA5OUT |
+| 47 | RB1 | RB1 | RB1 | RB1 | RF6 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | SOSCI | RC13 | SOSCI | SOSCI | RC13 | SOSCI |
+| 48 | RB0 | RB0 | RB0 | RB0 | RF7 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | SOSCO | RB8 | SOSCO | SOSCO | RB8 | SOSCO |
+| 49 | RD7 | RD7 | RD7 | RD7 | RC0 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | RD7 | TMS | RB9 | TMS | TMS | RB9 | TMS |
+| 50 | RD6 | RD6 | RD6 | RD6 | RC1 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | RD6 | TRCLK | RC6 | TRCLK | TRCLK | RC6 | TRCLK |
+| 51 | RD5 | RD5 | RD5 | RD5 | RC2 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | TRD0 | RC7 | TRD0 | TRD0 | RC7 | TRD0 |
+| 52 | RD4 | RD4 | RD4 | RD4 | RC3 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | TRD1 | RC8 | TRD1 | TRD1 | RC8 | TRD1 |
+| 53 | RD3 | RD3 | RD3 | RD3 | RD0 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | TRD2 | RD5 | TRD2 | TRD2 | RD5 | TRD2 |
+| 54 | RD2 | RD2 | RD2 | RD2 | RD1 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | TRD3 | RD6 | TRD3 | TRD3 | RD6 | TRD3 |
+| 55 | RD1 | RD1 | RD1 | RD1 | RD2 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RPC9 | RC9 | RPC9 | RPC9 | RC9 | RPC9 |
+| 56 | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | Vss | VSS | Vss | VSS | VSS | VSS |
+| 57 | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | Vdd | VDD | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | Vdd | VDD | VDD | VDD | VDD | VDD | VDD |
+| 58 | RD0 | RD0 | RD0 | RD0 | RD3 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RPF0 | RF0 | RPF0 | RPF0 | RF0 | RPF0 |
+| 59 | RE7 | RE7 | RE7 | RE7 | RC4 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RPF1 | RF1 | RPF1 | RPF1 | RF1 | RPF1 |
+| 60 | RE6 | RE6 | RE6 | RE6 | RC5 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RPB10 | RB10 | RPB10 | RPB10 | RB10 | RPB10 |
+| 61 | RE5 | RE5 | RE5 | RE5 | RC6 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RPB11 | RB11 | RPB11 | RPB11 | RB11 | RPB11 |
+| 62 | RE4 | RE4 | RE4 | RE4 | RC7 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RPB12 | RB12 | RPB12 | RPB12 | RB12 | RPB12 |
+| 63 | RE3 | RE3 | RE3 | RE3 | RD4 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | COM0 | COM0 | RE3 | RE3 | RE3 | COM0 | COM0 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | COM0 | COM0 | RE3 | COM0 | COM0 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RPB13 | RB13 | RPB13 | RPB13 | RB13 | RPB13 |
+| 64 | RE2 | RE2 | RE2 | RE2 | RD5 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | LCDBIAS3 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | RE2 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | LCDBIAS3 | LCDBIAS3 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | TDO | RA10 | TDO | TDO | RA10 | TDO |
+
+## G20 — 3 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 38:VDD, 41:VSS, 45:VSS, 48:VDD, 49:VDD, 52:VSS, 54:VDD, 55:VSS, 56:VSS, 57:VDD
+
+| broche | PIC18F66J60 | PIC18F66J65 | PIC18F67J60 |
+|---|---|---|---|
+| 1 | RE1 | RE1 | RE1 |
+| 2 | RE0 | RE0 | RE0 |
+| 3 | RB0 | RB0 | RB0 |
+| 4 | RB1 | RB1 | RB1 |
+| 5 | RB2 | RB2 | RB2 |
+| 6 | RB3 | RB3 | RB3 |
+| 7 | MCLR | MCLR | MCLR |
+| 8 | RG4 | RG4 | RG4 |
+| 9 | Vss | Vss | Vss |
+| 10 | Vddcore | Vddcore | Vddcore |
+| 11 | RF7 | RF7 | RF7 |
+| 12 | RF6 | RF6 | RF6 |
+| 13 | RF5 | RF5 | RF5 |
+| 14 | RF4 | RF4 | RF4 |
+| 15 | RF3 | RF3 | RF3 |
+| 16 | RF2 | RF2 | RF2 |
+| 17 | RF1 | RF1 | RF1 |
+| 18 | ENVREG | ENVREG | ENVREG |
+| 19 | AVdd | AVdd | AVdd |
+| 20 | AVss | AVss | AVss |
+| 21 | RA3 | RA3 | RA3 |
+| 22 | RA2 | RA2 | RA2 |
+| 23 | RA1 | RA1 | RA1 |
+| 24 | RA0 | RA0 | RA0 |
+| 25 | Vss | Vss | Vss |
+| 26 | Vdd | Vdd | Vdd |
+| 27 | RA5 | RA5 | RA5 |
+| 28 | RA4 | RA4 | RA4 |
+| 29 | RC1 | RC1 | RC1 |
+| 30 | RC0 | RC0 | RC0 |
+| 31 | RC6 | RC6 | RC6 |
+| 32 | RC7 | RC7 | RC7 |
+| 33 | RC2 | RC2 | RC2 |
+| 34 | RC3 | RC3 | RC3 |
+| 35 | RC4 | RC4 | RC4 |
+| 36 | RC5 | RC5 | RC5 |
+| 37 | RB7 | RB7 | RB7 |
+| 38 | Vdd | Vdd | Vdd |
+| 39 | OSC1 | OSC1 | OSC1 |
+| 40 | OSC2 | OSC2 | OSC2 |
+| 41 | Vss | Vss | Vss |
+| 42 | RB6 | RB6 | RB6 |
+| 43 | RB5 | RB5 | RB5 |
+| 44 | RB4 | RB4 | RB4 |
+| 45 | Vssrx | Vssrx | Vssrx |
+| 46 | TPIN- | TPIN- | TPIN- |
+| 47 | TPIN+ | TPIN+ | TPIN+ |
+| 48 | Vddrx | Vddrx | Vddrx |
+| 49 | Vddtx | Vddtx | Vddtx |
+| 50 | TPOUT- | TPOUT- | TPOUT- |
+| 51 | TPOUT+ | TPOUT+ | TPOUT+ |
+| 52 | Vsstx | Vsstx | Vsstx |
+| 53 | RBIAS | RBIAS | RBIAS |
+| 54 | Vddpll | Vddpll | Vddpll |
+| 55 | Vsspll | Vsspll | Vsspll |
+| 56 | Vss | Vss | Vss |
+| 57 | Vdd | Vdd | Vdd |
+| 58 | RD2 | RD2 | RD2 |
+| 59 | RD1 | RD1 | RD1 |
+| 60 | RD0 | RD0 | RD0 |
+| 61 | RE5 | RE5 | RE5 |
+| 62 | RE4 | RE4 | RE4 |
+| 63 | RE3 | RE3 | RE3 |
+| 64 | RE2 | RE2 | RE2 |
+
+## G22 — 2 CPN · power: 9:VSS, 10:VDD, 19:VDD, 20:VSS, 21:VSS, 26:VDD, 38:VDD, 41:VSS
+
+| broche | PIC24FJ128GC006 | PIC24FJ64GC006 |
+|---|---|---|
+| 1 | CTED4 | CTED4 |
+| 2 | PMD6 | PMD6 |
+| 3 | PMD7 | PMD7 |
+| 4 | BGBUF2 | BGBUF2 |
+| 5 | VLCAP1 | VLCAP1 |
+| 6 | VLCAP2 | VLCAP2 |
+| 7 | MCLR | MCLR |
+| 8 | AN49 | AN49 |
+| 9 | VSS | VSS |
+| 10 | VDD | VDD |
+| 11 | PGEC3 | PGEC3 |
+| 12 | PGED3 | PGED3 |
+| 13 | AN3 | AN3 |
+| 14 | AN2 | AN2 |
+| 15 | PGEC1 | PGEC1 |
+| 16 | PGED1 | PGED1 |
+| 17 | PGEC2 | PGEC2 |
+| 18 | PGED2 | PGED2 |
+| 19 | AVDD | AVDD |
+| 20 | AVSS | AVSS |
+| 21 | SVSS | SVSS |
+| 22 | CH0+ | CH0+ |
+| 23 | CH0- | CH0- |
+| 24 | CH1+ | CH1+ |
+| 25 | CH1- | CH1- |
+| 26 | SVDD | SVDD |
+| 27 | TCK | TCK |
+| 28 | TDI | TDI |
+| 29 | TDO | TDO |
+| 30 | AN15 | AN15 |
+| 31 | AN11 | AN11 |
+| 32 | CVREF | CVREF |
+| 33 | AN30 | AN30 |
+| 34 | VBUS | VBUS |
+| 35 | VUSB3V3 | VUSB3V3 |
+| 36 | D- | D- |
+| 37 | D+ | D+ |
+| 38 | VDD | VDD |
+| 39 | OSCI | OSCI |
+| 40 | OSCO | OSCO |
+| 41 | VSS | VSS |
+| 42 | AN40 | AN40 |
+| 43 | AN24 | AN24 |
+| 44 | AN41 | AN41 |
+| 45 | TMS | TMS |
+| 46 | AN43 | AN43 |
+| 47 | SOSCI | SOSCI |
+| 48 | SOSCO | SOSCO |
+| 49 | SEG20 | SEG20 |
+| 50 | AN25 | AN25 |
+| 51 | AN44 | AN44 |
+| 52 | AN47 | AN47 |
+| 53 | AN48 | AN48 |
+| 54 | AN34 | AN34 |
+| 55 | AN20 | AN20 |
+| 56 | VCAP | VCAP |
+| 57 | VBAT | VBAT |
+| 58 | COM7 | COM7 |
+| 59 | COM4 | COM4 |
+| 60 | COM3 | COM3 |
+| 61 | COM2 | COM2 |
+| 62 | COM1 | COM1 |
+| 63 | COM0 | COM0 |
+| 64 | HLVDIN | HLVDIN |
+
 ## G16 — 4 CPN · power: 8:VSS, 9:VDD, 10:VDD, 25:VDD, 26:VSS, 33:VDD, 40:VDD, 41:VDD, 42:VSS, 43:VSS, 56:VSS, 57:VDD
 
 | broche | PIC18F65K80 | PIC18F66K80 | PIC18LF65K80 | PIC18LF66K80 |
@@ -583,143 +928,419 @@
 | 63 | RC5 | RC5 | RC5 | RC5 |
 | 64 | RC6 | RC6 | RC6 | RC6 |
 
-## G15 — 4 CPN · power: 9:VSS, 10:VDD, 26:VDD, 38:VDD, 56:VSS
+## G6 — 19 CPN · power: 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 54:VSS, 55:VDD, 56:VDD
 
-| broche | PIC18F65J94 | PIC18F66J94 | PIC18F66J99 | PIC18F67J94 |
-|---|---|---|---|---|
-| 1 | RE1 | RE1 | RE1 | RE1 |
-| 2 | RE0 | RE0 | RE0 | RE0 |
-| 3 | RG0 | RG0 | RG0 | RG0 |
-| 4 | RG1 | RG1 | RG1 | RG1 |
-| 5 | RG2 | RG2 | RG2 | RG2 |
-| 6 | RG3 | RG3 | RG3 | RG3 |
-| 7 | MCLR | MCLR | MCLR | MCLR |
-| 8 | RG4 | RG4 | RG4 | RG4 |
-| 9 | Vss | Vss | Vss | Vss |
-| 10 | Vddcore | Vddcore | Vddcore | Vddcore |
-| 11 | RF7 | RF7 | RF7 | RF7 |
-| 12 | RF6 | RF6 | RF6 | RF6 |
-| 13 | RF5 | RF5 | RF5 | RF5 |
-| 14 | RF4 | RF4 | RF4 | RF4 |
-| 15 | RF3 | RF3 | RF3 | RF3 |
-| 16 | RF2 | RF2 | RF2 | RF2 |
-| 17 | Vusb | Vusb | Vusb | Vusb |
-| 18 | Vbat | Vbat | Vbat | Vbat |
-| 19 | CVREF+ | CVREF+ | CVREF+ | CVREF+ |
-| 20 | CVREF- | CVREF- | CVREF- | CVREF- |
-| 21 | RA3 | RA3 | RA3 | RA3 |
-| 22 | RA2 | RA2 | RA2 | RA2 |
-| 23 | RA1 | RA1 | RA1 | RA1 |
-| 24 | RA0 | RA0 | RA0 | RA0 |
-| 25 | VSEL1 | VSEL1 | VSEL1 | VSEL1 |
-| 26 | Vdd | Vdd | Vdd | Vdd |
-| 27 | RA5 | RA5 | RA5 | RA5 |
-| 28 | RA4 | RA4 | RA4 | RA4 |
-| 29 | RC1 | RC1 | RC1 | RC1 |
-| 30 | RC0 | RC0 | RC0 | RC0 |
-| 31 | RC6 | RC6 | RC6 | RC6 |
-| 32 | RC7 | RC7 | RC7 | RC7 |
-| 33 | RC2 | RC2 | RC2 | RC2 |
-| 34 | RC3 | RC3 | RC3 | RC3 |
-| 35 | RC4 | RC4 | RC4 | RC4 |
-| 36 | RC5 | RC5 | RC5 | RC5 |
-| 37 | RB7 | RB7 | RB7 | RB7 |
-| 38 | Vdd | Vdd | Vdd | Vdd |
-| 39 | RA7 | RA7 | RA7 | RA7 |
-| 40 | RA6 | RA6 | RA6 | RA6 |
-| 41 | VSEL3b | VSEL3b | VSEL3b | VSEL3b |
-| 42 | RB6 | RB6 | RB6 | RB6 |
-| 43 | RB5 | RB5 | RB5 | RB5 |
-| 44 | RB4 | RB4 | RB4 | RB4 |
-| 45 | RB3 | RB3 | RB3 | RB3 |
-| 46 | RB2 | RB2 | RB2 | RB2 |
-| 47 | RB1 | RB1 | RB1 | RB1 |
-| 48 | RB0 | RB0 | RB0 | RB0 |
-| 49 | RD7 | RD7 | RD7 | RD7 |
-| 50 | RD6 | RD6 | RD6 | RD6 |
-| 51 | RD5 | RD5 | RD5 | RD5 |
-| 52 | RD4 | RD4 | RD4 | RD4 |
-| 53 | RD3 | RD3 | RD3 | RD3 |
-| 54 | RD2 | RD2 | RD2 | RD2 |
-| 55 | RD1 | RD1 | RD1 | RD1 |
-| 56 | Vss | Vss | Vss | Vss |
-| 57 | VSEL0 | VSEL0 | VSEL0 | VSEL0 |
-| 58 | RD0 | RD0 | RD0 | RD0 |
-| 59 | RE7 | RE7 | RE7 | RE7 |
-| 60 | RE6 | RE6 | RE6 | RE6 |
-| 61 | RE5 | RE5 | RE5 | RE5 |
-| 62 | RE4 | RE4 | RE4 | RE4 |
-| 63 | RE3 | RE3 | RE3 | RE3 |
-| 64 | RE2 | RE2 | RE2 | RE2 |
+| broche | ATSAMC21J15A | ATSAMC21J16A | ATSAMC21J17A | ATSAMC21J18A | ATSAMD20J14 | ATSAMD20J14B | ATSAMD20J15 | ATSAMD20J15B | ATSAMD20J16 | ATSAMD20J16B | ATSAMD20J17 | ATSAMD20J18 | ATSAMD21J15A | ATSAMD21J15B | ATSAMD21J16A | ATSAMD21J16B | ATSAMD21J17A | ATSAMD21J17D | ATSAMD21J18A |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 |
+| 2 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 |
+| 3 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 |
+| 4 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 |
+| 5 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 |
+| 6 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 |
+| 7 | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA |
+| 8 | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA |
+| 9 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 |
+| 10 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 |
+| 11 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 |
+| 12 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 |
+| 13 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 |
+| 14 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 |
+| 15 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 |
+| 16 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 |
+| 17 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 |
+| 18 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 |
+| 19 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 |
+| 20 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 |
+| 21 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
+| 22 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 23 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 |
+| 24 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 |
+| 25 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 |
+| 26 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 |
+| 27 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 |
+| 28 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 |
+| 29 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 |
+| 30 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 |
+| 31 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 |
+| 32 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 |
+| 33 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 34 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
+| 35 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 |
+| 36 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 |
+| 37 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 |
+| 38 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 |
+| 39 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 |
+| 40 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 |
+| 41 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 |
+| 42 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 |
+| 43 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 |
+| 44 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 |
+| 45 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 |
+| 46 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 |
+| 47 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 48 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
+| 49 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 |
+| 50 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 |
+| 51 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 |
+| 52 | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N |
+| 53 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 |
+| 54 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 55 | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE |
+| 56 | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN |
+| 57 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 |
+| 58 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 |
+| 59 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 |
+| 60 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 |
+| 61 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 |
+| 62 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 |
+| 63 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 |
+| 64 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 |
 
-## G9 — 12 CPN · power: 9:VSS, 10:VDD, 38:VDD, 41:VSS
+## G8 — 13 CPN · power: 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 53:VDD, 54:VSS, 56:VDD
 
-| broche | PIC16F19195 | PIC16F19196 | PIC16F19197 | PIC16LF19195 | PIC16LF19196 | PIC16LF19197 | PIC18F65K40 | PIC18F66K40 | PIC18F67K40 | PIC18LF65K40 | PIC18LF66K40 | PIC18LF67K40 |
+| broche | ATSAME51J18A | ATSAME51J19A | ATSAME51J20A | ATSAME53J18A | ATSAME53J19A | ATSAME53J20A | ATSAML21J16B | ATSAML21J17B | ATSAML21J18A | ATSAML21J18B | ATSAML22J16A | ATSAML22J17A | ATSAML22J18A |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 |
+| 2 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 |
+| 3 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 |
+| 4 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 |
+| 5 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 |
+| 6 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 |
+| 7 | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA |
+| 8 | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA |
+| 9 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 |
+| 10 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 |
+| 11 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 |
+| 12 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 |
+| 13 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 |
+| 14 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 |
+| 15 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 |
+| 16 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 |
+| 17 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 |
+| 18 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 |
+| 19 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 |
+| 20 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 |
+| 21 | VDDIOB | VDDIOB | VDDIOB | VDDIOB | VDDIOB | VDDIOB | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
+| 22 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 23 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | VLCD | VLCD | VLCD |
+| 24 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 |
+| 25 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 |
+| 26 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 |
+| 27 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 |
+| 28 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 |
+| 29 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 |
+| 30 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 |
+| 31 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 |
+| 32 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 |
+| 33 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 34 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
+| 35 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 |
+| 36 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 |
+| 37 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 |
+| 38 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 |
+| 39 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 |
+| 40 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 |
+| 41 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 |
+| 42 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 |
+| 43 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 |
+| 44 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 |
+| 45 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 |
+| 46 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 |
+| 47 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 48 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
+| 49 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 |
+| 50 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 |
+| 51 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 |
+| 52 | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N |
+| 53 | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE |
+| 54 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
+| 55 | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW |
+| 56 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIN | VDDIN | VDDIN | VDDIN | VDDIO | VDDIO | VDDIO |
+| 57 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 |
+| 58 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 |
+| 59 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 |
+| 60 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 |
+| 61 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 |
+| 62 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 |
+| 63 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 |
+| 64 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 |
+
+## G14 — 5 CPN · power: 7:VSS, 8:VDD, 21:VSS, 22:VDD, 23:VSS, 24:VDD, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 51:VSS, 53:VDD, 54:VSS, 55:VDD, 56:VDD
+
+| broche | PIC32CM2532LE00064 | PIC32CM2532LS00064 | PIC32CM5164LE00064 | PIC32CM5164LS00064 | PIC32CM5164LS60064 |
+|---|---|---|---|---|---|
+| 1 | PA00 | PA00 | PA00 | PA00 | PA00 |
+| 2 | PA01 | PA01 | PA01 | PA01 | PA01 |
+| 3 | PA02 | PA02 | PA02 | PA02 | PA02 |
+| 4 | PA03 | PA03 | PA03 | PA03 | PA03 |
+| 5 | PB04 | PB04 | PB04 | PB04 | PB04 |
+| 6 | PB05 | PB05 | PB05 | PB05 | PB05 |
+| 7 | AVSS | AVSS | AVSS | AVSS | AVSS |
+| 8 | AVDD | AVDD | AVDD | AVDD | AVDD |
+| 9 | PB06 | PB06 | PB06 | PB06 | PB06 |
+| 10 | PB07 | PB07 | PB07 | PB07 | PB07 |
+| 11 | PB08 | PB08 | PB08 | PB08 | PB08 |
+| 12 | PB09 | PB09 | PB09 | PB09 | PB09 |
+| 13 | PA04 | PA04 | PA04 | PA04 | PA04 |
+| 14 | PA05 | PA05 | PA05 | PA05 | PA05 |
+| 15 | PA06 | PA06 | PA06 | PA06 | PA06 |
+| 16 | PA07 | PA07 | PA07 | PA07 | PA07 |
+| 17 | PA08 | PA08 | PA08 | PA08 | PA08 |
+| 18 | PA09 | PA09 | PA09 | PA09 | PA09 |
+| 19 | PA10 | PA10 | PA10 | PA10 | PA10 |
+| 20 | PA11 | PA11 | PA11 | PA11 | PA11 |
+| 21 | AVSSPLL | AVSSPLL | AVSSPLL | AVSSPLL | AVSSPLL |
+| 22 | VDD | VDD | VDD | VDD | VDD |
+| 23 | VSS | VSS | VSS | VSS | VSS |
+| 24 | VDDPLL | VDDPLL | VDDPLL | VDDPLL | VDDPLL |
+| 25 | PB12 | PB12 | PB12 | PB12 | PB12 |
+| 26 | PB13 | PB13 | PB13 | PB13 | PB13 |
+| 27 | PB14 | PB14 | PB14 | PB14 | PB14 |
+| 28 | PB15 | PB15 | PB15 | PB15 | PB15 |
+| 29 | PA12 | PA12 | PA12 | PA12 | PA12 |
+| 30 | PA13 | PA13 | PA13 | PA13 | PA13 |
+| 31 | PA14 | PA14 | PA14 | PA14 | PA14 |
+| 32 | PA15 | PA15 | PA15 | PA15 | PA15 |
+| 33 | VSS | VSS | VSS | VSS | VSS |
+| 34 | VDD | VDD | VDD | VDD | VDD |
+| 35 | PA16 | PA16 | PA16 | PA16 | PA16 |
+| 36 | PA17 | PA17 | PA17 | PA17 | PA17 |
+| 37 | PA18 | PA18 | PA18 | PA18 | PA18 |
+| 38 | PA19 | PA19 | PA19 | PA19 | PA19 |
+| 39 | PB16 | PB16 | PB16 | PB16 | PB16 |
+| 40 | PB17 | PB17 | PB17 | PB17 | PB17 |
+| 41 | PA20 | PA20 | PA20 | PA20 | PA20 |
+| 42 | PA21 | PA21 | PA21 | PA21 | PA21 |
+| 43 | PA22 | PA22 | PA22 | PA22 | PA22 |
+| 44 | PA23 | PA23 | PA23 | PA23 | PA23 |
+| 45 | PA24 | PA24 | PA24 | PA24 | PA24 |
+| 46 | PA25 | PA25 | PA25 | PA25 | PA25 |
+| 47 | VSS | VSS | VSS | VSS | VSS |
+| 48 | VDD | VDD | VDD | VDD | VDD |
+| 49 | PB22 | PB22 | PB22 | PB22 | PB22 |
+| 50 | PB23 | PB23 | PB23 | PB23 | PB23 |
+| 51 | VSS | VSS | VSS | VSS | VSS |
+| 52 | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N |
+| 53 | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE |
+| 54 | VSSCORE | VSSCORE | VSSCORE | VSSCORE | VSSCORE |
+| 55 | VDDOUT | VDDOUT | VDDOUT | VDDOUT | VDDOUT |
+| 56 | VDD | VDD | VDD | VDD | VDD |
+| 57 | PA30 | PA30 | PA30 | PA30 | PA30 |
+| 58 | PA31 | PA31 | PA31 | PA31 | PA31 |
+| 59 | PB30 | PB30 | PB30 | PB30 | PB30 |
+| 60 | PB31 | PB31 | PB31 | PB31 | PB31 |
+| 61 | PB00 | PB00 | PB00 | PB00 | PB00 |
+| 62 | PB01 | PB01 | PB01 | PB01 | PB01 |
+| 63 | PB02 | PB02 | PB02 | PB02 | PB02 |
+| 64 | PB03 | PB03 | PB03 | PB03 | PB03 |
+
+## G10 — 12 CPN · power: 7:VSS, 8:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 35:VSS, 39:VDD, 40:VSS, 54:VDD, 55:VSS, 59:VSS, 60:VDD
+
+| broche | PIC32MZ0512EFE064 | PIC32MZ0512EFF064 | PIC32MZ0512EFK064 | PIC32MZ1024EFE064 | PIC32MZ1024EFF064 | PIC32MZ1024EFG064 | PIC32MZ1024EFH064 | PIC32MZ1024EFK064 | PIC32MZ1024EFM064 | PIC32MZ2048EFG064 | PIC32MZ2048EFH064 | PIC32MZ2048EFM064 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | VLCD2 | VLCD2 | VLCD2 | VLCD2 | VLCD2 | VLCD2 | ANE1 | ANE1 | ANE1 | ANE1 | ANE1 | ANE1 |
-| 2 | VLCD1 | VLCD1 | VLCD1 | VLCD1 | VLCD1 | VLCD1 | ANE0 | ANE0 | ANE0 | ANE0 | ANE0 | ANE0 |
-| 3 | SEG42 | SEG42 | SEG42 | SEG42 | SEG42 | SEG42 | ANG0 | ANG0 | ANG0 | ANG0 | ANG0 | ANG0 |
-| 4 | SEG43 | SEG43 | SEG43 | SEG43 | SEG43 | SEG43 | ANG1 | ANG1 | ANG1 | ANG1 | ANG1 | ANG1 |
-| 5 | SEG44 | SEG44 | SEG44 | SEG44 | SEG44 | SEG44 | ANG2 | ANG2 | ANG2 | ANG2 | ANG2 | ANG2 |
-| 6 | SEG45 | SEG45 | SEG45 | SEG45 | SEG45 | SEG45 | ANG3 | ANG3 | ANG3 | ANG3 | ANG3 | ANG3 |
-| 7 | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP | VPP |
-| 8 | SEG26 | SEG26 | SEG26 | SEG26 | SEG26 | SEG26 | ANG4 | ANG4 | ANG4 | ANG4 | ANG4 | ANG4 |
-| 9 | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
-| 10 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
-| 11 | SEG25 | SEG25 | SEG25 | SEG25 | SEG25 | SEG25 | ANF7 | ANF7 | ANF7 | ANF7 | ANF7 | ANF7 |
-| 12 | SEG24 | SEG24 | SEG24 | SEG24 | SEG24 | SEG24 | ANF6 | ANF6 | ANF6 | ANF6 | ANF6 | ANF6 |
-| 13 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 | DAC1OUT1 |
-| 14 | SEG22 | SEG22 | SEG22 | SEG22 | SEG22 | SEG22 | ANF4 | ANF4 | ANF4 | ANF4 | ANF4 | ANF4 |
-| 15 | SEG21 | SEG21 | SEG21 | SEG21 | SEG21 | SEG21 | ANF3 | ANF3 | ANF3 | ANF3 | ANF3 | ANF3 |
-| 16 | SEG20 | SEG20 | SEG20 | SEG20 | SEG20 | SEG20 | ANF2 | ANF2 | ANF2 | ANF2 | ANF2 | ANF2 |
-| 17 | SEG19 | SEG19 | SEG19 | SEG19 | SEG19 | SEG19 | ANF1 | ANF1 | ANF1 | ANF1 | ANF1 | ANF1 |
-| 18 | SEG41 | SEG41 | SEG41 | SEG41 | SEG41 | SEG41 | ANF0 | ANF0 | ANF0 | ANF0 | ANF0 | ANF0 |
-| 19 | COM7 | COM7 | COM7 | COM7 | COM7 | COM7 | ANG7 | ANG7 | ANG7 | ANG7 | ANG7 | ANG7 |
-| 20 | COM6 | COM6 | COM6 | COM6 | COM6 | COM6 | ANG6 | ANG6 | ANG6 | ANG6 | ANG6 | ANG6 |
-| 21 | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ | VREF+ |
-| 22 | SEG34 | SEG34 | SEG34 | SEG34 | SEG34 | SEG34 | VREF- | VREF- | VREF- | VREF- | VREF- | VREF- |
-| 23 | SEG18 | SEG18 | SEG18 | SEG18 | SEG18 | SEG18 | ANA1 | ANA1 | ANA1 | ANA1 | ANA1 | ANA1 |
-| 24 | SEG33 | SEG33 | SEG33 | SEG33 | SEG33 | SEG33 | ANA0 | ANA0 | ANA0 | ANA0 | ANA0 | ANA0 |
-| 25 | COM5 | COM5 | COM5 | COM5 | COM5 | COM5 | RH1 | RH1 | RH1 | RH1 | RH1 | RH1 |
-| 26 | COM4 | COM4 | COM4 | COM4 | COM4 | COM4 | RH0 | RH0 | RH0 | RH0 | RH0 | RH0 |
-| 27 | VBAT | VBAT | VBAT | VBAT | VBAT | VBAT | ANA5 | ANA5 | ANA5 | ANA5 | ANA5 | ANA5 |
-| 28 | SEG14 | SEG14 | SEG14 | SEG14 | SEG14 | SEG14 | ANA4 | ANA4 | ANA4 | ANA4 | ANA4 | ANA4 |
-| 29 | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI | SOSCI |
-| 30 | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO | SOSCO |
-| 31 | SEG27 | SEG27 | SEG27 | SEG27 | SEG27 | SEG27 | IOCC6 | IOCC6 | IOCC6 | IOCC6 | IOCC6 | IOCC6 |
-| 32 | SEG28 | SEG28 | SEG28 | SEG28 | SEG28 | SEG28 | IOCC7 | IOCC7 | IOCC7 | IOCC7 | IOCC7 | IOCC7 |
-| 33 | SEG13 | SEG13 | SEG13 | SEG13 | SEG13 | SEG13 | IOCC2 | IOCC2 | IOCC2 | IOCC2 | IOCC2 | IOCC2 |
-| 34 | SEG17 | SEG17 | SEG17 | SEG17 | SEG17 | SEG17 | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C |
-| 35 | SEG16 | SEG16 | SEG16 | SEG16 | SEG16 | SEG16 | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C | SMB_I2C |
-| 36 | SEG12 | SEG12 | SEG12 | SEG12 | SEG12 | SEG12 | IOCC5 | IOCC5 | IOCC5 | IOCC5 | IOCC5 | IOCC5 |
-| 37 | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT | ICSPDAT |
-| 38 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 39 | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN | CLKIN |
-| 40 | CLKOUT | CLKOUT | CLKOUT | CLKOUT | CLKOUT | CLKOUT | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 | OSC2 |
-| 41 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 42 | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK | ICSPCLK |
-| 43 | SEG29 | SEG29 | SEG29 | SEG29 | SEG29 | SEG29 | ANB5 | ANB5 | ANB5 | ANB5 | ANB5 | ANB5 |
-| 44 | SEG11 | SEG11 | SEG11 | SEG11 | SEG11 | SEG11 | ANB4 | ANB4 | ANB4 | ANB4 | ANB4 | ANB4 |
-| 45 | SEG10 | SEG10 | SEG10 | SEG10 | SEG10 | SEG10 | ANB3 | ANB3 | ANB3 | ANB3 | ANB3 | ANB3 |
-| 46 | SEG9 | SEG9 | SEG9 | SEG9 | SEG9 | SEG9 | ANB2 | ANB2 | ANB2 | ANB2 | ANB2 | ANB2 |
-| 47 | SEG8 | SEG8 | SEG8 | SEG8 | SEG8 | SEG8 | ANB1 | ANB1 | ANB1 | ANB1 | ANB1 | ANB1 |
-| 48 | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD | ZCD |
-| 49 | SEG7 | SEG7 | SEG7 | SEG7 | SEG7 | SEG7 | AND7 | AND7 | AND7 | AND7 | AND7 | AND7 |
-| 50 | SEG6 | SEG6 | SEG6 | SEG6 | SEG6 | SEG6 | AND6 | AND6 | AND6 | AND6 | AND6 | AND6 |
-| 51 | SEG5 | SEG5 | SEG5 | SEG5 | SEG5 | SEG5 | AND5 | AND5 | AND5 | AND5 | AND5 | AND5 |
-| 52 | SEG4 | SEG4 | SEG4 | SEG4 | SEG4 | SEG4 | AND4 | AND4 | AND4 | AND4 | AND4 | AND4 |
-| 53 | SEG3 | SEG3 | SEG3 | SEG3 | SEG3 | SEG3 | AND3 | AND3 | AND3 | AND3 | AND3 | AND3 |
-| 54 | SEG2 | SEG2 | SEG2 | SEG2 | SEG2 | SEG2 | AND2 | AND2 | AND2 | AND2 | AND2 | AND2 |
-| 55 | SEG1 | SEG1 | SEG1 | SEG1 | SEG1 | SEG1 | AND1 | AND1 | AND1 | AND1 | AND1 | AND1 |
-| 56 | SEG47 | SEG47 | SEG47 | SEG47 | SEG47 | SEG47 | RH3 | RH3 | RH3 | RH3 | RH3 | RH3 |
-| 57 | SEG46 | SEG46 | SEG46 | SEG46 | SEG46 | SEG46 | RH2 | RH2 | RH2 | RH2 | RH2 | RH2 |
-| 58 | SEG0 | SEG0 | SEG0 | SEG0 | SEG0 | SEG0 | AND0 | AND0 | AND0 | AND0 | AND0 | AND0 |
-| 59 | SEG31 | SEG31 | SEG31 | SEG31 | SEG31 | SEG31 | ANE7 | ANE7 | ANE7 | ANE7 | ANE7 | ANE7 |
-| 60 | COM3 | COM3 | COM3 | COM3 | COM3 | COM3 | ANE6 | ANE6 | ANE6 | ANE6 | ANE6 | ANE6 |
-| 61 | COM2 | COM2 | COM2 | COM2 | COM2 | COM2 | ANE5 | ANE5 | ANE5 | ANE5 | ANE5 | ANE5 |
-| 62 | COM1 | COM1 | COM1 | COM1 | COM1 | COM1 | ANE4 | ANE4 | ANE4 | ANE4 | ANE4 | ANE4 |
-| 63 | COM0 | COM0 | COM0 | COM0 | COM0 | COM0 | ANE3 | ANE3 | ANE3 | ANE3 | ANE3 | ANE3 |
-| 64 | VLCD3 | VLCD3 | VLCD3 | VLCD3 | VLCD3 | VLCD3 | ANE2 | ANE2 | ANE2 | ANE2 | ANE2 | ANE2 |
+| 1 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 |
+| 2 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 |
+| 3 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 |
+| 4 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 |
+| 5 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 |
+| 6 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 |
+| 7 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 8 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 9 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR |
+| 10 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 |
+| 11 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 |
+| 12 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 |
+| 13 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 |
+| 14 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 |
+| 15 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 |
+| 16 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 |
+| 17 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 |
+| 18 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 |
+| 19 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
+| 20 | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
+| 21 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 |
+| 22 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 |
+| 23 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 |
+| 24 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 |
+| 25 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 26 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 27 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 |
+| 28 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 |
+| 29 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 |
+| 30 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 |
+| 31 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 |
+| 32 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 |
+| 33 | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS |
+| 34 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
+| 35 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 36 | D- | D- | D- | D- | D- | D- | D- | D- | D- | D- | D- | D- |
+| 37 | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ |
+| 38 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 |
+| 39 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 40 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 41 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 |
+| 42 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 |
+| 43 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 |
+| 44 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 |
+| 45 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 |
+| 46 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 |
+| 47 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 |
+| 48 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 |
+| 49 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 |
+| 50 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 |
+| 51 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 |
+| 52 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 |
+| 53 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 |
+| 54 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 55 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 56 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 |
+| 57 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 |
+| 58 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 |
+| 59 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
+| 60 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
+| 61 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 |
+| 62 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 |
+| 63 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 |
+| 64 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 |
+
+## G13 — 7 CPN · power: 6:VDD, 7:VSS, 20:VDD, 21:VSS, 34:VDD, 35:VSS, 56:VDD, 57:VSS
+
+| broche | AVR128DA64 | AVR128DA64S | AVR128DB64 | AVR64DA64 | AVR64DA64S | AVR64DB64 | PIC32CM6408PL10064 |
+|---|---|---|---|---|---|---|---|
+| 1 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA03 |
+| 2 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA04 |
+| 3 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA05 |
+| 4 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA06 |
+| 5 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA07 |
+| 6 | VDD0 | VDD0 | VDD0 | VDD0 | VDD0 | VDD0 | VDDPAD |
+| 7 | GND0 | GND0 | GND0 | GND0 | GND0 | GND0 | GNDPAD |
+| 8 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB00 |
+| 9 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB01 |
+| 10 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB02 |
+| 11 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB03 |
+| 12 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB04 |
+| 13 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB05 |
+| 14 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB06 |
+| 15 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB07 |
+| 16 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PA08 |
+| 17 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PA09 |
+| 18 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PA10 |
+| 19 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PA11 |
+| 20 | VDD1 | VDD1 | VDDIO2 | VDD1 | VDD1 | VDDIO2 | VDDIO2PAD |
+| 21 | GND1 | GND1 | GND1 | GND1 | GND1 | GND1 | GNDPAD |
+| 22 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PA12 |
+| 23 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PA13 |
+| 24 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PA14 |
+| 25 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PA15 |
+| 26 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PA16 |
+| 27 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PA17 |
+| 28 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PA18 |
+| 29 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PA19 |
+| 30 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PA20 |
+| 31 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PA21 |
+| 32 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PA22 |
+| 33 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PA23 |
+| 34 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | VDDDBL |
+| 35 | AGND | AGND | AGND | AGND | AGND | AGND | GNDDBL |
+| 36 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PB08 |
+| 37 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PB09 |
+| 38 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PB10 |
+| 39 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PB11 |
+| 40 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PB12 |
+| 41 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PB13 |
+| 42 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PB14 |
+| 43 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PB15 |
+| 44 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PA24 |
+| 45 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PA25 |
+| 46 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PA26 |
+| 47 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PA27 |
+| 48 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PA28 |
+| 49 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PA29 |
+| 50 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PA30 |
+| 51 | UPDI | UPDI | UPDI | UPDI | UPDI | UPDI | PA31 |
+| 52 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PB16 |
+| 53 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PB17 |
+| 54 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PB18 |
+| 55 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PB19 |
+| 56 | VDD2 | VDD2 | VDD2 | VDD2 | VDD2 | VDD2 | VDDPAD |
+| 57 | GND2 | GND2 | GND2 | GND2 | GND2 | GND2 | GNDPAD |
+| 58 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PB20 |
+| 59 | PG5 | PG5 | PG5 | PG5 | PG5 | PG5 | PB21 |
+| 60 | PG6 | PG6 | PG6 | PG6 | PG6 | PG6 | PB22 |
+| 61 | PG7 | PG7 | PG7 | PG7 | PG7 | PG7 | PB23 |
+| 62 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA00 |
+| 63 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA01 |
+| 64 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA02 |
+
+## G23 — 1 CPN · power: 6:VSS, 20:VDD, 21:VSS, 60:VDD
+
+| broche | PIC16C923 |
+|---|---|
+| 1 | MCLR |
+| 2 | RB3 |
+| 3 | RB2 |
+| 4 | RA0 |
+| 5 | RA1 |
+| 6 | Vss |
+| 7 | RA2 |
+| 8 | RA3 |
+| 9 | RA4 |
+| 10 | RA5 |
+| 11 | RB1 |
+| 12 | RB0 |
+| 13 | RC3 |
+| 14 | RC4 |
+| 15 | RC5 |
+| 16 | C1 |
+| 17 | C2 |
+| 18 | VLCD2 |
+| 19 | VLCD3 |
+| 20 | VDD |
+| 21 | VSS |
+| 22 | OSC1 |
+| 23 | OSC2 |
+| 24 | RC0 |
+| 25 | RC1 |
+| 26 | RC2 |
+| 27 | VLCD1 |
+| 28 | VLCDADJ |
+| 29 | SEG00 |
+| 30 | SEG01 |
+| 31 | SEG02 |
+| 32 | SEG03 |
+| 33 | SEG04 |
+| 34 | SEG05 |
+| 35 | SEG06 |
+| 36 | SEG07 |
+| 37 | SEG08 |
+| 38 | SEG09 |
+| 39 | SEG10 |
+| 40 | SEG11 |
+| 41 | SEG12 |
+| 42 | SEG13 |
+| 43 | SEG14 |
+| 44 | SEG15 |
+| 45 | SEG16 |
+| 46 | SEG17 |
+| 47 | SEG18 |
+| 48 | SEG19 |
+| 49 | SEG20 |
+| 50 | SEG21 |
+| 51 | SEG22 |
+| 52 | SEG23 |
+| 53 | SEG24 |
+| 54 | SEG25 |
+| 55 | SEG26 |
+| 56 | COM3 |
+| 57 | COM2 |
+| 58 | COM1 |
+| 59 | COM0 |
+| 60 | VDD |
+| 61 | RB6 |
+| 62 | RB7 |
+| 63 | RB5 |
+| 64 | RB4 |
 
 ## G12 — 8 CPN · power: 6:VSS, 7:VDD, 19:VSS, 22:VDD, 26:VDD, 27:VSS, 28:VDD, 38:VDD, 39:VSS, 43:VDD, 49:VSS, 50:VDD, 59:VSS, 60:VDD
 
@@ -928,420 +1549,6 @@
 | 63 | RD8 | RD8 | RD8 | RD8 |
 | 64 | NMCLR | NMCLR | NMCLR | NMCLR |
 
-## G8 — 13 CPN · power: 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 53:VDD, 54:VSS, 56:VDD
-
-| broche | ATSAME51J18A | ATSAME51J19A | ATSAME51J20A | ATSAME53J18A | ATSAME53J19A | ATSAME53J20A | ATSAML21J16B | ATSAML21J17B | ATSAML21J18A | ATSAML21J18B | ATSAML22J16A | ATSAML22J17A | ATSAML22J18A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 |
-| 2 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 |
-| 3 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 |
-| 4 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 |
-| 5 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 |
-| 6 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 |
-| 7 | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA |
-| 8 | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA |
-| 9 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 |
-| 10 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 |
-| 11 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 |
-| 12 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 |
-| 13 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 |
-| 14 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 |
-| 15 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 |
-| 16 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 |
-| 17 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 |
-| 18 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 |
-| 19 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 |
-| 20 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 |
-| 21 | VDDIOB | VDDIOB | VDDIOB | VDDIOB | VDDIOB | VDDIOB | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
-| 22 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 23 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | VLCD | VLCD | VLCD |
-| 24 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 |
-| 25 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 |
-| 26 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 |
-| 27 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 |
-| 28 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 |
-| 29 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 |
-| 30 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 |
-| 31 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 |
-| 32 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 |
-| 33 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 34 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
-| 35 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 |
-| 36 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 |
-| 37 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 |
-| 38 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 |
-| 39 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 |
-| 40 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 |
-| 41 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 |
-| 42 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 |
-| 43 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 |
-| 44 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 |
-| 45 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 |
-| 46 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 |
-| 47 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 48 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
-| 49 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 |
-| 50 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 |
-| 51 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 |
-| 52 | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N |
-| 53 | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE |
-| 54 | GND | GND | GND | GND | GND | GND | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 55 | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW | VSW |
-| 56 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIN | VDDIN | VDDIN | VDDIN | VDDIO | VDDIO | VDDIO |
-| 57 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 |
-| 58 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 |
-| 59 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 |
-| 60 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 |
-| 61 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 |
-| 62 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 |
-| 63 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 |
-| 64 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 |
-
-## G6 — 19 CPN · power: 7:VSS, 8:VDD, 21:VDD, 22:VSS, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 54:VSS, 55:VDD, 56:VDD
-
-| broche | ATSAMC21J15A | ATSAMC21J16A | ATSAMC21J17A | ATSAMC21J18A | ATSAMD20J14 | ATSAMD20J14B | ATSAMD20J15 | ATSAMD20J15B | ATSAMD20J16 | ATSAMD20J16B | ATSAMD20J17 | ATSAMD20J18 | ATSAMD21J15A | ATSAMD21J15B | ATSAMD21J16A | ATSAMD21J16B | ATSAMD21J17A | ATSAMD21J17D | ATSAMD21J18A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 | PA00 |
-| 2 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 | PA01 |
-| 3 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 | PA02 |
-| 4 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 | PA03 |
-| 5 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 | PB04 |
-| 6 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 | PB05 |
-| 7 | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA | GNDANA |
-| 8 | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA | VDDANA |
-| 9 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 | PB06 |
-| 10 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 | PB07 |
-| 11 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 | PB08 |
-| 12 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 | PB09 |
-| 13 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 | PA04 |
-| 14 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 | PA05 |
-| 15 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 | PA06 |
-| 16 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 | PA07 |
-| 17 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 | PA08 |
-| 18 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 | PA09 |
-| 19 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 | PA10 |
-| 20 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 | PA11 |
-| 21 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
-| 22 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 23 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 | PB10 |
-| 24 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 | PB11 |
-| 25 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 | PB12 |
-| 26 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 | PB13 |
-| 27 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 | PB14 |
-| 28 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 | PB15 |
-| 29 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 | PA12 |
-| 30 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 | PA13 |
-| 31 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 | PA14 |
-| 32 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 | PA15 |
-| 33 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 34 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
-| 35 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 | PA16 |
-| 36 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 | PA17 |
-| 37 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 | PA18 |
-| 38 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 | PA19 |
-| 39 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 | PB16 |
-| 40 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 | PB17 |
-| 41 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 | PA20 |
-| 42 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 | PA21 |
-| 43 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 | PA22 |
-| 44 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 | PA23 |
-| 45 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 | PA24 |
-| 46 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 | PA25 |
-| 47 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 48 | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO | VDDIO |
-| 49 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 | PB22 |
-| 50 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 | PB23 |
-| 51 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 | PA27 |
-| 52 | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N |
-| 53 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 | PA28 |
-| 54 | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO | GNDIO |
-| 55 | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE |
-| 56 | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN | VDDIN |
-| 57 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 | PA30 |
-| 58 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 | PA31 |
-| 59 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 | PB30 |
-| 60 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 | PB31 |
-| 61 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 | PB00 |
-| 62 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 | PB01 |
-| 63 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 | PB02 |
-| 64 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 | PB03 |
-
-## G14 — 5 CPN · power: 7:VSS, 8:VDD, 21:VSS, 22:VDD, 23:VSS, 24:VDD, 33:VSS, 34:VDD, 47:VSS, 48:VDD, 51:VSS, 53:VDD, 54:VSS, 55:VDD, 56:VDD
-
-| broche | PIC32CM2532LE00064 | PIC32CM2532LS00064 | PIC32CM5164LE00064 | PIC32CM5164LS00064 | PIC32CM5164LS60064 |
-|---|---|---|---|---|---|
-| 1 | PA00 | PA00 | PA00 | PA00 | PA00 |
-| 2 | PA01 | PA01 | PA01 | PA01 | PA01 |
-| 3 | PA02 | PA02 | PA02 | PA02 | PA02 |
-| 4 | PA03 | PA03 | PA03 | PA03 | PA03 |
-| 5 | PB04 | PB04 | PB04 | PB04 | PB04 |
-| 6 | PB05 | PB05 | PB05 | PB05 | PB05 |
-| 7 | AVSS | AVSS | AVSS | AVSS | AVSS |
-| 8 | AVDD | AVDD | AVDD | AVDD | AVDD |
-| 9 | PB06 | PB06 | PB06 | PB06 | PB06 |
-| 10 | PB07 | PB07 | PB07 | PB07 | PB07 |
-| 11 | PB08 | PB08 | PB08 | PB08 | PB08 |
-| 12 | PB09 | PB09 | PB09 | PB09 | PB09 |
-| 13 | PA04 | PA04 | PA04 | PA04 | PA04 |
-| 14 | PA05 | PA05 | PA05 | PA05 | PA05 |
-| 15 | PA06 | PA06 | PA06 | PA06 | PA06 |
-| 16 | PA07 | PA07 | PA07 | PA07 | PA07 |
-| 17 | PA08 | PA08 | PA08 | PA08 | PA08 |
-| 18 | PA09 | PA09 | PA09 | PA09 | PA09 |
-| 19 | PA10 | PA10 | PA10 | PA10 | PA10 |
-| 20 | PA11 | PA11 | PA11 | PA11 | PA11 |
-| 21 | AVSSPLL | AVSSPLL | AVSSPLL | AVSSPLL | AVSSPLL |
-| 22 | VDD | VDD | VDD | VDD | VDD |
-| 23 | VSS | VSS | VSS | VSS | VSS |
-| 24 | VDDPLL | VDDPLL | VDDPLL | VDDPLL | VDDPLL |
-| 25 | PB12 | PB12 | PB12 | PB12 | PB12 |
-| 26 | PB13 | PB13 | PB13 | PB13 | PB13 |
-| 27 | PB14 | PB14 | PB14 | PB14 | PB14 |
-| 28 | PB15 | PB15 | PB15 | PB15 | PB15 |
-| 29 | PA12 | PA12 | PA12 | PA12 | PA12 |
-| 30 | PA13 | PA13 | PA13 | PA13 | PA13 |
-| 31 | PA14 | PA14 | PA14 | PA14 | PA14 |
-| 32 | PA15 | PA15 | PA15 | PA15 | PA15 |
-| 33 | VSS | VSS | VSS | VSS | VSS |
-| 34 | VDD | VDD | VDD | VDD | VDD |
-| 35 | PA16 | PA16 | PA16 | PA16 | PA16 |
-| 36 | PA17 | PA17 | PA17 | PA17 | PA17 |
-| 37 | PA18 | PA18 | PA18 | PA18 | PA18 |
-| 38 | PA19 | PA19 | PA19 | PA19 | PA19 |
-| 39 | PB16 | PB16 | PB16 | PB16 | PB16 |
-| 40 | PB17 | PB17 | PB17 | PB17 | PB17 |
-| 41 | PA20 | PA20 | PA20 | PA20 | PA20 |
-| 42 | PA21 | PA21 | PA21 | PA21 | PA21 |
-| 43 | PA22 | PA22 | PA22 | PA22 | PA22 |
-| 44 | PA23 | PA23 | PA23 | PA23 | PA23 |
-| 45 | PA24 | PA24 | PA24 | PA24 | PA24 |
-| 46 | PA25 | PA25 | PA25 | PA25 | PA25 |
-| 47 | VSS | VSS | VSS | VSS | VSS |
-| 48 | VDD | VDD | VDD | VDD | VDD |
-| 49 | PB22 | PB22 | PB22 | PB22 | PB22 |
-| 50 | PB23 | PB23 | PB23 | PB23 | PB23 |
-| 51 | VSS | VSS | VSS | VSS | VSS |
-| 52 | RESET_N | RESET_N | RESET_N | RESET_N | RESET_N |
-| 53 | VDDCORE | VDDCORE | VDDCORE | VDDCORE | VDDCORE |
-| 54 | VSSCORE | VSSCORE | VSSCORE | VSSCORE | VSSCORE |
-| 55 | VDDOUT | VDDOUT | VDDOUT | VDDOUT | VDDOUT |
-| 56 | VDD | VDD | VDD | VDD | VDD |
-| 57 | PA30 | PA30 | PA30 | PA30 | PA30 |
-| 58 | PA31 | PA31 | PA31 | PA31 | PA31 |
-| 59 | PB30 | PB30 | PB30 | PB30 | PB30 |
-| 60 | PB31 | PB31 | PB31 | PB31 | PB31 |
-| 61 | PB00 | PB00 | PB00 | PB00 | PB00 |
-| 62 | PB01 | PB01 | PB01 | PB01 | PB01 |
-| 63 | PB02 | PB02 | PB02 | PB02 | PB02 |
-| 64 | PB03 | PB03 | PB03 | PB03 | PB03 |
-
-## G13 — 7 CPN · power: 6:VDD, 7:VSS, 20:VDD, 21:VSS, 34:VDD, 35:VSS, 56:VDD, 57:VSS
-
-| broche | AVR128DA64 | AVR128DA64S | AVR128DB64 | AVR64DA64 | AVR64DA64S | AVR64DB64 | PIC32CM6408PL10064 |
-|---|---|---|---|---|---|---|---|
-| 1 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA03 |
-| 2 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA04 |
-| 3 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA05 |
-| 4 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA06 |
-| 5 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA07 |
-| 6 | VDD0 | VDD0 | VDD0 | VDD0 | VDD0 | VDD0 | VDDPAD |
-| 7 | GND0 | GND0 | GND0 | GND0 | GND0 | GND0 | GNDPAD |
-| 8 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB00 |
-| 9 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB01 |
-| 10 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB02 |
-| 11 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB03 |
-| 12 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB04 |
-| 13 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB05 |
-| 14 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB06 |
-| 15 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB07 |
-| 16 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PA08 |
-| 17 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PA09 |
-| 18 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PA10 |
-| 19 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PA11 |
-| 20 | VDD1 | VDD1 | VDDIO2 | VDD1 | VDD1 | VDDIO2 | VDDIO2PAD |
-| 21 | GND1 | GND1 | GND1 | GND1 | GND1 | GND1 | GNDPAD |
-| 22 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PA12 |
-| 23 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PA13 |
-| 24 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PA14 |
-| 25 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PA15 |
-| 26 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PA16 |
-| 27 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PA17 |
-| 28 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PA18 |
-| 29 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PA19 |
-| 30 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PA20 |
-| 31 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PA21 |
-| 32 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PA22 |
-| 33 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PA23 |
-| 34 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | VDDDBL |
-| 35 | AGND | AGND | AGND | AGND | AGND | AGND | GNDDBL |
-| 36 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PB08 |
-| 37 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PB09 |
-| 38 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PB10 |
-| 39 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PB11 |
-| 40 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PB12 |
-| 41 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PB13 |
-| 42 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PB14 |
-| 43 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PB15 |
-| 44 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PA24 |
-| 45 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PA25 |
-| 46 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PA26 |
-| 47 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PA27 |
-| 48 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PA28 |
-| 49 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PA29 |
-| 50 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PA30 |
-| 51 | UPDI | UPDI | UPDI | UPDI | UPDI | UPDI | PA31 |
-| 52 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PB16 |
-| 53 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PB17 |
-| 54 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PB18 |
-| 55 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PB19 |
-| 56 | VDD2 | VDD2 | VDD2 | VDD2 | VDD2 | VDD2 | VDDPAD |
-| 57 | GND2 | GND2 | GND2 | GND2 | GND2 | GND2 | GNDPAD |
-| 58 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PB20 |
-| 59 | PG5 | PG5 | PG5 | PG5 | PG5 | PG5 | PB21 |
-| 60 | PG6 | PG6 | PG6 | PG6 | PG6 | PG6 | PB22 |
-| 61 | PG7 | PG7 | PG7 | PG7 | PG7 | PG7 | PB23 |
-| 62 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA00 |
-| 63 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA01 |
-| 64 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA02 |
-
-## G10 — 12 CPN · power: 7:VSS, 8:VDD, 19:VDD, 20:VSS, 25:VSS, 26:VDD, 35:VSS, 39:VDD, 40:VSS, 54:VDD, 55:VSS, 59:VSS, 60:VDD
-
-| broche | PIC32MZ0512EFE064 | PIC32MZ0512EFF064 | PIC32MZ0512EFK064 | PIC32MZ1024EFE064 | PIC32MZ1024EFF064 | PIC32MZ1024EFG064 | PIC32MZ1024EFH064 | PIC32MZ1024EFK064 | PIC32MZ1024EFM064 | PIC32MZ2048EFG064 | PIC32MZ2048EFH064 | PIC32MZ2048EFM064 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 | RE5 |
-| 2 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 | RE6 |
-| 3 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 | RE7 |
-| 4 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 | RG6 |
-| 5 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 | RG7 |
-| 6 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 | RG8 |
-| 7 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 8 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 9 | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR | MCLR |
-| 10 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 | RG9 |
-| 11 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 | RB5 |
-| 12 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 | RB4 |
-| 13 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 | RB3 |
-| 14 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 | RB2 |
-| 15 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 | RB1 |
-| 16 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 | RB0 |
-| 17 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 | RB6 |
-| 18 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 | RB7 |
-| 19 | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD | AVDD |
-| 20 | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS | AVSS |
-| 21 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 | RB8 |
-| 22 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 | RB9 |
-| 23 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 | RB10 |
-| 24 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 | RB11 |
-| 25 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 26 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 27 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 | RB12 |
-| 28 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 | RB13 |
-| 29 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 | RB14 |
-| 30 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 | RB15 |
-| 31 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 | RC12 |
-| 32 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 | RC15 |
-| 33 | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS | VBUS |
-| 34 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 | VUSB3V3 |
-| 35 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 36 | D- | D- | D- | D- | D- | D- | D- | D- | D- | D- | D- | D- |
-| 37 | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ | D+ |
-| 38 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 | RF3 |
-| 39 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 40 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 41 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 | RF4 |
-| 42 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 | RF5 |
-| 43 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 | RD9 |
-| 44 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 | RD10 |
-| 45 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 | RD11 |
-| 46 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 | RD0 |
-| 47 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 | RC13 |
-| 48 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 | RC14 |
-| 49 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 | RD1 |
-| 50 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 | RD2 |
-| 51 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 | RD3 |
-| 52 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 | RD4 |
-| 53 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 | RD5 |
-| 54 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 55 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 56 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 | RF0 |
-| 57 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 | RF1 |
-| 58 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 | RE0 |
-| 59 | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS | VSS |
-| 60 | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD | VDD |
-| 61 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 | RE1 |
-| 62 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 | RE2 |
-| 63 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 | RE3 |
-| 64 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 | RE4 |
-
-## G23 — 1 CPN · power: 6:VSS, 20:VDD, 21:VSS, 60:VDD
-
-| broche | PIC16C923 |
-|---|---|
-| 1 | MCLR |
-| 2 | RB3 |
-| 3 | RB2 |
-| 4 | RA0 |
-| 5 | RA1 |
-| 6 | Vss |
-| 7 | RA2 |
-| 8 | RA3 |
-| 9 | RA4 |
-| 10 | RA5 |
-| 11 | RB1 |
-| 12 | RB0 |
-| 13 | RC3 |
-| 14 | RC4 |
-| 15 | RC5 |
-| 16 | C1 |
-| 17 | C2 |
-| 18 | VLCD2 |
-| 19 | VLCD3 |
-| 20 | VDD |
-| 21 | VSS |
-| 22 | OSC1 |
-| 23 | OSC2 |
-| 24 | RC0 |
-| 25 | RC1 |
-| 26 | RC2 |
-| 27 | VLCD1 |
-| 28 | VLCDADJ |
-| 29 | SEG00 |
-| 30 | SEG01 |
-| 31 | SEG02 |
-| 32 | SEG03 |
-| 33 | SEG04 |
-| 34 | SEG05 |
-| 35 | SEG06 |
-| 36 | SEG07 |
-| 37 | SEG08 |
-| 38 | SEG09 |
-| 39 | SEG10 |
-| 40 | SEG11 |
-| 41 | SEG12 |
-| 42 | SEG13 |
-| 43 | SEG14 |
-| 44 | SEG15 |
-| 45 | SEG16 |
-| 46 | SEG17 |
-| 47 | SEG18 |
-| 48 | SEG19 |
-| 49 | SEG20 |
-| 50 | SEG21 |
-| 51 | SEG22 |
-| 52 | SEG23 |
-| 53 | SEG24 |
-| 54 | SEG25 |
-| 55 | SEG26 |
-| 56 | COM3 |
-| 57 | COM2 |
-| 58 | COM1 |
-| 59 | COM0 |
-| 60 | VDD |
-| 61 | RB6 |
-| 62 | RB7 |
-| 63 | RB5 |
-| 64 | RB4 |
-
 ## G18 — 3 CPN · power: 3:VDD, 4:VDD, 6:VSS, 10:VDD, 13:VDD, 14:VSS, 24:VDD, 31:VSS, 42:VDD, 52:VDD, 58:VDD, 61:VDD, 64:VDD
 
 | broche | ATSAMV71J19B | ATSAMV71J20B | ATSAMV71J21B |
@@ -1410,211 +1617,4 @@
 | 62 | PB8 | PB8 | PB8 |
 | 63 | PB9 | PB9 | PB9 |
 | 64 | VDDPLLUSB | VDDPLLUSB | VDDPLLUSB |
-
-## G5 — 20 CPN · power: 14:VSS, 15:VDD, 24:VSS, 25:VDD, 34:VSS, 35:VDD, 44:VSS, 45:VDD, 52:VSS, 53:VDD, 60:VSS, 61:VDD
-
-| broche | ATxmega128A3 | ATxmega128A3U | ATxmega128C3 | ATxmega128D3 | ATxmega192A3 | ATxmega192A3U | ATxmega192D3 | ATxmega256A3 | ATxmega256A3B | ATxmega256A3U | ATxmega256C3 | ATxmega256D3 | ATxmega32C3 | ATxmega32D3 | ATxmega384C3 | ATxmega384D3 | ATxmega64A3 | ATxmega64A3U | ATxmega64C3 | ATxmega64D3 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 |
-| 2 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 |
-| 3 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 |
-| 4 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 |
-| 5 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 |
-| 6 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 |
-| 7 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 |
-| 8 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 |
-| 9 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 |
-| 10 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 |
-| 11 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 |
-| 12 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 |
-| 13 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 |
-| 14 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 15 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 16 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 |
-| 17 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 |
-| 18 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 |
-| 19 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 |
-| 20 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 |
-| 21 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 |
-| 22 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 |
-| 23 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 |
-| 24 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 25 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 26 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 |
-| 27 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 |
-| 28 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 |
-| 29 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 |
-| 30 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 |
-| 31 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 |
-| 32 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 |
-| 33 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 |
-| 34 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 35 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 36 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 |
-| 37 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 |
-| 38 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 |
-| 39 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 |
-| 40 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 |
-| 41 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 |
-| 42 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 |
-| 43 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 |
-| 44 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 45 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 46 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 |
-| 47 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 |
-| 48 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 |
-| 49 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 |
-| 50 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 |
-| 51 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 |
-| 52 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 53 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 54 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 |
-| 55 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 |
-| 56 | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI | PDI |
-| 57 | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET | RESET |
-| 58 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 | PR0 |
-| 59 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 | PR1 |
-| 60 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 61 | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC |
-| 62 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 |
-| 63 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 |
-| 64 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 |
-
-## G7 — 16 CPN · power: 21:VDD, 22:VSS, 52:VDD, 53:VSS, 63:VSS, 64:VDD
-
-| broche | AT90CAN128 | AT90CAN32 | AT90CAN64 | ATmega128 | ATmega1281 | ATmega128A | ATmega2561 | ATmega329 | ATmega329A | ATmega329P | ATmega329PA | ATmega64 | ATmega649 | ATmega649A | ATmega649P | ATmega64A |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | NC | NC | NC | PEN | PG5 | PEN | PG5 | LCDCAP | LCDCAP | LCDCAP | LCDCAP | PEN | LCDCAP | LCDCAP | LCDCAP | PEN |
-| 2 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 | PE0 |
-| 3 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 | PE1 |
-| 4 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 | PE2 |
-| 5 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 | PE3 |
-| 6 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 | PE4 |
-| 7 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 | PE5 |
-| 8 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 | PE6 |
-| 9 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 | PE7 |
-| 10 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 | PB0 |
-| 11 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 | PB1 |
-| 12 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 | PB2 |
-| 13 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 | PB3 |
-| 14 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 | PB4 |
-| 15 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 | PB5 |
-| 16 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 | PB6 |
-| 17 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 | PB7 |
-| 18 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 | PG3 |
-| 19 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 | PG4 |
-| 20 | RESET | RESET | RESET | RESET | RESET | RESET | RESET | PG5 | PG5 | PG5 | PG5 | RESET | PG5 | PG5 | PG5 | RESET |
-| 21 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 22 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 23 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 | XTAL2 |
-| 24 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 | XTAL1 |
-| 25 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 | PD0 |
-| 26 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 | PD1 |
-| 27 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 | PD2 |
-| 28 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 | PD3 |
-| 29 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 | PD4 |
-| 30 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 | PD5 |
-| 31 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 | PD6 |
-| 32 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 | PD7 |
-| 33 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 | PG0 |
-| 34 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 | PG1 |
-| 35 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 | PC0 |
-| 36 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 | PC1 |
-| 37 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 | PC2 |
-| 38 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 | PC3 |
-| 39 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 | PC4 |
-| 40 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 | PC5 |
-| 41 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 | PC6 |
-| 42 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 | PC7 |
-| 43 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 | PG2 |
-| 44 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 | PA7 |
-| 45 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 | PA6 |
-| 46 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 | PA5 |
-| 47 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 | PA4 |
-| 48 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 | PA3 |
-| 49 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 | PA2 |
-| 50 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 | PA1 |
-| 51 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 | PA0 |
-| 52 | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC | VCC |
-| 53 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 54 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 | PF7 |
-| 55 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 | PF6 |
-| 56 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 | PF5 |
-| 57 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 | PF4 |
-| 58 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 | PF3 |
-| 59 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 | PF2 |
-| 60 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 | PF1 |
-| 61 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 | PF0 |
-| 62 | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF | AREF |
-| 63 | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND | GND |
-| 64 | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC | AVCC |
-
-## G19 — 3 CPN · power: 12:VDD, 13:VSS, 52:VDD, 62:VSS
-
-| broche | PIC16C925 | PIC16C926 | PIC16CR926 |
-|---|---|---|---|
-| 1 | RA4 | RA4 | RA4 |
-| 2 | RA5 | RA5 | RA5 |
-| 3 | RB1 | RB1 | RB1 |
-| 4 | RB0 | RB0 | RB0 |
-| 5 | RC3 | RC3 | RC3 |
-| 6 | RC4 | RC4 | RC4 |
-| 7 | RC5 | RC5 | RC5 |
-| 8 | C1 | C1 | C1 |
-| 9 | C2 | C2 | NC |
-| 10 | VLCD2 | VLCD2 | VLCD2 |
-| 11 | VLCD3 | VLCD3 | VLCD3 |
-| 12 | VDD | VDD | Vdd |
-| 13 | VSS | VSS | Vss |
-| 14 | OSC1 | OSC1 | OSC1 |
-| 15 | OSC2 | OSC2 | OSC2 |
-| 16 | RC0 | RC0 | RC0 |
-| 17 | RC1 | RC1 | RC1 |
-| 18 | RC2 | RC2 | RC2 |
-| 19 | VLCD1 | VLCD1 | VLCD1 |
-| 20 | VLCDADJ | VLCDADJ | NC |
-| 21 | RD0 | RD0 | SEG00 |
-| 22 | RD1 | RD1 | SEG01 |
-| 23 | RD2 | RD2 | SEG02 |
-| 24 | RD3 | RD3 | SEG03 |
-| 25 | RD4 | RD4 | SEG04 |
-| 26 | RE0 | RE0 | SEG05 |
-| 27 | RE1 | RE1 | SEG06 |
-| 28 | RE2 | RE2 | SEG07 |
-| 29 | RE3 | RE3 | SEG08 |
-| 30 | RE4 | RE4 | SEG09 |
-| 31 | RE5 | RE5 | SEG10 |
-| 32 | RE6 | RE6 | SEG11 |
-| 33 | RF0 | RF0 | SEG12 |
-| 34 | RF1 | RF1 | SEG13 |
-| 35 | RF2 | RF2 | SEG14 |
-| 36 | RF3 | RF3 | SEG15 |
-| 37 | RF4 | RF4 | SEG16 |
-| 38 | RF5 | RF5 | SEG17 |
-| 39 | RF6 | RF6 | SEG18 |
-| 40 | RF7 | RF7 | SEG19 |
-| 41 | RG0 | RG0 | SEG20 |
-| 42 | RG1 | RG1 | SEG21 |
-| 43 | RG2 | RG2 | SEG22 |
-| 44 | RG3 | RG3 | SEG23 |
-| 45 | RG4 | RG4 | SEG24 |
-| 46 | RG5 | RG5 | SEG25 |
-| 47 | RG6 | RG6 | SEG26 |
-| 48 | RD5 | RD5 | COM3 |
-| 49 | RD6 | RD6 | COM2 |
-| 50 | RD7 | RD7 | COM1 |
-| 51 | COM0 | COM0 | COM0 |
-| 52 | VDD | VDD | Vdd |
-| 53 | RB6 | RB6 | RB6 |
-| 54 | RB7 | RB7 | RB7 |
-| 55 | RB5 | RB5 | RB5 |
-| 56 | RB4 | RB4 | RB4 |
-| 57 | MCLR | MCLR | MCLR |
-| 58 | RB3 | RB3 | RB3 |
-| 59 | RB2 | RB2 | RB2 |
-| 60 | RA0 | RA0 | RA0 |
-| 61 | RA1 | RA1 | RA1 |
-| 62 | VSS | VSS | Vss |
-| 63 | RA2 | RA2 | RA2 |
-| 64 | RA3 | RA3 | RA3 |
 

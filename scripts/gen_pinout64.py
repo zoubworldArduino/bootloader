@@ -76,18 +76,19 @@ def main():
                 "sharing the exact same power-pin positions (VSS/VDD/VCC/GND + "
                 "AVSS/AVDD/AGND/VDDCORE/...). Within a group the table gives every "
                 "pad per pin, one column per CPN.\n\n")
-        # Labels Gi are by SIZE rank; the emission ORDER is by similarity so that
-        # groups sharing power-pin positions sit side by side. Greedy nearest-
-        # neighbour chain: start from the biggest group, then repeatedly append the
-        # unplaced group sharing the most (pin,rail) positions with the last one.
+        # Labels Gi are by SIZE rank; the emission ORDER groups together those that
+        # share the same power pins at the same positions. Key = the per-pin rail
+        # pattern over pins 1..64 (VSS / VDD / "" if no power pin there), sorted
+        # lexicographically: groups identical on the early/common pins sit side by
+        # side, and the first pin where they differ decides the order.
         label = {sig: i for i, (sig, _c) in enumerate(ordered, 1)}
         cpn_of = {sig: cpns for sig, cpns in ordered}
-        remaining = [sig for sig, _c in ordered]
-        chain = [remaining.pop(0)]
-        while remaining:
-            last = set(chain[-1])
-            nxt = max(remaining, key=lambda s: (len(last & set(s)), len(cpn_of[s])))
-            remaining.remove(nxt); chain.append(nxt)
+
+        def keyvec(sig):
+            d = dict(sig)
+            return tuple(d.get(i, "") for i in range(1, 65))
+        chain = sorted((sig for sig, _c in ordered),
+                       key=lambda s: (keyvec(s), -len(cpn_of[s])))
 
         # index (ordered by similarity)
         o.write("## Groups (ordered by similarity; Gi numbered by size)\n\n"
