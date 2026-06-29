@@ -132,8 +132,11 @@
       "Bash(xc-dsc-size:*)",
       "Bash(xc-dsc-bin2hex:*)",
       "Bash(/opt/microchip/:*)",
+      "Bash(/opt/:*)",
       "Bash(/home/pierre/avr8-gnu-toolchain-4.0.0.52-linux/:*)",
       "Bash(/home/pierre/avr32/install-3.4.2/:*)",
+      "Bash(/home/pierre/.espressif/:*)",
+      "Read(//opt/**)",
       "WebSearch"
     ]
   }
