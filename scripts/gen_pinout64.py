@@ -76,16 +76,31 @@ def main():
                 "sharing the exact same power-pin positions (VSS/VDD/VCC/GND + "
                 "AVSS/AVDD/AGND/VDDCORE/...). Within a group the table gives every "
                 "pad per pin, one column per CPN.\n\n")
-        # index
-        o.write("## Groups (by size)\n\n| group | #CPN | power-pin positions |\n|---|---|---|\n")
-        for i, (sig, cpns) in enumerate(ordered, 1):
+        # Labels Gi are by SIZE rank; the emission ORDER is by similarity so that
+        # groups sharing power-pin positions sit side by side. Greedy nearest-
+        # neighbour chain: start from the biggest group, then repeatedly append the
+        # unplaced group sharing the most (pin,rail) positions with the last one.
+        label = {sig: i for i, (sig, _c) in enumerate(ordered, 1)}
+        cpn_of = {sig: cpns for sig, cpns in ordered}
+        remaining = [sig for sig, _c in ordered]
+        chain = [remaining.pop(0)]
+        while remaining:
+            last = set(chain[-1])
+            nxt = max(remaining, key=lambda s: (len(last & set(s)), len(cpn_of[s])))
+            remaining.remove(nxt); chain.append(nxt)
+
+        # index (ordered by similarity)
+        o.write("## Groups (ordered by similarity; Gi numbered by size)\n\n"
+                "| group | #CPN | power-pin positions |\n|---|---|---|\n")
+        for sig in chain:
             pp = ", ".join(f"{n}:{pad}" for n, pad in sig) or "(none detected)"
-            o.write(f"| G{i} | {len(cpns)} | {pp} |\n")
+            o.write(f"| G{label[sig]} | {len(cpn_of[sig])} | {pp} |\n")
         o.write("\n")
-        # one table per group
-        for i, (sig, cpns) in enumerate(ordered, 1):
+        # one table per group (same similarity order)
+        for sig in chain:
+            cpns = cpn_of[sig]
             pp = ", ".join(f"{n}:{pad}" for n, pad in sig) or "(none detected)"
-            o.write(f"## G{i} — {len(cpns)} CPN · power: {pp}\n\n")
+            o.write(f"## G{label[sig]} — {len(cpns)} CPN · power: {pp}\n\n")
             o.write("| broche | " + " | ".join(cpns) + " |\n")
             o.write("|---|" + "---|" * len(cpns) + "\n")
             for pin in range(1, 65):
