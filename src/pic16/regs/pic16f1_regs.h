@@ -109,6 +109,65 @@
 #  define PIC16_UART_TX1_SRC 0x15u   /* RC6PPS <- TX (EDC ppsval 0x15) */
 #  define PIC16_NVM_PMCON            /* self-program via PMCON, not NVMCON */
 #  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1708__) || defined(__PIC16LF1708__) || \
+      defined(__PIC16F1718__) || defined(__PIC16LF1718__)
+/* PIC16F170x / PIC16F171x (e.g. 1708, 1718): 4-digit PMCON self-program engine; PPS
+ * matrix present but RX input register is named RXPPS (not RX1PPS); EUSART keeps the
+ * "1"-suffixed SFRs (RC1REG/TX1REG…). RC1IF/TX1IF (named RCIF/TXIF in the DFP) live in
+ * PIR1; TX1/CK1 PPS output source = 0x14 (EDC VirtualPin ppsval, decimal 20). */
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x14u   /* RC6PPS <- TX1 (EDC ppsval 0x14) */
+#  define PIC16_NVM_PMCON            /* self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1768__) || defined(__PIC16LF1768__)
+/* PIC16F176x (e.g. 1768): same 4-digit PMCON engine + RXPPS naming as 170x/171x, but
+ * the TX1/CK1 PPS output source is 0x16 (EDC VirtualPin ppsval). RCIF/TXIF in PIR1. */
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x16u   /* RC6PPS <- TX1 (EDC ppsval 0x16) */
+#  define PIC16_NVM_PMCON            /* self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F18326__) || defined(__PIC16LF18326__)
+/* PIC16F183xx (e.g. 18326): 5-digit NVMCON self-program engine (default), but unlike
+ * 18446 its RX PPS input register is named RXPPS (not RX1PPS) and it is a 20-pin part
+ * with NO RC6/RC7 — config.h overrides BL_UART_PIN_SETUP to use RC4 (TX) / RC5 (RX).
+ * RCIF/TXIF in PIR1; TX1/CK1 PPS output source = 0x14 (EDC ppsval, decimal 20). */
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x14u   /* RCxPPS <- TX1 (EDC ppsval 0x14) */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F18444__) || defined(__PIC16LF18444__)
+/* PIC16F184xx (e.g. 18444): sibling of the already-wired 18446 — 5-digit NVMCON engine,
+ * RX1PPS input naming, RC1IF/TX1IF in PIR3. The TX1/CK1 PPS output source is 0x0F. */
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u   /* PIR3.RC1IF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR3.TX1IF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x0Fu   /* RC6PPS <- TX1 (EDC ppsval 0x0F) */
+#elif defined(__PIC16F18877__) || defined(__PIC16LF18877__)
+/* PIC16F188xx (e.g. 18877): 5-digit NVMCON engine, RC1IF/TX1IF (named RCIF/TXIF in the
+ * DFP) in PIR3. NOTE: this part names the RX PPS input register RXPPS (not RX1PPS) —
+ * routed via PIC16_EUSART_RXPPS. TX1/CK1 PPS output source = 0x10. */
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u   /* PIR3.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR3.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x10u   /* RC6PPS <- TX1 (EDC ppsval 0x10) */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F19195__) || defined(__PIC16LF19195__) || \
+      defined(__PIC16F19196__) || defined(__PIC16LF19196__) || \
+      defined(__PIC16F19197__) || defined(__PIC16LF19197__)
+/* PIC16F191xx (e.g. 19195/19196/19197): siblings of the already-wired 19176 — 5-digit
+ * NVMCON engine, RX1PPS input naming, RC1IF/TX1IF in PIR3, EUSART "1"-suffixed SFRs
+ * (verified from each DFP .PIC). 64-pin parts with NO ANSELC (PORTC digital-only); the
+ * per-part config.h routes TX=RC6/RX=RC7 via PPS without touching ANSELC. Family-wide
+ * TX1/CK1 PPS output source = 0x0D. Flash: 19195=8 KW, 19196=16 KW, 19197=32 KW. */
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u   /* PIR3.RC1IF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR3.TX1IF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x0Du   /* RC6PPS <- TX1 (EDC ppsval 0x0D) */
 #elif defined(__PIC12LF1840__) || defined(__PIC12F1840__)
 #  define PIC16_UART_PIR     PIR1
 #  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
@@ -116,6 +175,155 @@
 #  define PIC16_UART_TX1_SRC 0x00u   /* no PPS — APFCON-selected fixed pins (config sets) */
 #  define PIC16_NVM_EECON            /* oldest engine: EECON1/2 + EEADR/EEDAT, gated by EEPGD */
 #  define PIC16_EUSART_NO1           /* single-EUSART: SFRs have no "1" suffix (RCREG…) */
+#elif defined(__PIC16F1938__) || defined(__PIC16F1939__)
+/* PIC16F193x (e.g. 1938/1939): classic enhanced-midrange — EECON1/2 self-program engine
+ * (EEPGD gates program vs data EEPROM), single EUSART named WITHOUT the "1" suffix
+ * (RCREG/RCSTA/TXSTA/BAUDCON; baud SFRs keep "1": SP1BRGL/H), RC1IF/TX1IF (named
+ * RCIF/TXIF) in PIR1, and NO PPS matrix — EUSART sits on the APFCON-default fixed pins
+ * RC6(TX/CK)/RC7(RX/DT). PORTC has no ANSELC; config.h sets only TRISC. (DFP-verified.) */
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RCIF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TXIF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x00u   /* no PPS — APFCON-selected fixed pins (config sets) */
+#  define PIC16_NVM_EECON            /* classic engine: EECON1/2 + EEADR/EEDAT, gated by EEPGD */
+#  define PIC16_EUSART_NO1           /* single-EUSART: RCREG/RCSTA/TXSTA have no "1" suffix */
+#elif defined(__PIC16F1946__) || defined(__PIC16F1947__)
+/* PIC16F194x (e.g. 1946/1947): LCD-equipped classic enhanced-midrange — EECON1/2
+ * self-program engine, but unlike the 193x it carries the "1"-suffixed EUSART SFRs
+ * natively (RC1STA/TX1STA/RC1REG/TX1REG/BAUD1CON/SP1BRGL) so no NO1 aliasing is needed.
+ * RC1IF/TX1IF in PIR1, NO PPS matrix — EUSART on APFCON-default RC6(TX)/RC7(RX); PORTC has
+ * no ANSELC, config.h sets only TRISC. Flash: 1946=8 KW, 1947=16 KW. (DFP-verified.) */
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u   /* PIR1.RC1IF (bit5) */
+#  define PIC16_UART_TXIF    0x10u   /* PIR1.TX1IF (bit4) */
+#  define PIC16_UART_TX1_SRC 0x00u   /* no PPS — APFCON-selected fixed pins (config sets) */
+#  define PIC16_NVM_EECON            /* classic engine: EECON1/2 + EEADR/EEDAT, gated by EEPGD */
+/* ===== Bulk-added PIC16F1 parts (per-part flags derived from each DFP .PIC EDC:
+ *       engine PMCON/NVMCON, EUSART "1"-suffix, RX-input PPS reg name, PIR+bit,
+ *       TX1/CK1 ppsval). Pin routing (RC6/RC7 default vs RC4/RC5 / RA4/RA5 /
+ *       fixed no-PPS pins) is handled per part in config/targets/<part>/config.h. */
+#elif defined(__PIC16F1454__) || \
+      defined(__PIC16F1455__) || \
+      defined(__PIC16F1509__) || \
+      defined(__PIC16F1516__) || \
+      defined(__PIC16F1517__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x00u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_NO1           /* single-EUSART: SFRs have no "1" suffix (RCREG…) */
+#elif defined(__PIC16F1526__) || \
+      defined(__PIC16F1527__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x00u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#elif defined(__PIC16F15214__) || \
+      defined(__PIC16F15224__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x10u
+#  define PIC16_UART_TXIF    0x08u
+#  define PIC16_UART_TX1_SRC 0x05u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#elif defined(__PIC16F15324__) || \
+      defined(__PIC16F15344__) || \
+      defined(__PIC16F15345__) || \
+      defined(__PIC16F15354__) || \
+      defined(__PIC16F15355__)
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x0Fu   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_EUSART_RXDTPPS       /* RX PPS input reg is RX1DTPPS (152xx newer), not RX1PPS */
+#elif defined(__PIC16F1574__) || \
+      defined(__PIC16F1575__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x09u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_NO1           /* single-EUSART: SFRs have no "1" suffix (RCREG…) */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1614__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x06u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1615__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x12u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1704__) || \
+      defined(__PIC16F1705__) || \
+      defined(__PIC16F1709__) || \
+      defined(__PIC16F1713__) || \
+      defined(__PIC16F1717__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x14u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1764__) || \
+      defined(__PIC16F1765__) || \
+      defined(__PIC16F1769__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x16u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F1773__) || \
+      defined(__PIC16F1776__) || \
+      defined(__PIC16F1777__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x24u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_NVM_PMCON            /* 4-digit PIC16F1: self-program via PMCON, not NVMCON */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F18324__) || \
+      defined(__PIC16F18325__) || \
+      defined(__PIC16F18344__) || \
+      defined(__PIC16F18345__) || \
+      defined(__PIC16F18346__)
+#  define PIC16_UART_PIR     PIR1
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x14u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F18424__) || \
+      defined(__PIC16F18425__) || \
+      defined(__PIC16F18445__)
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x0Fu   /* TX1/CK1 PPS output source (EDC ppsval) */
+#elif defined(__PIC16F18854__) || \
+      defined(__PIC16F18855__) || \
+      defined(__PIC16F18857__) || \
+      defined(__PIC16F18875__) || \
+      defined(__PIC16F18876__)
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x10u   /* TX1/CK1 PPS output source (EDC ppsval) */
+#  define PIC16_EUSART_RXPPS         /* RX PPS input reg is RXPPS, not RX1PPS */
+#elif defined(__PIC16F19155__) || \
+      defined(__PIC16F19156__) || \
+      defined(__PIC16F19175__) || \
+      defined(__PIC16F19185__) || \
+      defined(__PIC16F19186__)
+#  define PIC16_UART_PIR     PIR3
+#  define PIC16_UART_RCIF    0x20u
+#  define PIC16_UART_TXIF    0x10u
+#  define PIC16_UART_TX1_SRC 0x0Du   /* TX1/CK1 PPS output source (EDC ppsval) */
 #else
 #  error "pic16f1_regs.h: unknown PIC16F1 part (define -D__PIC16F18446__ etc.)"
 #endif
@@ -181,6 +389,9 @@
 #  endif
 #  if defined(PIC16_EUSART_RXPPS) /* RX PPS input register is named RXPPS, not RX1PPS */
 #    define RX1PPS   RXPPS
+#  endif
+#  if defined(PIC16_EUSART_RXDTPPS) /* newer 152xx: RX input register is named RX1DTPPS */
+#    define RX1PPS   RX1DTPPS
 #  endif
 #else  /* ---- minimal placeholder (no XC8): PIC16F18446 SFR address aliases -------- */
 

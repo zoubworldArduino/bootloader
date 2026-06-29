@@ -1,0 +1,40 @@
+/* SPDX-License-Identifier: Apache-2.0
+ * Copyright (c) 2026 zoubata <zoubata@yahoo.fr> */
+/** \file config.h
+ *  \brief PIC16LF19195 (Microchip PIC16F191xx family, enhanced mid-range; LF = wide-Vdd
+ *         low-power variant — same flash/SFR map as the F part). REAL build target —
+ *         XC8 v3.10 + PIC16F1xxxx_DFP (see scripts/build_xc_pic16.sh).
+ *
+ *  5-digit NVMCON self-program engine, RX1PPS input naming, RC1IF/TX1IF in PIR3. EUSART
+ *  on RC6 (TX) / RC7 (RX) via PPS. 64-pin part with NO ANSELC (PORTC digital-only), so
+ *  BL_UART_PIN_SETUP drops the ANSELC clear. TX1 PPS output source = 0x0D.
+ *
+ *  8 KW program flash (byte view 0x0000..0x3FFF). Reserve 2 KW for the bootloader.
+ */
+#ifndef BL_CONFIG_H
+#define BL_CONFIG_H
+
+#define BL_FLASH_SIZE    0x004000u   /* 8 KW * 2 bytes/word                        */
+#define BL_APP_BASE      0x001000u   /* app start (after 2 KW bootloader), bytes   */
+#define BL_REGION_SIZE   0x001000u   /* reserved bootloader region (2 KW)          */
+#define BL_APP_ENTRY_ASM "0x0800"    /* app reset entry, WORD address (= base>>1)  */
+
+/* Status LED — RA2 (sane default; adjust to the actual board pin). */
+#define BL_LED_TRIS      TRISA
+#define BL_LED_LAT       LATA
+#define BL_LED_ANSEL     ANSELA
+#define BL_LED_BIT       2u
+
+/* No ANSELC on this part (PORTC is digital-only): route TX=RC6 / RX=RC7 through PPS
+ * without touching any ANSEL. */
+#define BL_UART_PIN_SETUP() do {                          \
+       TRISC  |= (uint8_t)(1u << 7);   /* RC7 = RX in  */ \
+       TRISC  &= (uint8_t)~(1u << 6);  /* RC6 = TX out */ \
+       RX1PPS  = 0x17u;                /* RC7 -> RX1   */ \
+       RC6PPS  = PIC16_UART_TX1_SRC;   /* RC6 <- TX1   */ \
+   } while (0)
+
+#define BL_UART_FOSC     32000000u   /* HFINTOSC 32 MHz (set via CONFIG/OSCFRQ)     */
+#define BL_UART_BAUD     57600u
+
+#endif /* BL_CONFIG_H */
