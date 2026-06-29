@@ -7,7 +7,7 @@
  *  │ This port does NOT build with the only available compiler (XC32 v5.10): the   │
  *  │ PIC32MZ-W_DFP 1.11.354 device headers (xc.h, xc-pic32m.h, proc/p32mz1025w...) │
  *  │ each have a malformed Apache-2.0 banner — a stray orphan " *" line immediately │
- *  │ AFTER the closing "*/". That stray '*' leaks to file scope and the compiler    │
+ *  │ AFTER the closing comment terminator. That stray star leaks to file scope and  │
  *  │ aborts at the first real declaration in <stdint.h>/musl (alltypes.h:7          │
  *  │ "typedef double _Double;": expected identifier or '(' before 'typedef').       │
  *  │ The PIC32MZ-EF/DA and PIC32MK DFPs have well-formed banners and build fine, so  │
