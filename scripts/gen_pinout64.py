@@ -55,12 +55,14 @@ def main():
         pins = pick_64(path)
         if pins is None:
             continue
-        # Group by position; normalize pad CASE and the synonym rails GND≡VSS,
-        # VCC≡VDD (so GND/AGND/GNDIO -> VSS/AVSS/VSSIO and VCC/AVCC -> VDD/AVDD).
-        # VDD != VDDCORE != VDDIO stays distinct.
-        sig = tuple(sorted(
-            (n, pad.upper().replace("GND", "VSS").replace("VCC", "VDD"))
-            for n, pad in pins.items() if POWER.search(pad)))
+        # Group by position; collapse EVERY power pad to one of two rails by name:
+        # anything containing VSS or GND -> "VSS" (ground), anything containing VDD
+        # or VCC -> "VDD" (supply). So VDDCORE/VDDIO/VDDA/AVDD/VDDIN/VDDREG all fold
+        # to VDD, and VSSA/VSSIO/AVSS/GND/GNDANA all fold to VSS.
+        def rail(p):
+            u = p.upper()
+            return "VSS" if ("VSS" in u or "GND" in u) else "VDD"
+        sig = tuple(sorted((n, rail(pad)) for n, pad in pins.items() if POWER.search(pad)))
         groups[sig].append(cpn)
         pinmaps[cpn] = pins
 
