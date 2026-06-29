@@ -12,7 +12,7 @@
  * an indirect call to the application's reset entry. UNVERIFIED — XC8 is absent
  * (see src/pic18/README.md).
  */
-#include "pic18f46k50_regs.h"
+#include "pic18_regs.h"
 #include "hal.h"
 #include "config.h"
 #include "driver_flash_pic18.h"
@@ -31,8 +31,14 @@ const hal_memmap_t *hal_memmap(void) { return &k_mm; }
 
 void hal_clock_init(void)
 {
-    /* PIC18F46K50 clock comes from CONFIG words (e.g. HFINTOSC/PLL); no runtime
-     * clock-tree setup is needed for a fixed-Fosc bootloader. Init drivers. */
+    /* Classic K50 clock comes from CONFIG words (HFINTOSC/PLL) — no runtime setup.
+     * The modern families (K40/K42/Q10/Q43) default to a slow HFINTOSC at reset, so
+     * select the 64-MHz HFINTOSC here to match BL_UART_FOSC (OSCCON1 -> HFINTOSC/1).
+     * UNVERIFIED (datasheet OSCFRQ code; no board here). */
+#if defined(PIC18_MODERN)
+    OSCFRQ  = PIC18_OSCFRQ_64MHZ;     /* HFINTOSC = 64 MHz */
+    OSCCON1 = 0x60u;                  /* NOSC=110 (HFINTOSC), NDIV=0 (/1) */
+#endif
     pic18_flash_init();
     pic18_led_init();
 }

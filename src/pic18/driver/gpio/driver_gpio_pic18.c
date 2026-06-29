@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: Apache-2.0
  * Copyright (c) 2026 zoubata <zoubata@yahoo.fr> */
 /** \file driver_gpio_pic18.c \brief PIC18F46K50 status LED on PORTB. UNVERIFIED. */
-#include "pic18f46k50_regs.h"
+#include "pic18_regs.h"
 #include "config.h"
 #include "driver_gpio_pic18.h"
 
