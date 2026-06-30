@@ -118,7 +118,7 @@ bash scripts/build_xc_dspic.sh blhex >/dev/null 2>&1 && \
   add_xc "dsPIC33CH512MP508" "dsPIC 16-bit DSC" "XC16 v2.10 (free)" "4218 (prog)"
 for d in 33AK512MC206 33AK256MC206 33AK512MC205 33AK128MC106 33AK64MC106 33AK32MC106; do
   bash scripts/build_xc_dspic33ak.sh blhex "$d" >/dev/null 2>&1 && \
-    add_xc "dsPIC$d" "dsPIC33A" "XC-DSC v3.31 (free)" "$(/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-size build/dspic33ak/bootloader_blhex_$d.elf 2>/dev/null | tail -1 | awk '{print $1}')"
+    add_xc "dsPIC$d" "dsPIC33A" "XC-DSC v3.31 (free)" "$(/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-objdump -h build/dspic33ak/bootloader_blhex_$d.elf 2>/dev/null | awk '$2==".text"{t+=strtonum("0x"$3)} END{if(t)print t" (text)"}')"
 done
 bash scripts/build_xc_pic32.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MX795F512L" "MIPS32 (M4K)" "XC32 v5.10 (free)" "6612"

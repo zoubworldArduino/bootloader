@@ -120,12 +120,12 @@ vendor part number, core/ISA, the toolchain that builds it, and the real `blhex`
 | 111 | dsPIC33CH128MP506 | Microchip | dsPIC 16-bit DSC | XC16 v2.10 (free) | 4218 (prog) |
 | 112 | dsPIC33CH128MP508 | Microchip | dsPIC 16-bit DSC | XC16 v2.10 (free) | 4218 (prog) |
 | 113 | dsPIC33CH512MP508 | Microchip | dsPIC 16-bit DSC | XC16 v2.10 (free) | 4218 (prog) |
-| 114 | dsPIC33AK512MC206 | Microchip | dsPIC33A | XC-DSC v3.31 (free) |  |
-| 115 | dsPIC33AK256MC206 | Microchip | dsPIC33A | XC-DSC v3.31 (free) |  |
-| 116 | dsPIC33AK512MC205 | Microchip | dsPIC33A | XC-DSC v3.31 (free) |  |
-| 117 | dsPIC33AK128MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) |  |
-| 118 | dsPIC33AK64MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) |  |
-| 119 | dsPIC33AK32MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) |  |
+| 114 | dsPIC33AK512MC206 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | 3932 (text) |
+| 115 | dsPIC33AK256MC206 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | 3932 (text) |
+| 116 | dsPIC33AK512MC205 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | 3932 (text) |
+| 117 | dsPIC33AK128MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | 3932 (text) |
+| 118 | dsPIC33AK64MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | 3932 (text) |
+| 119 | dsPIC33AK32MC106 | Microchip | dsPIC33A | XC-DSC v3.31 (free) | 3932 (text) |
 | 120 | PIC32MX795F512L | Microchip | MIPS32 (M4K) | XC32 v5.10 (free) | 6612 |
 | 121 | PIC32MZ2048EFH100 | Microchip | MIPS32 microAptiv | XC32 v5.10 (free) | 8612 (prog) |
 | 122 | PIC32MZ2064DAH169 | Microchip | MIPS32 microAptiv (DA) | XC32 v5.10 (free) | 8612 (prog) |
