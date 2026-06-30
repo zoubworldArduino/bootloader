@@ -131,6 +131,49 @@ bash scripts/build_xc_pic32mk.sh blhex >/dev/null 2>&1 && \
 bash scripts/build_xc_pic32mk.sh blhex 32MK1024GPK064 >/dev/null 2>&1 && \
   add_xc "PIC32MK1024GPK064" "MIPS32 microAptiv (GP)" "XC32 v5.10 (free)" "7332 (prog)"
 
+# real program size for XC16 (PIC24/dsPIC33) elf — this XC16 build ships no
+# xc16-size, so sum the .text sections from xc16-objdump -h.
+xc16size() { /opt/microchip/xc16/v2.10/bin/xc16-objdump -h "$1" 2>/dev/null \
+    | awk '$2==".text"{t+=strtonum("0x"$3)} END{if(t)print t" (text)"}'; }
+
+# PIC18 modern (K40/K42/Q10/Q43) + high-pin/legacy (XC8) — one per engine/serial class
+for p in PIC18F27K40 PIC18F27K42 PIC18F27Q10 PIC18F27Q43 \
+         PIC18F67K40 PIC18F66K22 PIC18F66K80 PIC18F67K90 PIC18F67J50 PIC18F8720; do
+  bash scripts/build_xc_pic18.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "$p" "PIC18 8-bit" "XC8 v3.10 (free)" "~6.9 KB (prog)"
+done
+
+# PIC16F big list (XC8) — span the engine/PPS classes
+for p in PIC16F1455 PIC16F1509 PIC16F1517 PIC16F1527 PIC16F15224 PIC16F15354 \
+         PIC16F1575 PIC16F1615 PIC16F1705 PIC16F1713 PIC16F1769 PIC16F1777 \
+         PIC16F18325 PIC16F18345 PIC16F18445 PIC16F18855 PIC16F19186; do
+  bash scripts/build_xc_pic16.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "$p" "PIC16F1 enhanced mid-range" "XC8 v3.10 (free)" "~3.8 KB (prog words)"
+done
+
+# PIC24F/H/E (XC16) — real .text
+for p in 24FJ64GA006 24FJ128GA006 24FJ128GA202 24FJ256GA606 24FJ256GB206 24FJ256DA206 \
+         24FJ512GA606 24HJ64GP206 24HJ128GP206 24HJ256GP206 24EP256GP206 24EP512GP806; do
+  bash scripts/build_xc_pic24.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "PIC$p" "PIC24F/H/E 16-bit" "XC16 v2.10 (free)" "$(xc16size build/pic24/$p/bootloader_blhex.elf)"
+done
+
+# dsPIC33F "FJ" (XC16)
+for p in 33FJ64GP706 33FJ128GP706 33FJ64MC706 33FJ128MC706; do
+  bash scripts/build_xc_dspic33f.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "dsPIC$p" "dsPIC33F 16-bit DSC" "XC16 v2.10 (free)" "$(xc16size build/dspic33f/$p/bootloader_blhex.elf)"
+done
+# dsPIC33E "EP" (XC16)
+for p in 33EP256MC506 33EP256MU806 33EP512GP806 33EP512MC806; do
+  bash scripts/build_xc_dspic33e.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "dsPIC$p" "dsPIC33E 16-bit DSC" "XC16 v2.10 (free)" "$(xc16size build/dspic33e/$p/bootloader_blhex.elf)"
+done
+# dsPIC33CK (XC16)
+for p in 33CK64MC105 33CK64MP105; do
+  bash scripts/build_xc_dspic33ck.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "dsPIC$p" "dsPIC33CK 16-bit DSC" "XC16 v2.10 (free)" "$(xc16size build/dspic33ck/$p/bootloader_blhex.elf)"
+done
+
 # Espressif Xtensa LX7 port — dedicated xtensa script, outside the gcc make sweep.
 XTENSA=/home/pierre/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin
 if bash scripts/build_esp32s3.sh blhex >/dev/null 2>&1; then
