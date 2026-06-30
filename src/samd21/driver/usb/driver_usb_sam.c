@@ -26,10 +26,13 @@
 /* --- per-family selector -------------------------------------------------- */
 #if defined(__SAME51J20A__) || defined(__SAME54P20A__) || \
     defined(__SAME53J20A__) || defined(__SAME53J19A__) || defined(__SAME53J18A__)
-#  define USB_SAM_NEWGEN 1          /* MCLK/GCLK PCHCTRL, mux H, USB_FUSES_* cal */
+#  define USB_SAM_FAMILY_SAME5X 1   /* MCLK/GCLK PCHCTRL, GCLK0=48 MHz, mux H, FUSES cal */
 #  define USB_PINMUX_FN  7u         /* PA24=USB/DM, PA25=USB/DP on peripheral H  */
+#elif defined(__SAML21J18B__)
+#  define USB_SAM_FAMILY_L21    1   /* OSCCTRL DFLL48M → GCLK gen2 → USB, mux G   */
+#  define USB_PINMUX_FN  6u         /* PA24=USB/DM, PA25=USB/DP on peripheral G  */
 #else
-#  define USB_SAM_NEWGEN 0          /* SAMD21: PM/SYSCTRL, mux G, NVM-row cal     */
+#  define USB_SAM_FAMILY_D21    1   /* SAMD21: PM/SYSCTRL DFLL USBCRM, mux G, NVM-row cal */
 #  define USB_PINMUX_FN  6u         /* PA24=USB/DM, PA25=USB/DP on peripheral G  */
 #endif
 
@@ -44,12 +47,29 @@ static __attribute__((aligned(4))) uint8_t ep_buf[NUM_EP][2][64];
 /* --- 48 MHz USB clock + bus clocks ---------------------------------------- */
 static void usb_clock_init(void)
 {
-#if USB_SAM_NEWGEN
+#if defined(USB_SAM_FAMILY_SAME5X)
     /* SAME5x: GCLK0 already runs at 48 MHz (DFLL48M open-loop) out of reset, so
      * just ungate the USB bus clocks and route GCLK0 to the USB peripheral. */
     MCLK->AHBMASK.reg  |= MCLK_AHBMASK_USB;
     MCLK->APBBMASK.reg |= MCLK_APBBMASK_USB;
     GCLK->PCHCTRL[USB_GCLK_ID].reg = GCLK_PCHCTRL_GEN_GCLK0 | GCLK_PCHCTRL_CHEN;
+    while (!(GCLK->PCHCTRL[USB_GCLK_ID].reg & GCLK_PCHCTRL_CHEN)) {}
+#elif defined(USB_SAM_FAMILY_L21)
+    /* SAML21: GCLK0 stays at 16 MHz for the core, so spin up DFLL48M in USB Clock
+     * Recovery Mode (newer-gen DFLL lives in OSCCTRL) and feed the USB peripheral
+     * from a dedicated 48 MHz generator (GCLK gen 2). */
+    MCLK->AHBMASK.reg  |= MCLK_AHBMASK_USB;
+    MCLK->APBBMASK.reg |= MCLK_APBBMASK_USB;
+    OSCCTRL->DFLLCTRL.reg = 0;
+    while (!(OSCCTRL->STATUS.reg & OSCCTRL_STATUS_DFLLRDY)) {}
+    OSCCTRL->DFLLMUL.reg = OSCCTRL_DFLLMUL_MUL(48000) |
+                           OSCCTRL_DFLLMUL_FSTEP(1) | OSCCTRL_DFLLMUL_CSTEP(1);
+    OSCCTRL->DFLLCTRL.reg = OSCCTRL_DFLLCTRL_ENABLE | OSCCTRL_DFLLCTRL_USBCRM |
+                            OSCCTRL_DFLLCTRL_MODE | OSCCTRL_DFLLCTRL_CCDIS;
+    while (!(OSCCTRL->STATUS.reg & OSCCTRL_STATUS_DFLLRDY)) {}
+    GCLK->GENCTRL[2].reg = GCLK_GENCTRL_SRC_DFLL48M | GCLK_GENCTRL_GENEN;
+    while (GCLK->SYNCBUSY.reg & GCLK_SYNCBUSY_GENCTRL2) {}
+    GCLK->PCHCTRL[USB_GCLK_ID].reg = GCLK_PCHCTRL_GEN_GCLK2 | GCLK_PCHCTRL_CHEN;
     while (!(GCLK->PCHCTRL[USB_GCLK_ID].reg & GCLK_PCHCTRL_CHEN)) {}
 #else
     /* SAMD21: bring DFLL48M up crystalless in USB Clock Recovery Mode. */
@@ -79,7 +99,12 @@ static void usb_clock_init(void)
 /* --- USB pad calibration -------------------------------------------------- */
 static void usb_pad_cal(void)
 {
-#if USB_SAM_NEWGEN
+#if defined(USB_SAM_FAMILY_L21)
+    /* SAML21's USB pad-cal lives at a different NVM software-cal layout than SAMD21;
+     * leave the reset-default PADCAL (enumerates fine, signal-quality tune is a
+     * HARDWARE-VALIDATION TODO). */
+    (void)0;
+#elif defined(USB_SAM_FAMILY_SAME5X)
     uint32_t transn = (*((uint32_t *)USB_FUSES_TRANSN_ADDR) & USB_FUSES_TRANSN_Msk)
                           >> USB_FUSES_TRANSN_Pos;
     uint32_t transp = (*((uint32_t *)USB_FUSES_TRANSP_ADDR) & USB_FUSES_TRANSP_Msk)
