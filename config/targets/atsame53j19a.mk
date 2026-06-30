@@ -37,8 +37,23 @@ ifeq ($(APP),blhex)
 else ifeq ($(APP),arduino)
   APP_SRCS := src/app/arduino/arduino_app.c src/library/samba/samba.c
   TARGET_INC += -Isrc/library/blhex -Isrc/library/hexparse
+else ifeq ($(APP),usb-dfu)
+  APP_SRCS := src/app/usb_dfu/usb_dfu_app.c \
+              src/library/usb/usb_device.c src/library/usb/dfu.c \
+              src/samd21/driver/usb/driver_usb_sam.c
+  TARGET_INC += -Isrc/library/usb
+else ifeq ($(APP),usb-uf2)
+  APP_SRCS := src/app/usb_uf2/usb_uf2_app.c \
+              src/library/usb/usb_device.c src/library/usb/uf2.c src/library/usb/uf2_msc.c \
+              src/samd21/driver/usb/driver_usb_sam.c
+  TARGET_INC += -Isrc/library/usb
+else ifeq ($(APP),usb-hid)
+  APP_SRCS := src/app/usb_hid/usb_hid_app.c \
+              src/library/usb/usb_device.c src/library/usb/hid.c \
+              src/samd21/driver/usb/driver_usb_sam.c
+  TARGET_INC += -Isrc/library/usb
 else
-  $(error Unknown APP '$(APP)' — use blhex or arduino)
+  $(error Unknown APP '$(APP)' — use blhex, arduino, usb-dfu, usb-uf2 or usb-hid)
 endif
 
 TARGET_SRCS := $(PORT_SRCS) $(APP_SRCS)

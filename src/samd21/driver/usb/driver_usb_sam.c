@@ -2,21 +2,36 @@
  * Copyright (c) 2026 zoubata <zoubata@yahoo.fr>
  */
 /**
- * \file driver_usb_samd21.c
- * \brief SAMD21 USB device-controller driver — implements the usbd.h contract for
- *        the SAMD21 USB peripheral (full-speed, polled). Brings up the 48 MHz USB
- *        clock crystalless (DFLL48M in USB Clock Recovery Mode), sets up the SRAM
- *        endpoint descriptor table, and moves data through the per-endpoint banks.
+ * \file driver_usb_sam.c
+ * \brief Shared SAM USB device-controller driver — implements the usbd.h contract
+ *        for the Microchip SAM USB peripheral (full-speed, polled). The endpoint
+ *        descriptor-table + per-bank data path is IDENTICAL across the whole SAM
+ *        USB IP (SAMD21, SAME5x, SAML21), so only the 48 MHz clock bring-up, the
+ *        D-/D+ pin-mux function and the pad-calibration source differ per family
+ *        and are selected below. Reused cross-CPU like src/samd20 PORT/GCLK.
  *
- *        Structurally complete and register-accurate against the SAMD21 CMSIS; the
- *        crystalless clock tune + on-bus enumeration are HARDWARE-VALIDATION TODO.
+ *        - SAMD21 (older gen): PM bus mask + SYSCTRL DFLL48M in USB Clock Recovery
+ *          Mode, USB on PA24/PA25 mux G, pad cal from the NVM SW cal row @0x806024.
+ *        - SAME5x (newer gen): MCLK bus mask + GCLK0 (=DFLL48M @reset) routed via
+ *          PCHCTRL, USB on PA24/PA25 mux H, pad cal from the USB_FUSES_* macros.
+ *
+ *        Structurally complete and register-accurate against CMSIS; the on-bus
+ *        enumeration is HARDWARE-VALIDATION TODO.
  */
 #include "mcu.h"
 #include "usbd.h"
 #include "driver_port_U2210.h"
 #include <string.h>
 
-#define USB_PINMUX_G   6u   /* PA24=USB/DM, PA25=USB/DP on peripheral function G */
+/* --- per-family selector -------------------------------------------------- */
+#if defined(__SAME51J20A__) || defined(__SAME54P20A__) || \
+    defined(__SAME53J20A__) || defined(__SAME53J19A__) || defined(__SAME53J18A__)
+#  define USB_SAM_NEWGEN 1          /* MCLK/GCLK PCHCTRL, mux H, USB_FUSES_* cal */
+#  define USB_PINMUX_FN  7u         /* PA24=USB/DM, PA25=USB/DP on peripheral H  */
+#else
+#  define USB_SAM_NEWGEN 0          /* SAMD21: PM/SYSCTRL, mux G, NVM-row cal     */
+#  define USB_PINMUX_FN  6u         /* PA24=USB/DM, PA25=USB/DP on peripheral G  */
+#endif
 
 #define NUM_EP   4u    /* EP0 (ctrl) + EP1..3 (CDC notify/bulk); DFU uses only EP0 */
 
@@ -26,54 +41,77 @@ static __attribute__((aligned(16))) UsbDeviceDescriptor ep_desc[NUM_EP];
 static __attribute__((aligned(4))) uint8_t ep_buf[NUM_EP][2][64];
 
 
-/* --- 48 MHz USB clock, crystalless (DFLL48M USBCRM) ----------------------- */
+/* --- 48 MHz USB clock + bus clocks ---------------------------------------- */
 static void usb_clock_init(void)
 {
-    /* NVM read wait states for 48 MHz. */
+#if USB_SAM_NEWGEN
+    /* SAME5x: GCLK0 already runs at 48 MHz (DFLL48M open-loop) out of reset, so
+     * just ungate the USB bus clocks and route GCLK0 to the USB peripheral. */
+    MCLK->AHBMASK.reg  |= MCLK_AHBMASK_USB;
+    MCLK->APBBMASK.reg |= MCLK_APBBMASK_USB;
+    GCLK->PCHCTRL[USB_GCLK_ID].reg = GCLK_PCHCTRL_GEN_GCLK0 | GCLK_PCHCTRL_CHEN;
+    while (!(GCLK->PCHCTRL[USB_GCLK_ID].reg & GCLK_PCHCTRL_CHEN)) {}
+#else
+    /* SAMD21: bring DFLL48M up crystalless in USB Clock Recovery Mode. */
     NVMCTRL->CTRLB.bit.RWS = 1;
-
-    /* Load DFLL48M coarse/fine calibration from the NVM software cal row. */
     uint32_t coarse = (*((uint32_t *)0x00806024) >> 26) & 0x3F;
     SYSCTRL->DFLLCTRL.reg = 0;
     while (!SYSCTRL->PCLKSR.bit.DFLLRDY) {}
     SYSCTRL->DFLLVAL.reg = SYSCTRL_DFLLVAL_COARSE(coarse) | SYSCTRL_DFLLVAL_FINE(512);
-    /* USB Clock Recovery Mode: closed-loop tuned by USB SOF, USB+CCDIS+stable. */
     SYSCTRL->DFLLMUL.reg = SYSCTRL_DFLLMUL_MUL(48000) |
                            SYSCTRL_DFLLMUL_FSTEP(1) | SYSCTRL_DFLLMUL_CSTEP(1);
     SYSCTRL->DFLLCTRL.reg = SYSCTRL_DFLLCTRL_ENABLE | SYSCTRL_DFLLCTRL_USBCRM |
                             SYSCTRL_DFLLCTRL_MODE | SYSCTRL_DFLLCTRL_CCDIS;
     while (!SYSCTRL->PCLKSR.bit.DFLLRDY) {}
 
-    /* GCLK generator 0 = DFLL48M (core + everything). */
     GCLK->GENDIV.reg  = GCLK_GENDIV_ID(0) | GCLK_GENDIV_DIV(1);
     GCLK->GENCTRL.reg = GCLK_GENCTRL_ID(0) | GCLK_GENCTRL_SRC_DFLL48M |
                         GCLK_GENCTRL_GENEN;
     while (GCLK->STATUS.bit.SYNCBUSY) {}
 
-    /* Route GCLK0 to the USB peripheral channel and ungate its bus clocks. */
     GCLK->CLKCTRL.reg = GCLK_CLKCTRL_ID(USB_GCLK_ID) | GCLK_CLKCTRL_GEN_GCLK0 |
                         GCLK_CLKCTRL_CLKEN;
     PM->AHBMASK.reg  |= PM_AHBMASK_USB;
     PM->APBBMASK.reg |= PM_APBBMASK_USB;
+#endif
+}
+
+/* --- USB pad calibration -------------------------------------------------- */
+static void usb_pad_cal(void)
+{
+#if USB_SAM_NEWGEN
+    uint32_t transn = (*((uint32_t *)USB_FUSES_TRANSN_ADDR) & USB_FUSES_TRANSN_Msk)
+                          >> USB_FUSES_TRANSN_Pos;
+    uint32_t transp = (*((uint32_t *)USB_FUSES_TRANSP_ADDR) & USB_FUSES_TRANSP_Msk)
+                          >> USB_FUSES_TRANSP_Pos;
+    uint32_t trim   = (*((uint32_t *)USB_FUSES_TRIM_ADDR)   & USB_FUSES_TRIM_Msk)
+                          >> USB_FUSES_TRIM_Pos;
+    if (transn == 0x1F) transn = 5;     /* unprogrammed → datasheet defaults */
+    if (transp == 0x1F) transp = 29;
+    if (trim   == 0x7)  trim   = 3;
+    USB->DEVICE.PADCAL.reg = USB_PADCAL_TRANSN(transn) |
+                             USB_PADCAL_TRANSP(transp) | USB_PADCAL_TRIM(trim);
+#else
+    uint32_t cal = *((uint32_t *)0x00806024);
+    USB->DEVICE.PADCAL.reg =
+        USB_PADCAL_TRANSP((cal >> 0) & 0x1F) |
+        USB_PADCAL_TRANSN((cal >> 5) & 0x1F) |
+        USB_PADCAL_TRIM((cal >> 10) & 0x7);
+#endif
 }
 
 void usbd_init(void)
 {
     usb_clock_init();
 
-    /* Pin mux PA24 (USB/DM) and PA25 (USB/DP) to peripheral function G. */
-    port_u2210_set_mux(24u, USB_PINMUX_G);
-    port_u2210_set_mux(25u, USB_PINMUX_G);
+    /* Pin mux PA24 (USB/DM) and PA25 (USB/DP) to the USB peripheral function. */
+    port_u2210_set_mux(24u, USB_PINMUX_FN);
+    port_u2210_set_mux(25u, USB_PINMUX_FN);
 
     USB->DEVICE.CTRLA.bit.SWRST = 1;
     while (USB->DEVICE.SYNCBUSY.bit.SWRST) {}
 
-    /* Load USB pad transN/transP/trim calibration from the NVM cal row. */
-    uint32_t cal = *((uint32_t *)0x00806024);
-    USB->DEVICE.PADCAL.reg =
-        USB_PADCAL_TRANSP((cal >> 0) & 0x1F) |
-        USB_PADCAL_TRANSN((cal >> 5) & 0x1F) |
-        USB_PADCAL_TRIM((cal >> 10) & 0x7);
+    usb_pad_cal();
 
     memset(ep_desc, 0, sizeof ep_desc);
     USB->DEVICE.DESCADD.reg = (uint32_t)(uintptr_t)ep_desc;
@@ -177,4 +215,3 @@ usbd_event_t usbd_poll(void)
     }
     return e;
 }
-

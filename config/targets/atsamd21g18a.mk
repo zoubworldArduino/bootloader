@@ -37,17 +37,17 @@ else ifeq ($(APP),blhex)
 else ifeq ($(APP),usb-dfu)
   APP_SRCS := src/app/usb_dfu/usb_dfu_app.c \
               src/library/usb/usb_device.c src/library/usb/dfu.c \
-              src/samd21/driver/usb/driver_usb_samd21.c
+              src/samd21/driver/usb/driver_usb_sam.c
   TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
 else ifeq ($(APP),usb-uf2)
   APP_SRCS := src/app/usb_uf2/usb_uf2_app.c \
               src/library/usb/usb_device.c src/library/usb/uf2.c src/library/usb/uf2_msc.c \
-              src/samd21/driver/usb/driver_usb_samd21.c
+              src/samd21/driver/usb/driver_usb_sam.c
   TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
 else ifeq ($(APP),usb-hid)
   APP_SRCS := src/app/usb_hid/usb_hid_app.c \
               src/library/usb/usb_device.c src/library/usb/hid.c \
-              src/samd21/driver/usb/driver_usb_samd21.c
+              src/samd21/driver/usb/driver_usb_sam.c
   TARGET_INC += -Isrc/library/usb -Isrc/samd20/driver/port
 else ifeq ($(APP),xmodem)
   APP_SRCS := src/app/xmodem/xmodem_app.c src/library/xmodem/xmodem.c src/library/crc/crc.c
