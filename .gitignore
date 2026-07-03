@@ -11,6 +11,16 @@ build/
 # External references & vendor tool sources (study only, huge — not versioned)
 extern/
 
+# autoconf-generated outputs (only configure.ac / *.in / m4/*.m4 / docs are versioned)
+/configure
+/configure~
+/autom4te.cache/
+/aclocal.m4
+/config.status
+/config.log
+/config.mk
+/Makefile.detected
+
 # Editor / OS
 *.swp
 .DS_Store
