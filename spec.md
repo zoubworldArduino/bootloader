@@ -36,19 +36,25 @@ absent) · 📋 planned.
 | RP2040 | Raspberry Pi | Cortex-M0+ | ARMv6-M | ext. QSPI/XIP (ROM) | ✅ |
 | GD32VF103 | GigaDevice | Bumblebee | RISC-V RV32IMAC | FMC | ✅ |
 | ESP32-C3 | Espressif | RISC-V | RV32IMC | ext. SPI/XIP | ✅ |
-| AT32UC3A0512 | Microchip (Atmel) | AVR32 (UC3) | AVR32 | FLASHC | 📝 |
-| **PIC18FxxK50** | Microchip | PIC18 | PIC 8-bit | TBLWT/EECON (USB) | 📝 (needs XC8) |
-| **dsPIC33CH/32CH** | Microchip | dsPIC DSC | dsPIC 16-bit | NVM (USB) | 📝 (needs XC16) |
-| PIC32CK / PIC32CZ | Microchip | Cortex-M33 | ARMv8-M | NVMCTRL-class | 📋 |
-| ESP32-S3 | Espressif | Xtensa LX7 | Xtensa | ext. SPI/XIP | 📋 (needs ESP-IDF) |
+| AT32UC3A0512 | Microchip (Atmel) | AVR32 (UC3) | AVR32 | FLASHC | ✅ (avr32-gcc) |
+| **PIC18F45K50 + K/Q big list** | Microchip | PIC18 | PIC 8-bit | TBLWT/EECON (USB) | ✅ (XC8) |
+| **PIC16F1 big list (~65)** | Microchip | PIC16F1 | PIC 8-bit | flash-write engine | ✅ (XC8) |
+| **PIC24 F/H/E** | Microchip | PIC24 | PIC 16-bit | NVMCON + NVMKEY | ✅ (XC16) |
+| **dsPIC33CH / 33F / 33E / 33CK / 33AK** | Microchip | dsPIC DSC | dsPIC 16-bit | NVMCON (+NVMKEY) | ✅ (XC16 / XC-DSC) |
+| **PIC32MX / PIC32MM** | Microchip | MIPS32 (M4K / microMIPS) | MIPS32 | NVMCON + NVMKEY | ✅ (XC32) |
+| PIC32CK / PIC32CZ | Microchip | Cortex-M33 | ARMv8-M | NVMCTRL-class | ✅ (compile/link) |
+| ESP32 / ESP32-S3 | Espressif | Xtensa LX6/LX7 | Xtensa | ext. SPI/XIP | ✅ (xtensa-esp gcc) |
 
-**Built so far: 13 targets, 4 ARM vendors (Atmel/Microchip, ST, NXP, Raspberry Pi),
-2 RISC-V vendors (GigaDevice, Espressif), 3 buildable ISAs (ARM, AVR, RISC-V).**
+**Full buildable target list: `docs/supported-mcus.md` = 177 targets (auto-generated
+2026-07-03), one row per CPN with core/ISA, toolchain and real `.text` size.** Built
+across 9 toolchain suites: arm-none-eabi, avr-gcc, avr32-gcc, riscv64-elf, xtensa-esp,
+and Microchip XC8 / XC16 / XC32 / XC-DSC (the XC ports build via `scripts/build_xc_*.sh`,
+outside the gcc `make` sweep). Original directive-#9 minimum (Atmel/Microchip, ST, NXP)
+met and far exceeded: Raspberry Pi, GigaDevice, Espressif, WCH, Nordic, Silicon Labs, TI,
+Renesas, STMicroelectronics.
 
-**Constraint:** AVR, ARM, RISC-V, AVR32, PIC and dsPIC share no ISA → no universal
-binary. Portability is by architecture, not a fat binary. Directive #9: support ≥1
-product from Atmel/Microchip, ST, NXP — all met (and exceeded with Raspberry Pi,
-GigaDevice, Espressif).
+**Constraint:** AVR, ARM, RISC-V, AVR32, PIC (8/16-bit), MIPS32, dsPIC and Xtensa share
+no ISA → no universal binary. Portability is by architecture, not a fat binary.
 
 ## 3. Architecture — three layers (directive #10)
 
@@ -190,7 +196,10 @@ protocol so existing tools work unchanged.
 AT90CAN128 instead carries an on-chip **CAN** controller → enables the `uds`/`canopen`/
 `xcp` CAN personalities on AVR (ref: Atmel AVR070/AVR071 CAN bootloader). USB
 personalities require a **USB device stack** in the driver layer (TAL): CDC for
-`samba`/`arduino`, MSC for `uf2`, HID for `hid`, DFU class for `dfu`.
+`samba`/`arduino`, MSC for `uf2`, HID for `hid`, DFU class for `dfu`. The MCU-independent
+stack (`src/library/usb/`) is now wired on **4 distinct controller IPs**: the shared SAM
+USB driver (SAMD21 + SAME5x + SAML21), SAM3X8E **UOTGHS** (Arduino Due), and the Microchip
+**FS-USB (BDT)** driver on PIC32MM. usb-dfu / usb-uf2 / usb-hid apps build on these.
 
 **Planned — bus/industrial & serial (directive #13):**
 
@@ -289,6 +298,11 @@ The uploader that talks to the bootloader from a computer.
 
 - **Per-target builds**: `make TARGET=<name>` → config selects toolchain
   (`avr-gcc` / `arm-none-eabi-gcc`), linker, port, transport(s), flags.
+- **Toolchain auto-detection** (optional, on top of the plain Makefile flow): a **CMake**
+  layer (`CMakeLists.txt`, `docs/cmake-autodetect.md`) and a **GNU autoconf** layer
+  (`configure.ac`, `docs/autoconf-detect.md`) both probe all 9 toolchain suites
+  (arm/avr/riscv/avr32/xtensa/xc8/xc16/xc32/xc-dsc), drive the existing `make TARGET=` flow,
+  and skip absent suites. The Microchip XC ports stay on `scripts/build_xc_*.sh`.
 - **Unit tests**: core compiled on host with mock HAL + loopback transport
   (`unit-test.md`).
 - **System tests**: end-to-end flashing per target, emulated where possible, real HW

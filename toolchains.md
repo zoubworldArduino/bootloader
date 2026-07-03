@@ -1,7 +1,11 @@
 # Toolchains matrix (directive #48)
 
-The project spans **6 ISAs**, so it needs several cross toolchains. This file lists what
-each target group needs, the install command, and the current status on this machine.
+The project spans **9 ISAs** (ARM Cortex-M, AVR 8-bit, AVR32, PIC 8-bit, PIC 16-bit,
+MIPS32, RISC-V, Xtensa) across **9 toolchain suites**, so it needs several cross
+toolchains. This file lists what each target group needs, the install command, and the
+current status on this machine. **All 9 suites are now installed and used** (2026-07-03);
+`docs/supported-mcus.md` = **177 buildable targets**. `./configure` and `cmake` both
+autodetect the 9 suites (see `docs/autoconf-detect.md`, `docs/cmake-autodetect.md`).
 
 > I cannot auto-install: `sudo` is not passwordless here and disk is ~93% full. Run
 > `scripts/setup_toolchains.sh` yourself (e.g. `! sudo bash scripts/setup_toolchains.sh`),
@@ -13,10 +17,10 @@ each target group needs, the install command, and the current status on this mac
 | AVR 8-bit | ATmega, AT90CAN/USB | `avr-gcc` + `avr-libc` | `apt install gcc-avr avr-libc avrdude` | ✅ installed (7.3.0) |
 | AVR Dx/Ex (incl. **AVR32DU32** USB) | AVR DA/DB/DD/DU/EA/EB | `avr-gcc` ≥12 + AVR-Dx_DFP atpack | modern toolchain at `/home/pierre/avr8-gnu-toolchain-4.0.0.52-linux/avr8-gnu-toolchain-linux_x86_64/bin/avr-gcc` | ✅ **avr-gcc 15.1.0 found** (also 3.6.2.1778); used by 48p-1 group |
 | AVR32 | AT32UC3 A1/A4/B/C/L | `avr32-gcc` (Atmel, legacy) | Atmel AVR32 GNU Toolchain 3.4.2 → `/home/pierre/avr32/install-3.4.2/bin` | ✅ installed (4.4.7), port builds |
-| MIPS32 | **PIC32MX795F512L**, PIC32MZ EF/MK MC/MT | XC32 `/opt/microchip/xc32/v5.10/bin/xc32-gcc` + PIC32MX_DFP 1.6.369 (local) | installed | ✅ DFP local, port written, build script `scripts/build_xc_pic32.sh` |
+| MIPS32 | **PIC32MX795F512L**, **PIC32MM GPM/GPL** (microMIPS), PIC32MZ EF/MK MC/MT | XC32 `/opt/microchip/xc32/v5.10/bin/xc32-gcc` + PIC32MX_DFP 1.6.369 / PIC32MM DFP (local) | installed | ✅ builds: PIC32MX (`build_xc_pic32.sh`) + PIC32MM 4956/4524 B (`build_xc_pic32mm.sh`) |
 | Xtensa | ESP32, ESP32-S2, **ESP32-S3** | `xtensa-esp32s3-elf-gcc` (ESP-IDF) | `/home/pierre/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/` + esp-idf at `/home/pierre/esp/esp-idf` | ✅ **xtensa-esp32(-s2/-s3)-elf-gcc 15.2.0 found** |
-| PIC 8-bit | **PIC18FxxK50** (USB), PIC16F13/17/18/152/184xx | XC8 `/opt/microchip/xc8/v3.10/bin/xc8-cc` (+ v2.49) | installed | ⚠ compiler OK, needs PIC18F-K_DFP (`-mdfp`) |
-| dsPIC 16-bit | **dsPIC33CH/32CH** (USB), dsPIC33 | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` (≈XC16) | installed | ✅ dsPIC33CH builds (XC16 v2.10) |
+| PIC 8-bit | **PIC18** K/Q + high-pin/legacy, **PIC16F1 big list (~65)** | XC8 `/opt/microchip/xc8/v3.10/bin/xc8-cc` (+ v2.49) | installed | ✅ PIC18F45K50 (`build_xc_pic18.sh`) + PIC16F1 ~65 parts (`build_xc_pic16.sh`) build |
+| PIC 16-bit | **PIC24 F/H/E**, **dsPIC33CH/33F/33E/33CK** | XC16 `/opt/microchip/xc16/v2.10/bin/` / XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` | installed | ✅ PIC24 (`build_xc_pic24.sh`) + dsPIC33F/E/CK (`build_xc_dspic33{f,e,ck}.sh`) + 33CH (`build_xc_dspic.sh`) build |
 | dsPIC33A (new) | **dsPIC33AK{256,512}{MC,MPS}{206,506}** (TQFP/QFN-64-4) | XC-DSC `/opt/microchip/xc-dsc/v3.31.01/bin/xc-dsc-gcc` + local dsPIC33AK-MC DFP 1.4.172 (`-mdfp`) | installed | ✅ 4 MC parts build-ready (free mode); 4 MPS parts need dsPIC33AK-MPS DFP |
 | RISC-V RV32 | **GD32VF103, ESP32-C3** | `riscv64-unknown-elf-gcc` | `apt install gcc-riscv64-unknown-elf` | ✅ installed & in use |
 | Host (unit tests + PC tools) | x86-64 Linux | `gcc` / `make` | already present | ✅ |
@@ -35,7 +39,9 @@ BUT each refuses the specific part with *"no device-support files; use -mdfp"*: 
 Update: **XC8/XC16/XC-DSC/XC32 all switched to free mode** and verified; **avr32-gcc
 4.4.7 found** (`/home/pierre/avr32/install-3.4.2/bin`) and the AT32UC3 port now builds.
 Still fully missing: `xtensa-esp32s3-elf-gcc`/ESP-IDF (ESP32-S3), `avr-gcc` ≥12 (AVR32DU32
-link), msp430-elf-gcc.
+link), msp430-elf-gcc. **(SUPERSEDED 2026-06-27/07-03: xtensa-esp 15.2.0 + ESP-IDF and
+modern avr-gcc 15.1.0 are now installed and used — see the inventory below; only msp430
+remains unused/no target.)**
 
 ### Free-licence mode + first REAL Microchip build (2026-06-21)
 The installs carried a **roaming PRO licence** (`roam.lic`, RLM) whose checkout failed

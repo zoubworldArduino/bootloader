@@ -59,3 +59,25 @@
 |---|---|---|
 | I1 | Python uploader `--selftest` (crc32, ihex checksum, EOF) | ✅ |
 | I2 | Python uploader output → C blhex engine → flash + jump match | ✅ INTEROP OK |
+
+### Additional personality / transport host suites (`test/host/`)
+
+All run on the host with `mock_hal.c` / `mock_usbd.c`; each `test_*.c` is a runner in
+`test/host/`. Check counts as recorded in the project log:
+
+| Suite | File | Checks |
+|---|---|---|
+| STK500v2 engine | `test_stk500.c` | 17/17 |
+| SAM-BA binary S/R bulk transfer | `test_samba.c` | 5/5 (incl. an 80 B page-crossing transfer) |
+| XMODEM/CRC-16 receive | `test_xmodem.c` | 8/8 |
+| MCUboot image verify (magic + SHA-256 TLV) | `test_mcuboot.c` | 10/10 |
+| USB chapter-9 enumeration core | `test_usb.c` | 12/12 |
+| USB CDC-ACM class | `test_cdc.c` | 10/10 |
+| USB DFU 1.1 (download + upload + manifest + detach) | `test_dfu.c` | 22/22 |
+| USB UF2 (MSC drag-and-drop) | `test_uf2_msc.c` (+ `test_uf2.c`) | 8/8 |
+| USB HID (Output-report firmware) | `test_hid.c` | 78/78 |
+| ISO-TP (ISO 15765-2) | `test_isotp.c` | 27/27 |
+| UDS (ISO 14229) services | `test_uds.c` | 25/25 |
+| CANopen (CiA 302 SDO download) | `test_canopen.c` | 25/25 |
+| Modbus RTU slave | `test_modbus.c` | 30/30 |
+| XCP slave PGM sequence | `test_xcp.c` | 34/34 |

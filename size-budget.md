@@ -36,6 +36,7 @@ Record the delta below.
 | SPI (target) | +0.8 KB | — | |
 | I2C (target) | +1.0 KB | — | Pierre's "+I2c 1KB" |
 | CAN (M_CAN, classic) | +1.5 KB | 0.73 KB | SAMC21 `driver_mcan_samc21.o` .text=734 B; 1 TX buf + RX FIFO0, accept-all |
+| CAN-FD (M_CAN) | +1.6 KB | — | `TRANSPORT=canfd` on the shared SAMC21 M_CAN driver (FDOE+BRSE, DBTP, 64-byte code); blhex+canfd = 3504 B total (classic 3396 B) |
 | LIN | +0.8 KB | 0.46 KB | SAMC21 `driver_lin_samc21.o` .text=470 B; SERCOM USART LIN-master |
 | USB device stack (CDC) | +3–4 KB | — | descriptors + endpoint engine |
 | Autoprobe (opt-in, Q3) | +0.4 KB | — | candidate loop + per-driver probe() |
@@ -69,7 +70,9 @@ Record the delta below.
 
 ## Per-target measured `.text` (blhex personality, USART, `-Os`)
 
-Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
+Representative targets below, `make TARGET=<t> APP=blhex` (XC families via
+`scripts/build_xc_*.sh`). All fit their reserved boot region. The **complete 177-target**
+size table (auto-generated) is `docs/supported-mcus.md`.
 
 | Target | Core / ISA | text (B) | Notes |
 |---|---|---|---|
@@ -119,6 +122,12 @@ Full sweep, `make TARGET=<t> APP=blhex`. All fit their reserved boot region.
 | pic18f45k50 | PIC18 8-bit (Harvard) | 6898 | Microchip; REAL build via `scripts/build_xc_pic18.sh` (XC8 v3.10 free + local PIC18F-K_DFP). Program space 6898 B / 32 KB (21%). Table-engine flash TBLWT+EECON (0x55/0xAA unlock), EUSART, `<xc.h>` under -DBL_XC8. (46K50 written-first; 45K50 = same family, in DFP) |
 | pic32mx795f512l | MIPS32 (M4K core) | 6612 | Microchip; NEW ISA = MIPS32. Built via `scripts/build_xc_pic32.sh` (XC32 v5.10 + local PIC32MX_DFP). NVMCON/NVMKEY erase-page(4KB)/write-row(512B via NVMSRCADDR), UART1, PORTD LED, KSEG0/1. SFRs from vendor `<xc.h>`. Real build: blhex 6612 B / arduino  B (xc32-size). NEW ISA compiled for real |
 | dspic33ak512mc206 | dsPIC33A core (16-bit DSC, NEW gen) | TBD | Microchip; dsPIC33A core — DISTINCT from dsPIC33CH/33C: 32-bit SFRs, flat 24-bit linear flash (reset@0x800000, IVT@0x800004, program@0x801000), new UART block (UxCON/UxSTAT/UxBRG/UxRXB/UxTXB), NVM NVMCON/NVMADR/NVMDATA0..3/NVMSRCADR. Pin-compatible group TQFP/QFN-64-4 (8 devices: 256/512×MC/MPS×206/506). Built via `scripts/build_xc_dspic33ak.sh` (XC-DSC v3.31.01 free + local dsPIC33AK512MC206 | dsPIC33A (XC-DSC free) | 5588 (prog) — build-exec was permission-blocked in authoring session, fill from `xc-dsc-size` on first run |
+| pic24fj64ga006 | PIC24 F/H/E (16-bit) | 2424 | Microchip; new `src/pic24` (MCU sibling of dsPIC33), XC16 v2.10 free. NVMCON + NVMKEY (0x55/0xAA) erase-page/write-row, UART1, GPIO. FJ GA/GB/DA + HJ GP (2424 B) + EP GP (2520 B) |
+| dspic33fj64gp706 | dsPIC33F (16-bit DSC) | 2486 | Microchip; `src/dspic33f`, XC16 free. NVMCON/NVMKEY. FJ GP706/MC706 |
+| dspic33ep256mc506 | dsPIC33E (16-bit DSC) | 2546 | Microchip; `src/dspic33e`, XC16 free. EP MU/GP/MC806/506 |
+| dspic33ck64mc105 | dsPIC33CK (16-bit DSC) | 2522 | Microchip; `src/dspic33ck` single-core, XC16 free. MP105/MC105 |
+| pic32mm0256gpm064 | MIPS32 microMIPS (microAptiv UC) | 4956 | Microchip; new `src/pic32mm`, XC32 v5.10 free. NVMCON/NVMKEY, KSEG0/1. GPM064 4956 B / GPL036 4524 B. Also hosts the Microchip FS-USB (BDT) device driver |
+| pic16f18446 | PIC16F1 enhanced mid-range | ~3838 (prog words) | Microchip; ~65-part big list reuses `src/pic16` + extended `pic16f1_regs.h`, XC8 v3.10 free |
 
 > Cross-ISA evidence: `src/core` + `src/library` (layers B/C) compile UNCHANGED across
 > all rows; only the per-MCU driver layer (A) differs. SAME51 added the U2409 flash IP
