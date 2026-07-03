@@ -1,7 +1,10 @@
 # TODO — derived from spec.md
 
 > Implementation plan & task list. Legend: [ ] todo · [~] in progress · [x] done
-> Last reorganized 2026-06-20. See `spec.md` for design, `ask.md` for decisions.
+> Last reorganized 2026-06-20; status refresh 2026-07-03 (broad-MCU pipeline integrated:
+> PIC16/18/24 + dsPIC33F/E/CK + PIC32MM + PIC32CM families; SAM-BA bulk S/R; CAN-FD; USB
+> on SAM/SAME5x/SAML21/SAM3X/PIC32MM; CMake + autoconf autodetection — **177 targets**).
+> See `spec.md` for design, `ask.md` for decisions.
 
 ---
 
@@ -31,30 +34,36 @@
 
 ## 🔧 IN PROGRESS / NEXT
 
-### Agent pipeline — broad MCU coverage (Pierre 2026-06-28, SERIALIZED: 1 agent at a time)
-Each item = one sub-agent that reuses/extends an existing port; skip+report parts
-< blhex size or with no installed DFP. Trigger the chain when the running PIC18
-K40/K42/Q10/Q43 agent finishes. After integrating each: add `build_xc.sh` run-lines,
-verify the XC sweep, commit one slice/family.
+### Agent pipeline — broad MCU coverage (Pierre 2026-06-28; INTEGRATED 2026-07-03)
+Each item = one sub-agent that reuses/extends an existing port. Integrated to master
+in slices (one commit/family); the XC families are wired into `scripts/build_xc.sh`
+and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable targets**.
 
-- [~] **PIC18 K40/K42/Q10/Q43** (NVMCON-engine generalization of `src/pic18`) — agent RUNNING
-- [ ] **0. integrate + commit** PIC16F-7-families (done: 1708/1718/1768/18326/18444/18877/19197) + the PIC18 K-series result
-- [ ] **0b. update the .md** — regen `docs/supported-mcus.md` + re-run `scripts/gen_pinout_md.py` (no concurrent XC agent — xclm/build dir contention)
-- [ ] **1. PIC16F big list (~60)** — 1454/1455/1459/1503/1507/1508/1509/1516/1517/1526/1527/15213/15214/15223/15224/15313/15323/15324/15344/15345/15354/15355/1574/1575/1614/1615/1704/1705/1708/1709/1713/1716/1717/1764/1765/1768/1769/1773/1776/1777/18313/18323/18324/18325/18326/18344/18345/18346/18424/18425/18444/18445/18446/18854/18855/18857/18875/18876/18877/19155/19156/19175/19176/19185/19186 (reuse `src/pic16`; skip <4 KW)
-- [ ] **2. PIC32MX 1xx/2xx + PIC32CM** — MX110/120/130/150/170 F0xx-F256B, MX210/220/230/250/270; PIC32CM5164/1216/2532 (only the not-yet-covered variants)
-- [ ] **3. PIC18 high-pin** — K22/K40/K80/K90 (PIC18F65/66/67xx), J10/J50, legacy 6410/6520/6525/6620/6621/6622/6720/6722/8520/8620/8720 (~31; TBLPTR/EECON classic + NVMCON for K40 + J-series flash)
-- [ ] **4. dsPIC33F/E/C** — 33FJ GP/MC706, 33EP MU/GP/MC806/506 (new `src/dspic33f`/`src/dspic33e`), 33CK64MP/MC10x + 33CH64/128MP202 (extend `src/dspic33ch`)
-- [ ] **5. PIC32MM/MX/MZ** — PIC32MM 0064/0128/0256GPM064 (new microMIPS `src/pic32mm`), PIC32MX 3xx-7xx F0xx-F512 (reuse `src/pic32mx`), PIC32MZ 1024 EFG/EFH/EFM064 (reuse `src/pic32mz`)
-- [ ] **6. PIC24F/H/E** — FJ GA/GB/DA, HJ GP, EP GP → new `src/pic24` (XC16, dsPIC33-like flow)
-- [ ] **7. PIC16 TQFP-64** (LAST) — 19195/96/97 (+LF), 1946/1947, 1938/1939, 18875/76/77 (reuse `src/pic16`; 193x/194x use APFCON not full PPS)
+- [x] **PIC18 K40/K42/Q10/Q43** (NVMCON-engine generalization of `src/pic18`) — commit `a313d26`
+- [x] **0. integrate + commit** the PIC16F-7-families + PIC18 K-series (12 slices, `b318d11`..`1a7f050`)
+- [x] **0b. update the .md** — regen `docs/supported-mcus.md` (177 targets, sizes via xc*-objdump)
+- [x] **1. PIC16F big list (~65)** — `src/pic16` reuse + extended `pic16f1_regs.h` (commit `60bd0af`)
+- [x] **2. PIC32MX 1xx/2xx + PIC32CM** — `deccfc5` (MX 1xx/2xx) + `1a7f050` (PIC32CM 1216LS/2532JH/5164LE + bootzone linkers)
+- [x] **3. PIC18 high-pin** — K22/K80/K90 (PIC18F65/66/67xx), J10/J50, legacy 65xx/8xxx via new `pic18_regs.h`/`pic18_modern_regs.h` (commit `a313d26`)
+- [x] **4. dsPIC33F/E/CK** — new `src/dspic33f` (`ff56ec0`), `src/dspic33e` (`12c104c`), `src/dspic33ck` (`14e232b`)
+- [x] **5. PIC32MM** — new microMIPS `src/pic32mm` GPM/GPL (commit `ce4f6b0`). PIC32MZ already covered; PIC32MX 3xx-7xx reuse `src/pic32mx` — [ ] not yet added.
+- [x] **6. PIC24F/H/E** — new `src/pic24` FJ GA/GB/DA, HJ GP, EP GP (XC16, commit `4f4fe12`)
+- [~] **7. PIC16 TQFP-64** — 1938/1939, 1946/1947, 18875/76/77, 1919x registered in `mcu.h`/big list; dedicated APFCON-not-PPS handling for 193x/194x still to verify on the sweep.
+- [ ] **PIC32MX 3xx-7xx** F0xx-F512 (reuse `src/pic32mx`); **PIC18F46K50** (no DFP in installed XC8); **pic32mz1025w104132** (blocked by vendor PIC32MZ-W_DFP banner defect — config.h fixed, waits on Microchip)
 
-### Build system / toolchain autodetection (Pierre 2026-06-28)
-- [ ] Add an **autoconf / automake / CMake** layer that **auto-detects the installed
-      compiler suites** and feeds them to `make` (replace the hand-maintained absolute
-      paths in `config/targets/*.mk` + `scripts/build_xc_*.sh`). Probe order: PATH →
-      `./install/<tool>/bin` → `/opt` → `$HOME` known roots. Emit a `config.mk` (or CMake
-      toolchain files) the Makefile includes; degrade gracefully when a suite is absent
-      (skip those targets, like `build_core.sh` already does).
+### Build system / toolchain autodetection (Pierre 2026-06-28; DONE 2026-07-03)
+- [x] **CMake** auto-detection layer — `CMakeLists.txt` + `docs/cmake-autodetect.md`
+      (commit `a5a52bb`). Detects all 9 suites (arm/avr/riscv/avr32/xtensa/xc8/16/32/dsc),
+      drives the existing `make TARGET=` flow reusing per-target `.mk` metadata, passes a
+      `CROSS=` override for off-PATH suites, `bl_report` target prints the summary, skips
+      absent suites. Verified building 4 representative targets.
+- [x] **GNU autoconf** variant — `configure.ac` + `m4/bl_detect.m4` + `config.mk.in` +
+      `Makefile.detected.in` + `docs/autoconf-detect.md` (commit `c07fdfc`). Mirrors the
+      CMake detection; `./configure` emits `config.mk` + `Makefile.detected`; generated
+      outputs gitignored. Verified: `autoreconf -i` → `./configure` (9 suites) → builds
+      atsamd21g18a (on-PATH) + atmega328p (off-PATH avr `CROSS=`).
+- [ ] Optional follow-up: drive the Microchip XC ports through CMake/autoconf too (today
+      they stay on `scripts/build_xc_*.sh` — GCC-incompatible CLIs — and are report-only).
 - [~] **`./install/`** — single directory gathering, as symlinks, BOTH the toolchain
       **installer archives** (in the VirtualBox share `/shared/`: arm-gnu, avr8 ×2,
       `MPLABX-v6.30`, `xc32-v5.10`, xc8 ×2, xc-dsc ×2, crosstool-source — ~3.5 GB) AND the
@@ -64,7 +73,9 @@ verify the XC sweep, commit one slice/family.
       → gitignored; the script + `install/README.md` inventory are tracked.
 
 ### Finish the SAMD20 slice
-- [ ] SAM-BA **binary S/R** bulk transfer (real upload), not just word writes
+- [x] SAM-BA **binary S/R** bulk transfer (real upload), not just word writes — commit
+      `913552f`: `S<addr>,<len>#`+raw stream to the flash image / `R<addr>,<len>#` raw read;
+      host test `test_samba.c` (5 checks incl. a page-crossing 80 B transfer).
 - [ ] Build BL in **app area** (boot2nd) + a **basic UART test app** `test/app_uart/` (#36)
 - [ ] On-target system test on real Arduino HW (Pierre connects later) → `test.md`
 - [ ] Release-like optimized build sanity (no verbose/debug) — workflow step 9
@@ -89,7 +100,11 @@ verify the XC sweep, commit one slice/family.
       master + hardware LINCMD break/sync/PID header per frame burst; bytes carried as the
       LIN response stream. blhex+LIN builds 3692 B; driver .text 470 B. Classic checksum
       not inserted (protocol carries its own CRC); on-bus LIN-slave interop pending (TODO).
-- [x] USB device stack (CDC/MSC/HID/DFU) — done, see Personalities below. [ ] CAN-FD
+- [x] USB device stack (CDC/MSC/HID/DFU) — done, see Personalities below.
+- [x] **CAN-FD** — `TRANSPORT=canfd` on the shared SAMC21 M_CAN driver (commit `8b636a5`):
+      `CCCR.FDOE`+`BRSE`, data-phase `DBTP`, `TXESC`/`RXESC` 64-byte code, FDF+BRS TX header,
+      FD DLC↔length table. blhex+canfd 3504 B; classic CAN unregressed. On-bus HW validation
+      pending (like classic CAN/LIN).
 - [ ] Autoprobe across candidate pin-mux sets (Q3); multi-protocol on multiple pins (Q8)
 - [ ] `config/transports/*.h` defaults; per-target `config.h` protocol+pin list
 
@@ -110,7 +125,18 @@ verify the XC sweep, commit one slice/family.
       Host-tested: test_usb 12 + test_cdc 10 + test_dfu 22 + test_uf2_msc 8 + test_hid 78.
       Built on SAMD21 via `src/samd21/driver/usb/driver_usb_samd21.c`. Apps: usb-dfu,
       usb-uf2, usb-hid (all build on atsamd21g18a).
-- [ ] per-MCU USB controller drivers beyond SAMD21 (AVR Dx/AT90USB, nRF52840 USBD, RA4M1, …)
+- [~] per-MCU USB controller drivers beyond SAMD21 — **4 distinct IPs now covered:**
+      - [x] **SAM USB** generalized — `driver_usb_sam.c` serves SAMD21 + 5×SAME5x + SAML21
+            (7 targets, per-family clock/mux/pad-cal; commits `25c5917`+`0e6f366`).
+      - [x] **SAM3X8E UOTGHS** (Arduino Due) — `driver_usb_sam3x.c`, usb-dfu/uf2/hid (`3b329c6`).
+      - [x] **Microchip FS USB (BDT)** on PIC32MM — `driver_usb_pic32mm.c` (commit `3639308`),
+            the shared module of PIC18-USB / PIC24-GB / PIC32MX-2xx (EVEN-BD single-buffered;
+            48 MHz USB clock via DEVCFG2 fuses — HW-validation TODO).
+      - [ ] remaining, feasible (have USB regs): SAMV71 USBHS, Kinetis MK64/66 USBOTG,
+            STM32F405 USB-OTG-FS, AVR-DU/AT90USB; extend the BDT driver to PIC18F*5K50 /
+            PIC24FJ-GB / PIC32MX250.
+      - [ ] blocked here (stub headers carry no USB registers): nRF52840, STM32F1/G4,
+            RP2040, RA4M1, GD32, CH32 — need per-chip register-map authoring from datasheets.
 - [x] **`xmodem`** — XMODEM/CRC-16 receive engine over the transport contract; personality
       `src/app/xmodem/` (`APP=xmodem`, SAMD21 USART, 3048 B). Host-tested 8/8.
 - [x] **`mcuboot`** — MCUboot image verification (header magic 0x96f3b83d + SHA-256 TLV,
