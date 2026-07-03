@@ -158,7 +158,11 @@ and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable 
       instance-based drivers (current transport drivers are singletons) for same-type bridges
 - [ ] (later) AVR109, STM32 AN3155, NXP kboot, J1939
 
-### Target ports — 6 ISAs, ~40 MCUs
+### Target ports — 9 ISAs / 9 toolchain suites, 177 buildable targets
+> Count is `docs/supported-mcus.md` (auto-generated 2026-07-03). ISAs: ARM Cortex-M, AVR
+> 8-bit, AVR32, PIC 8-bit (PIC16/PIC18), PIC 16-bit (PIC24/dsPIC33), MIPS32 (PIC32M),
+> RISC-V RV32, Xtensa. The entries below narrate the representative/first port of each
+> family; per-part sizes live in `docs/supported-mcus.md`.
 **ARM Cortex-M:**
 - [x] **SAMD21G18A** — builds (reuses SAMD20 gclk/port/nvmctrl/startup/hal; only SERCOM
       versioned per-CPU via `mcu.h`). Cross-CPU driver reuse proven.
@@ -327,7 +331,11 @@ and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable 
       of PIC32CK (same flat IP model, 8 MB flash @ 0x0 / 1 MB SRAM). Own `src/pic32cz/` port +
       `pic32cz_regs.h` + linker + `config/targets/pic32cz8110ca80208.mk`. Build blhex 3664 B /
       arduino 3212 B, warning-free.
-- [ ] PIC32CM PL10/MC (M0+), PIC32CM LS/LE (M23), PIC32CX SG61 (M4), PIC32CK SG/GC/CZ siblings
+- [x] **PIC32CM 1216LS / 2532JH / 5164LE (+LS/LE/MC/PL10 siblings)** — targets + **bootzone
+      linker scripts** added (commit `1a7f050`). LS/LE = Cortex-M23 (ARMv8-M baseline, 3932 B),
+      MC/JH/PL10 = Cortex-M0+ (3512 B); reuse the shared SAM SERCOM/NVMCTRL/PORT/clock drivers.
+      Builds in the gcc `make` sweep (`default` arm-none-eabi). HW validation pending.
+- [ ] PIC32CX SG61 (M4), PIC32CK SG/GC/CZ siblings (per-part configs)
 - [x] **RP2040 (Raspberry Pi Pico, M0+)** — new vendor (Raspberry Pi); EXTERNAL QSPI
       flash run in place (XIP @ 0x10000000). Particulars handled: 256-byte **boot2**
       stage at the flash origin (bootrom checks a CRC32 in its last 4 bytes, then jumps
@@ -467,8 +475,20 @@ and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable 
       GCC-incompatible CLI + device .gld, so it is NOT in the gcc `make` sweep (separate
       build script). regs header switches to `<xc.h>` under -DBL_XC_DSC; the default
       build uses the hand header (compiles + links clean). HW validation still pending.
-- [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; on-HW verify
-- [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; verify on XC16
+- [ ] dsPIC33CH MP503/MP505 (per-part configs); slave-panel programming; on-HW verify (XC16)
+- [x] **dsPIC33F "FJ" family** port (`src/dspic33f/`, `scripts/build_xc_dspic33f.sh`) — the
+      original 16-bit DSC generation. Classic **NVMCON + NVMKEY** unlock (0x55/0xAA, WR),
+      erase-page/write-row from RAM latches, UART1 + GPIO, IVT-GOTO startup. Parts: FJ
+      **GP706 / MC706** (64 KB + 128 KB). Builds via **XC16 v2.10 free**, 2486 B text
+      (dsPIC33FJ64/128GP706, 64MC706, 128MC706). HW validation pending.
+- [x] **dsPIC33E "EP" family** port (`src/dspic33e/`, `scripts/build_xc_dspic33e.sh`) — the
+      enhanced 16-bit DSC. NVMCON/NVMKEY flash (double-word program latches), UART1 + GPIO.
+      Parts: EP **MU806 / GP806 / MC806 / MC506**. Builds via **XC16 v2.10 free**, 2546 B
+      text (dsPIC33EP256MC506/MU806, 512GP806/MC806). HW validation pending.
+- [x] **dsPIC33CK single-core family** port (`src/dspic33ck/`, `scripts/build_xc_dspic33ck.sh`)
+      — the current dsPIC33C generation, single core (sibling of the master-only dsPIC33CH).
+      NVMCON/NVMKEY, UART1 + GPIO. Parts: **MP105 / MC105**. Builds via **XC16 v2.10 free**,
+      2522 B text (dsPIC33CK64MC105/MP105). HW validation pending.
 - [x] **dsPIC33AK family** port (`src/dspic33ak/`) — the **dsPIC33A core** (NEW generation,
       DISTINCT from dsPIC33CH/33C): 32-bit SFRs, flat 24-bit linear program flash (reset
       @0x800000, IVT @0x800004, program @0x801000), single-core, new UART block
@@ -501,6 +521,15 @@ and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable 
       pending a newer XC32.
 - [ ] dsPIC33AK: install dsPIC33AK-MPS DFP to build the 4 MPS parts; confirm NVM
       unlock/NVMOP + clock (PLL) + PPS UART pin map + LED pin; on-HW verify
+**PIC24 F/H/E 16-bit (Microchip — XC16, MCU sibling of dsPIC33):**
+- [x] **PIC24F/H/E family** port — new `src/pic24/` (`scripts/build_xc_pic24.sh`). The MCU
+      sibling of the dsPIC33 DSC line: SAME **XC16** flow and SAME **NVMCON + NVMKEY**
+      (0x55/0xAA) erase-page/write-row flash IP, minus the DSP engine. NVM/UART1/GPIO drivers
+      + IVT-GOTO startup. Parts: PIC24F **FJ GA / GB / DA** (GA006/GA202/GA606, GB206, DA206),
+      PIC24H **HJ GP** (GP206), PIC24E **EP GP** (256GP206/512GP806). Builds via **XC16 v2.10
+      free**: FJ GA006 2424 B, GA202/GA606/GB206/DA206 2484 B, HJ GP206 2424 B, EP GP 2520 B
+      text. HW validation pending.
+- [ ] PIC24F GA/GB low-pin (28/44-pin) + PIC24FJ-GB USB parts; per-part configs; on-HW verify
 **MIPS32 (PIC32M — XC32 + PIC32MX DFP):**
 - [x] **PIC32MX795F512L** port — NEW ISA = **MIPS32** (M4K core), built with Microchip
       **XC32 v5.10 in FREE mode** + the local PIC32MX_DFP 1.6.369 via
@@ -521,9 +550,22 @@ and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable 
       blhex **6612 B** / arduino 6305 B (matches supported-mcus.md #95), valid MIPS32 ELF/HEX
       (reset @0xbfc00000, KSEG0 program flash), core+lib unchanged. So PIC32MX was never
       toolchain-blocked — only permission-gated at authoring time; the port was correct.
-- [ ] PIC32MZ EF, PIC32MK MC, PIC32 MT (per-part configs); 80 MHz PLL clock setup; HW verify
+- [x] **PIC32MM family** port — new `src/pic32mm/` (`scripts/build_xc_pic32mm.sh`). The
+      **microMIPS** MIPS32 microAptiv UC core (16-bit-encoded ISA, distinct from the M4K/
+      microAptiv on MX/MZ). NVMCON flash (erase-page/write-row + NVMKEY 0xAA996655/0x556699AA),
+      UART + GPIO, KSEG0/1 hal. Parts: **GPM064 / GPL036** (0256GPM064, 0064GPL036). Builds via
+      **XC32 v5.10 free**: 4956 B (GPM064) / 4524 B (GPL036) text. Also HOSTS the Microchip
+      FS-USB (BDT) device driver `src/pic32mm/driver/usb/driver_usb_pic32mm.c` (see USB below).
+      HW validation pending.
+- [ ] PIC32MX 3xx-7xx F0xx-F512 (reuse `src/pic32mx`); PIC32MZ EF, PIC32MK MC, PIC32 MT
+      (per-part configs); 80 MHz PLL clock setup; HW verify
 **PIC16 8-bit (needs XC8, separate build path):**
-- [ ] PIC16F13276/13145/17576/17146/18176, PIC16F152xx, PIC16F184xx
+- [x] **PIC16F1 big list (~65 parts)** — reuses `src/pic16` + extended `pic16f1_regs.h`
+      (commit `60bd0af`, `scripts/build_xc_pic16.sh`). Covers the PIC16F/LF enhanced
+      mid-range families: 145xx, 15xxx (152xx/153xx/15xxx), 15244/15344, 16xx, 17xxx (1705/
+      1713/1719/17146), 18xxx (18325/18345/18445/18855), 19xxx (19176/19186), 1459.
+      Builds via **XC8 v3.10 free** ≈3.8 KB program words per part. HW validation pending.
+- [ ] PIC16F13276/17576 + remaining low-density parts; per-part LED/UART pin configs; on-HW verify
 **Xtensa (needs xtensa-esp32s3-elf-gcc + ESP-IDF):**
 - [x] **ESP32-S3** (Xtensa LX7 dual-core, USB) port — 7th ISA (1st Xtensa),
       3rd Espressif part. EXTERNAL XIP SPI flash like the ESP32-C3 (read via cache
@@ -562,10 +604,16 @@ and `scripts/gen_supported_mcus.sh`. `docs/supported-mcus.md` = **177 buildable 
 - [ ] `src/<device>/Arduino/{core,variants,libraries,system}` from arduino packages (#43)
 - [ ] `src/<device>/Zephyr/` and `src/<device>/FreeRTOS/` ports (#44) — RTOS for test apps only
 
-### Toolchains — directive #48
-- [ ] Install free ones via `scripts/setup_toolchains.sh` (arm/avr/riscv/openocd)
-- [ ] Manual: XC8 (PIC16), XC16 (dsPIC33CH), XC32 (PIC32-MIPS), AVR32 GNU (AT32UC3), ESP-IDF (ESP32-S3)
-- [ ] Manual: XC8 (PIC16), XC32 (PIC32-MIPS), AVR32 GNU (AT32UC3), xtensa-esp32s3-elf-gcc + ESP-IDF (ESP32-S3)
+### Toolchains — directive #48 (ALL INSTALLED + used 2026-07-03)
+- [x] Free suites installed + used via `scripts/setup_toolchains.sh` (arm/avr/riscv/openocd):
+      arm-none-eabi-gcc + riscv64-unknown-elf-gcc (`/usr/bin`), modern avr8
+      (`~/avr8-gnu-toolchain-4.0.0.52`), openocd.
+- [x] Manual suites installed + used this session (one line, deduplicated): XC8 v3.10
+      (+v2.49) (PIC16/PIC18), XC16 v2.10 (PIC24/dsPIC33F/E/CK/CH), XC32 v5.10 (PIC32-MIPS/
+      MM), XC-DSC v3.31 (dsPIC33AK), AVR32 GNU 3.4.2 (AT32UC3), avr32-gcc, xtensa-esp
+      15.2.0 + ESP-IDF (ESP32/-C3/-S3).
+- [x] `./configure` (GNU autoconf) and `cmake` both autodetect all 9 suites (arm/avr/riscv/
+      avr32/xtensa/xc8/xc16/xc32/xc-dsc) — see `docs/autoconf-detect.md`, `docs/cmake-autodetect.md`.
 
 ### Tests (per workflow)
 - [ ] Extend host unit tests (hexparse, stk500, blhex, transport autoprobe)
