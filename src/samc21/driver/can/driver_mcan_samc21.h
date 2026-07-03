@@ -10,9 +10,18 @@
  * documented convention (see byte<->frame mapping below) so the protocol library
  * (layer B) and personalities (layer C) stay transport-agnostic.
  *
+ * The same driver serves two build variants (the register block is identical,
+ * only config bits + element data sizing differ): classic CAN (\c TRANSPORT=can)
+ * and CAN-FD (\c TRANSPORT=canfd, \c -DBL_TRANSPORT_CANFD — FDOE+BRSE, DBTP data
+ * timing, 64-byte frames, FDF/BRS header flags, FD DLC table). One \ref
+ * transport_drv_t symbol \ref mcan_samc21_can is exported either way; its \c name
+ * field reports "can" or "canfd" to match the active build.
+ *
  * --- byte <-> CAN frame convention (bootloader-minimal) ---
- *  - Classic CAN 2.0, 11-bit standard identifiers, nominal bit timing only
- *    (no CAN-FD, no bit-rate switching).
+ *  - Classic build: CAN 2.0, 11-bit standard identifiers, nominal bit timing only
+ *    (no bit-rate switching), 8 data bytes per frame.
+ *  - FD build: FD frame format with bit-rate switching, up to 64 data bytes per
+ *    frame; 11-bit standard identifiers; nominal + data-phase bit timing.
  *  - TX: each transport putc() that the caller emits is buffered; a frame is sent
  *    when the 8-byte payload fills up or flush() is called. The TX identifier is
  *    cfg->address (the "device" CAN id, default \ref BL_CAN_TX_ID).

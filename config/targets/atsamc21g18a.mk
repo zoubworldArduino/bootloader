@@ -29,12 +29,16 @@ PORT_SRCS := \
   src/samc21/driver/clock/driver_clock_samc21.c \
   src/samc21/driver/sercom/driver_sercom_samc21.c
 
-# Transport selection (TRANSPORT=usart|can|lin). USART (SERCOM) is built in; CAN
-# adds the M_CAN driver; LIN adds the SERCOM LIN-master driver. Each defines its
-# BL_TRANSPORT_* macro to switch the shared transport binding.
+# Transport selection (TRANSPORT=usart|can|canfd|lin). USART (SERCOM) is built in;
+# CAN/CANFD add the M_CAN driver (same source; canfd sets FDOE/BRSE + 64-byte
+# frames); LIN adds the SERCOM LIN-master driver. Each defines its BL_TRANSPORT_*
+# macro to switch the shared transport binding.
 TRANSPORT ?= usart
 ifeq ($(TRANSPORT),can)
   CPU_DEF  += -DBL_TRANSPORT_CAN
+  PORT_SRCS += src/samc21/driver/can/driver_mcan_samc21.c
+else ifeq ($(TRANSPORT),canfd)
+  CPU_DEF  += -DBL_TRANSPORT_CANFD
   PORT_SRCS += src/samc21/driver/can/driver_mcan_samc21.c
 else ifeq ($(TRANSPORT),lin)
   CPU_DEF  += -DBL_TRANSPORT_LIN

@@ -11,8 +11,8 @@
 #include "config.h"
 #include "driver_sercom_U2201.h"
 #include "driver_port_U2210.h"
-#if defined(BL_TRANSPORT_CAN)
-#include "driver_mcan_samc21.h"   /* M_CAN transport (SAMC21-only target) */
+#if defined(BL_TRANSPORT_CAN) || defined(BL_TRANSPORT_CANFD)
+#include "driver_mcan_samc21.h"   /* M_CAN transport, classic or FD (SAMC21-only) */
 #endif
 #if defined(BL_TRANSPORT_LIN)
 #include "driver_lin_samc21.h"    /* LIN-master over SERCOM (SAMC21-only target) */
@@ -20,9 +20,9 @@
 
 void bl_setup_transport(void)
 {
-#if defined(BL_TRANSPORT_CAN)
-    /* Bosch M_CAN on the configured CAN0/CAN1 pins. Bytes are framed into CAN
-     * frames per the convention in driver_mcan_samc21.h. */
+#if defined(BL_TRANSPORT_CAN) || defined(BL_TRANSPORT_CANFD)
+    /* Bosch M_CAN on the configured CAN0/CAN1 pins (classic or FD per build).
+     * Bytes are framed into CAN frames per the convention in driver_mcan_samc21.h. */
     port_u2210_set_mux(BL_CAN_TX_PIN, BL_CAN_PINMUX);
     port_u2210_set_mux(BL_CAN_RX_PIN, BL_CAN_PINMUX);
     transport_cfg_t cfg = { 0 };
