@@ -166,6 +166,8 @@
 #  include "pic32mz_regs.h"      /* Microchip PIC32MZ2048EFH100 (MIPS32 microAptiv/M-class) + MZ-DA sibling PIC32MZ2064DAH169 (graphics; same map), 2 MB NVMCON flash @0x9D000000 (ROW 2 KB / PAGE 16 KB), PPS-remappable UART1; XC32: <xc.h> */
 #elif defined(__PIC32MK__) || defined(__PIC32MK1024MCF064__) || defined(__32MK1024MCF064__) || defined(__PIC32MK1024GPK064__) || defined(__32MK1024GPK064__)
 #  include "pic32mk_regs.h"      /* Microchip PIC32MK1024MCF064 (motor-control) + MK-GP sibling PIC32MK1024GPK064 (general-purpose; same map), MIPS32 microAptiv/M-class, 1 MB NVMCON flash @0x9D000000 (ROW 512 B / PAGE 4 KB), PPS-remappable UART1; XC32: <xc.h> */
+#elif defined(__PIC32MM__)
+#  include "pic32mm_regs.h"      /* Microchip PIC32MM (GPM/GPL, MIPS32 microAptiv UC, microMIPS-only ISA), ≤256 KB NVMCON flash @0x9D000000 (ROW 256 B / PAGE 2 KB), PPS-remappable UART1; reuses the MX/MZ NVMCON+NVMKEY flow via src/pic32mm; XC32 auto-defines __PIC32MM__ for all GPM/GPL parts, <xc.h> */
 #elif defined(__PIC32CM1216MC00048__) || defined(__PIC32CM_MC__)
 #  include "pic32cm_mc_regs.h"   /* Microchip PIC32CM1216MC00048 (Cortex-M0+, ARMv6-M, motor-control); hand-written FLAT header (no DFP), SAMC21-gen SERCOM + U2207-style row-erase NVMCTRL; shared src/pic32cm flat drivers */
 #elif defined(__PIC32CM6408PL10032__) || defined(__PIC32CM_PL__)
