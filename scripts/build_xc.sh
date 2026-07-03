@@ -36,6 +36,15 @@ run "PIC32MZ2048EFH100 (XC32)"   bash scripts/build_xc_pic32mz.sh blhex
 run "PIC32MZ2064DAH169 (XC32)"   bash scripts/build_xc_pic32mz.sh blhex 32MZ2064DAH169
 run "PIC32MK1024MCF064 (XC32)"   bash scripts/build_xc_pic32mk.sh blhex
 run "PIC32MK1024GPK064 (XC32)"   bash scripts/build_xc_pic32mk.sh blhex 32MK1024GPK064
+run "PIC32MM0256GPM064 (XC32)"   bash scripts/build_xc_pic32mm.sh blhex 32MM0256GPM064
+run "PIC32MM0064GPL036 (XC32)"   bash scripts/build_xc_pic32mm.sh blhex 32MM0064GPL036
+# PIC24F/H/E + dsPIC33F/E/CK (XC16) — one representative per SFR-map family.
+run "PIC24FJ128GA006 (XC16)"     bash scripts/build_xc_pic24.sh blhex 24FJ128GA006
+run "PIC24HJ128GP206 (XC16)"     bash scripts/build_xc_pic24.sh blhex 24HJ128GP206
+run "PIC24EP256GP206 (XC16)"     bash scripts/build_xc_pic24.sh blhex 24EP256GP206
+run "dsPIC33FJ128GP706 (XC16)"   bash scripts/build_xc_dspic33f.sh blhex 33FJ128GP706
+run "dsPIC33EP512GP806 (XC16)"   bash scripts/build_xc_dspic33e.sh blhex 33EP512GP806
+run "dsPIC33CK64MP105 (XC16)"    bash scripts/build_xc_dspic33ck.sh blhex 33CK64MP105
 
 echo "  -- XC free-mode: $fail failed"
 exit "$fail"

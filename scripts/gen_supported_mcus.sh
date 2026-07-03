@@ -130,6 +130,12 @@ bash scripts/build_xc_pic32mk.sh blhex >/dev/null 2>&1 && \
   add_xc "PIC32MK1024MCF064" "MIPS32 microAptiv" "XC32 v5.10 (free)" "7240 (prog)"
 bash scripts/build_xc_pic32mk.sh blhex 32MK1024GPK064 >/dev/null 2>&1 && \
   add_xc "PIC32MK1024GPK064" "MIPS32 microAptiv (GP)" "XC32 v5.10 (free)" "7332 (prog)"
+# PIC32MM (microMIPS) — real .text via xc32-size
+for p in 32MM0256GPM064 32MM0064GPL036; do
+  bash scripts/build_xc_pic32mm.sh blhex "$p" >/dev/null 2>&1 && \
+    add_xc "PIC$p" "MIPS32 microAptiv UC (microMIPS)" "XC32 v5.10 (free)" \
+      "$(/opt/microchip/xc32/v5.10/bin/xc32-size build/pic32mm/$p/bootloader_blhex.elf 2>/dev/null | tail -1 | awk '{print $1}') (text)"
+done
 
 # real program size for XC16 (PIC24/dsPIC33) elf — this XC16 build ships no
 # xc16-size, so sum the .text sections from xc16-objdump -h.
