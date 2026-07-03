@@ -17,7 +17,7 @@
 # family is auto-selected from the part number.
 #
 # Usage: scripts/build_xc_pic32mm.sh [APP] [PART]
-#        APP  = blhex | arduino                      (default blhex)
+#        APP  = blhex | arduino | usb-dfu            (default blhex)
 #        PART = 32MM0256GPM064 | 32MM0064GPM064 | 32MM0128GPM048 |
 #               32MM0064GPL036 | 32MM0032GPL028 ...  (default 32MM0256GPM064)
 set -e
@@ -46,8 +46,8 @@ if [ ! -f "$CFGDIR/config.h" ]; then echo "ERROR: no config for $MPROC ($CFGDIR/
 mkdir -p "$OUT"
 
 INC="-Isrc/include -Isrc/pic32mm/regs -Isrc/pic32mm/driver/nvm -Isrc/pic32mm/driver/uart \
-     -Isrc/pic32mm/driver/gpio -Isrc/library/crc -Isrc/library/blhex -Isrc/library/hexparse \
-     -Isrc/library/samba -I$CFGDIR"
+     -Isrc/pic32mm/driver/gpio -Isrc/pic32mm/driver/usb -Isrc/library/crc -Isrc/library/blhex \
+     -Isrc/library/hexparse -Isrc/library/samba -Isrc/library/usb -I$CFGDIR"
 CFLAGS="-mprocessor=$MPROC -mdfp=$DFP -D__PIC32MM__ -O1 -Wall $INC"
 
 SRCS="src/pic32mm/startup_pic32mm.c src/pic32mm/hal_pic32mm.c \
@@ -60,6 +60,8 @@ SRCS="src/pic32mm/startup_pic32mm.c src/pic32mm/hal_pic32mm.c \
 case "$APP" in
   blhex)   SRCS="$SRCS src/app/blhex/blhex_app.c src/library/blhex/blhex.c src/library/hexparse/hexparse.c" ;;
   arduino) SRCS="$SRCS src/app/arduino/arduino_app.c src/library/samba/samba.c" ;;
+  usb-dfu) SRCS="$SRCS src/app/usb_dfu/usb_dfu_app.c src/library/usb/usb_device.c \
+                 src/library/usb/dfu.c src/pic32mm/driver/usb/driver_usb_pic32mm.c" ;;
   *) echo "Unknown APP '$APP'"; exit 1 ;;
 esac
 
