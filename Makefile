@@ -64,6 +64,10 @@ test:
 	  test/host/mock_hal.c test/host/test_protocol.c -o build/host/test_protocol
 	./build/host/test_protocol
 	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
+	  src/library/crc/crc.c src/core/bl_protocol.c src/library/samba/samba.c \
+	  test/host/mock_hal.c test/host/test_samba.c -o build/host/test_samba
+	./build/host/test_samba
+	$(HOST_CC) -std=gnu11 -Wall -Wextra $(HOST_INC) \
 	  src/library/crc/crc.c src/core/bl_protocol.c \
 	  src/library/hexparse/hexparse.c src/library/blhex/blhex.c \
 	  test/host/mock_hal.c test/host/test_blhex.c -o build/host/test_blhex

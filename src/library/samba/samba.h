@@ -29,11 +29,13 @@ typedef struct {
     samba_emit_fn emit;       /**< Output sink (to transport).              */
     bl_image_t   *img;        /**< Image-programming session.               */
     bool          binary_mode;/**< true after 'N' (binary), false=terminal. */
-    bl_addr_t     addr;       /**< Current address argument.                */
+    bl_addr_t     addr;       /**< Current address argument / bulk cursor.  */
     uint32_t      arg;        /**< Parsed numeric argument.                 */
     uint16_t      state;      /**< Command-line parse state.                */
     char          line[32];   /**< Command accumulation buffer.             */
     uint8_t       pos;
+    uint32_t      xfer;       /**< Bytes still expected in an 'S' bulk recv.*/
+    bool          xfer_flash; /**< 'S' target is the flash image (vs RAM).  */
 } samba_t;
 
 void        samba_init(samba_t *s, samba_emit_fn emit, bl_image_t *img);
